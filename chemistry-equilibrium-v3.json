@@ -1,0 +1,551 @@
+{
+  "version": 3,
+  "title": "化学　分圧・気液平衡・弱酸と緩衝液",
+  "description": "気相の量、飽和条件、圧平衡定数、電離度を区別して立式する。時間は解答の目安。",
+  "table": [
+    {
+      "id": "partial",
+      "conceptId": "partial",
+      "question": [
+        "窒素（nitrogen, N₂）0.30 mol と酸素（oxygen, O₂）0.20 mol からなる理想気体の全圧は150 kPaである。酸素の分圧はいくらか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "60 kPa",
+      "choices": [
+        [
+          "75 kPa"
+        ],
+        [
+          "60 kPa"
+        ],
+        [
+          "30 kPa"
+        ],
+        [
+          "90 kPa"
+        ]
+      ],
+      "explanation": [
+        "酸素だけが同じ容器全体を同温で占めたときの圧力が酸素の分圧である。V と T を共通にして pV ＝ nRT を使うと、分圧の比は物質量の比になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "p(O₂) / p全 ＝ 0.20 / (0.30 ＋ 0.20) ＝ 0.40",
+        {
+          "type": "br"
+        },
+        "p(O₂) ＝ 150 × 0.40 ＝ 60 kPa",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "90 kPaは窒素の分圧で、足すと150 kPaに戻る。0.20 molそのものは割合ではない。2種類というだけで半分の75 kPaにできるのは両者が等モルのときだけである。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions"
+      ]
+    },
+    {
+      "id": "unsaturated",
+      "conceptId": "unsaturated",
+      "question": [
+        "真空容器に純液体を少量入れ、温度を一定に保つ。全量が蒸発したと仮定した圧力は12 kPa、その温度の飽和蒸気圧は20 kPa。平衡時の蒸気圧と液体の有無はどれか。蒸気は理想気体とし、液体の体積は無視する。",
+        {
+          "type": "br"
+        },
+        "〔目標25秒・打切45秒〕"
+      ],
+      "answer": "12 kPa、液体なし",
+      "choices": [
+        [
+          "20 kPa、液体なし"
+        ],
+        [
+          "12 kPa、液体なし"
+        ],
+        [
+          "12 kPa、液体あり"
+        ],
+        [
+          "20 kPa、液体あり"
+        ]
+      ],
+      "explanation": [
+        "まず、全量を気体にして飽和に届くかを調べる。飽和蒸気圧を pₛ とすると、体積 V を飽和させるには nₛ ＝ pₛV/(RT) が必要である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"202\" viewBox=\"0 0 360 202\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"202\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"21\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">一定温度・一定の気相体積</text><line x1=\"50\" y1=\"162\" x2=\"340\" y2=\"162\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"340\" y1=\"162\" x2=\"332.9\" y2=\"165.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"340\" y1=\"162\" x2=\"332.9\" y2=\"158.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"50\" y1=\"162\" x2=\"50\" y2=\"32\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"50\" y1=\"32\" x2=\"53.7\" y2=\"39.1\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"50\" y1=\"32\" x2=\"46.3\" y2=\"39.1\" stroke=\"#102f4e\" stroke-width=\"2\"/><text x=\"18\" y=\"47\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">分圧</text><text x=\"276\" y=\"188\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">入れた物質量</text><line x1=\"50\" y1=\"75\" x2=\"158\" y2=\"75\" stroke=\"#456078\" stroke-width=\"1\"/><text x=\"24\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">pₛ</text><line x1=\"158\" y1=\"75\" x2=\"158\" y2=\"162\" stroke=\"#456078\" stroke-width=\"1\"/><text x=\"158\" y=\"184\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">nₛ</text><path d=\"M50 162 L158 75 L325 75\" stroke=\"#1460a0\" stroke-width=\"3\" fill=\"none\"/><text x=\"245\" y=\"57\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#007568\">液体が残る</text><text x=\"230\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#456078\">蒸気は飽和</text><text x=\"111\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#1460a0\">全量が気体</text><text x=\"39\" y=\"179\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">0</text></svg>",
+          "alt": "物質量を増やすと分圧は原点から直線的に増え、飽和に必要な量に達した後は一定。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "今回は n/nₛ ＝ 12/20 ＝ 0.60。全部が気体になっても飽和に必要な量の60％なので、12 kPaで液体は尽きる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "液体が共存すれば平衡分圧は20 kPaになる。ちょうど n ＝ nₛ の境界では液体が残らずに20 kPaとなる。飽和蒸気圧に等しいことだけから、液体が必ず残るとはいえない。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+      ]
+    },
+    {
+      "id": "saturated",
+      "conceptId": "saturated",
+      "question": [
+        "温度一定の密閉容器に、反応せず液体にも溶けない気体と、ある純液体を入れた。溶けない気体の分圧は70 kPa。液体を全量蒸発させるとその蒸気の分圧は48 kPaになる計算だが、飽和蒸気圧は30 kPaである。平衡時の全圧はどれか。気相は理想気体、液体の体積は無視する。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "100 kPa",
+      "choices": [
+        [
+          "88 kPa"
+        ],
+        [
+          "30 kPa"
+        ],
+        [
+          "118 kPa"
+        ],
+        [
+          "100 kPa"
+        ]
+      ],
+      "explanation": [
+        "飽和の判定には、凝縮し得る成分自身の分圧を使う。全量を蒸気にした仮定の48 kPaが30 kPaを超えるので、一部が液体として残る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"202\" viewBox=\"0 0 360 202\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"202\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"21\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">一定温度・一定の気相体積</text><line x1=\"50\" y1=\"162\" x2=\"340\" y2=\"162\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"340\" y1=\"162\" x2=\"332.9\" y2=\"165.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"340\" y1=\"162\" x2=\"332.9\" y2=\"158.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"50\" y1=\"162\" x2=\"50\" y2=\"32\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"50\" y1=\"32\" x2=\"53.7\" y2=\"39.1\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"50\" y1=\"32\" x2=\"46.3\" y2=\"39.1\" stroke=\"#102f4e\" stroke-width=\"2\"/><text x=\"18\" y=\"47\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">分圧</text><text x=\"276\" y=\"188\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">入れた物質量</text><line x1=\"50\" y1=\"75\" x2=\"158\" y2=\"75\" stroke=\"#456078\" stroke-width=\"1\"/><text x=\"24\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">pₛ</text><line x1=\"158\" y1=\"75\" x2=\"158\" y2=\"162\" stroke=\"#456078\" stroke-width=\"1\"/><text x=\"158\" y=\"184\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">nₛ</text><path d=\"M50 162 L158 75 L325 75\" stroke=\"#1460a0\" stroke-width=\"3\" fill=\"none\"/><text x=\"245\" y=\"57\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#007568\">液体が残る</text><text x=\"230\" y=\"104\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#456078\">蒸気は飽和</text><text x=\"111\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#1460a0\">全量が気体</text><text x=\"39\" y=\"179\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">0</text></svg>",
+          "alt": "物質量を増やすと分圧は原点から直線的に増え、飽和に必要な量に達した後は一定。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "平衡時の蒸気の分圧は30 kPa。共存する別の気体も圧力を及ぼすため、全圧は 70 ＋ 30 ＝ 100 kPa。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "118 kPaは全量を蒸気とした仮定値、30 kPaは一成分の分圧である。差の18 kPaは液相にある量を仮に気体に換算した分で、気相の分圧に加算しない。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+      ]
+    },
+    {
+      "id": "compression",
+      "conceptId": "compression",
+      "question": [
+        "純液体とその飽和蒸気が共存する密閉容器を等温圧縮し、気相の体積を半分にした。再び平衡に達したとき、蒸気の分圧と気相中の物質量はどうなるか。圧縮後も液体があり、蒸気を理想気体とする。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "分圧は一定、物質量は半分",
+      "choices": [
+        [
+          "分圧は一定、物質量は一定"
+        ],
+        [
+          "分圧は2倍、物質量は一定"
+        ],
+        [
+          "分圧は半分、物質量は半分"
+        ],
+        [
+          "分圧は一定、物質量は半分"
+        ]
+      ],
+      "explanation": [
+        "液体と蒸気が共存するので、蒸気の分圧は温度で決まる飽和蒸気圧 pₛ に保たれる。温度は変わらない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"166\" viewBox=\"0 0 360 166\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"166\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"12\" y=\"32\" width=\"138\" height=\"91\" rx=\"0\" fill=\"#eff6fa\"/><rect x=\"12\" y=\"103\" width=\"138\" height=\"20\" rx=\"0\" fill=\"#88d7d4\"/><path d=\"M12 32 V123 H150 V32\" stroke=\"#102f4e\" stroke-width=\"2\" fill=\"none\"/><line x1=\"12\" y1=\"32\" x2=\"150\" y2=\"32\" stroke=\"#102f4e\" stroke-width=\"5\"/><circle cx=\"29\" cy=\"54\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"64\" cy=\"54\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"98\" cy=\"54\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"133\" cy=\"54\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"29\" cy=\"84\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"64\" cy=\"84\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"98\" cy=\"84\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"133\" cy=\"84\" r=\"5\" fill=\"#1460a0\"/><text x=\"81.0\" y=\"19\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">圧縮前</text><text x=\"81.0\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">気体の体積 V</text><rect x=\"235\" y=\"32\" width=\"69\" height=\"91\" rx=\"0\" fill=\"#eff6fa\"/><rect x=\"235\" y=\"103\" width=\"69\" height=\"20\" rx=\"0\" fill=\"#88d7d4\"/><path d=\"M235 32 V123 H304 V32\" stroke=\"#102f4e\" stroke-width=\"2\" fill=\"none\"/><line x1=\"235\" y1=\"32\" x2=\"304\" y2=\"32\" stroke=\"#102f4e\" stroke-width=\"5\"/><circle cx=\"252\" cy=\"54\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"287\" cy=\"54\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"252\" cy=\"84\" r=\"5\" fill=\"#1460a0\"/><circle cx=\"287\" cy=\"84\" r=\"5\" fill=\"#1460a0\"/><text x=\"269.5\" y=\"19\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">圧縮後</text><text x=\"269.5\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">気体の体積 V/2</text><line x1=\"158\" y1=\"70\" x2=\"211\" y2=\"70\" stroke=\"#ac451c\" stroke-width=\"3\"/><line x1=\"211\" y1=\"70\" x2=\"203.9\" y2=\"73.7\" stroke=\"#ac451c\" stroke-width=\"3\"/><line x1=\"211\" y1=\"70\" x2=\"203.9\" y2=\"66.3\" stroke=\"#ac451c\" stroke-width=\"3\"/></svg>",
+          "alt": "等温圧縮。液体が残り、気体の体積と蒸気の粒子数がともに半分。液量・容器形状は模式的。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "n蒸気 ＝ pₛV/(RT) だから、気相体積 V が半分になれば、気相に存在する物質量も半分になる。減少分は凝縮して液相へ移る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "密閉で保存されるのは液相と気相を合わせた物質量である。分圧が2倍になる計算では、気相中の物質量も固定してしまっている。分圧と物質量がともに一定、または同じ倍率で変化するなら、等温で体積は変わらない。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+      ]
+    },
+    {
+      "id": "kp",
+      "conceptId": "kp",
+      "question": [
+        "A と B だけからなる理想気体で 2A(g) ⇌ B(g) が平衡にある。全圧は120 kPa、Aのモル分率は2/3。高校化学の表記で分圧を kPa のまま用いるとき、圧平衡定数 Kₚ はいくらか。",
+        {
+          "type": "br"
+        },
+        "〔目標40秒・打切65秒〕"
+      ],
+      "answer": "1/160 kPa⁻¹",
+      "choices": [
+        [
+          "1/160 kPa⁻¹"
+        ],
+        [
+          "1/2"
+        ],
+        [
+          "1/40 kPa⁻¹"
+        ],
+        [
+          "160 kPa"
+        ]
+      ],
+      "explanation": [
+        "分圧は全圧に各成分のモル分率を掛けた値である。p(A) ＝ 120 × 2/3 ＝ 80 kPa、p(B) ＝ 120 × 1/3 ＝ 40 kPa となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "生成物を分子、反応物を分母とし、反応式の係数を指数にする。",
+        {
+          "type": "br"
+        },
+        "Kₚ ＝ p(B)/p(A)² ＝ 40/80² ＝ 1/160 kPa⁻¹",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "1/2は指数2を落とした比、160 kPaは逆反応での値である。1/40 kPa⁻¹は分母も40の二乗とした値になる。標準圧で各分圧を割る無次元の定義とは、数値を比較する前に表記をそろえる。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants"
+      ]
+    },
+    {
+      "id": "fraction",
+      "conceptId": "fraction",
+      "question": [
+        "一価の弱酸（weak acid）HA の水溶液で、平衡時に全酸成分の20％が A⁻ として存在する。[HA] ＋ [A⁻] ＝ 0.030 mol/L のとき、[A⁻] はいくらか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "0.0060 mol/L",
+      "choices": [
+        [
+          "0.024 mol/L"
+        ],
+        [
+          "0.0060 mol/L"
+        ],
+        [
+          "0.20 mol/L"
+        ],
+        [
+          "0.15 mol/L"
+        ]
+      ],
+      "explanation": [
+        "割合は同じ単位の量を割った無次元量である。A⁻ の割合は [A⁻] / ([HA] ＋ [A⁻]) なので、濃度に戻すには全濃度を掛ける。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "図の各区画は全体の1/5に当たる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"98\" viewBox=\"0 0 360 98\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"98\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">酸成分の合計　0.030 mol/L</text><rect x=\"10\" y=\"35\" width=\"64\" height=\"34\" rx=\"4\" fill=\"#007568\"/><text x=\"42\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">A⁻</text><rect x=\"78\" y=\"35\" width=\"64\" height=\"34\" rx=\"4\" fill=\"#1460a0\"/><text x=\"110\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">HA</text><rect x=\"146\" y=\"35\" width=\"64\" height=\"34\" rx=\"4\" fill=\"#1460a0\"/><text x=\"178\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">HA</text><rect x=\"214\" y=\"35\" width=\"64\" height=\"34\" rx=\"4\" fill=\"#1460a0\"/><text x=\"246\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">HA</text><rect x=\"282\" y=\"35\" width=\"64\" height=\"34\" rx=\"4\" fill=\"#1460a0\"/><text x=\"314\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">HA</text><text x=\"180\" y=\"89\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">1区画 ＝ 0.0060 mol/L</text></svg>",
+          "alt": "全5区画のうちA⁻が1区画、HAが4区画。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "[A⁻] ＝ 0.030 × 0.20 ＝ 0.0060 mol/L。残りの0.024 mol/LがHAである。0.20は割合の数値、0.15は割合で割ってしまった値であり、全濃度を超えてしまう。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/14-summary"
+      ]
+    },
+    {
+      "id": "weak-limit",
+      "conceptId": "weak-limit",
+      "question": [
+        "一価の弱酸 HA のみを溶かした。初濃度 c ＝ 1.0×10⁻⁴ mol/L、電離定数 Kₐ ＝ 1.0×10⁻⁵ mol/L とする。水の自己電離を無視し、電離による濃度の減少を5％以内なら無視できるとする。近似の適否をどう判断するか。",
+        {
+          "type": "br"
+        },
+        "〔目標45秒・打切75秒〕"
+      ],
+      "answer": "近似から得る電離度が約32％なので再計算する",
+      "choices": [
+        [
+          "Kₐ が c より小さいので必ず近似できる"
+        ],
+        [
+          "近似から得る電離度が約32％なので再計算する"
+        ],
+        [
+          "弱酸なので必ず近似できる"
+        ],
+        [
+          "近似から得る電離度は約3.2％なので採用する"
+        ]
+      ],
+      "explanation": [
+        "HA が水へプロトンを渡し、H₃O⁺（オキソニウムイオン）と A⁻ が等量生じる。生成濃度を x とすると Kₐ ＝ x²/(c − x)。分母で x を落とせるかは x/c で判定する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "試しに c − x ≈ c と置くと x ≈ √(Kₐc)。したがって x/c ≈ √(Kₐ/c) ＝ √0.10 ≈ 0.316。割合で約32％に達し、5％を大きく超える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "そこで x² ＋ Kₐx − Kₐc ＝ 0 の正根を取る。x ≈ 2.70×10⁻⁵ mol/L で実際も約27％が電離する。32％は近似を検査するための試算値である。弱酸という分類だけでは近似の精度は決まらない。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/14-summary"
+      ]
+    },
+    {
+      "id": "buffer-ratio",
+      "conceptId": "buffer-ratio",
+      "question": [
+        "一価の弱酸 HA とその共役塩基（conjugate base）A⁻ を含む緩衝液（buffer）で、平衡時の [A⁻] は [HA] の10倍である。Kₐ ＝ 1.0×10⁻⁵ mol/L とし、活量の代わりにモル濃度を使う。pH はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標35秒・打切60秒〕"
+      ],
+      "answer": "6.0",
+      "choices": [
+        [
+          "6.0"
+        ],
+        [
+          "4.0"
+        ],
+        [
+          "5.0"
+        ],
+        [
+          "10.0"
+        ]
+      ],
+      "explanation": [
+        "HA ＋ H₂O ⇌ H₃O⁺ ＋ A⁻。酸がプロトンを与え、共役塩基がそれを受け取る。平衡定数を [H₃O⁺] について解く。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Kₐ ＝ [H₃O⁺][A⁻]/[HA]",
+        {
+          "type": "br"
+        },
+        "[H₃O⁺] ＝ Kₐ × [HA]/[A⁻]",
+        {
+          "type": "br"
+        },
+        "＝ 1.0×10⁻⁵ × 1/10 ＝ 1.0×10⁻⁶ mol/L",
+        {
+          "type": "br"
+        },
+        "したがって pH ＝ 6.0。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "両者が同濃度なら pH ＝ 5.0。塩基側が多いため、これより高い。比を逆に使うと4.0となる。10という濃度比は常用対数を取ると1になり、pH自体の値ではない。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/14-6-buffers"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "equilibrium",
+      "label": "化学　分圧・気液平衡・弱酸と緩衝液",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

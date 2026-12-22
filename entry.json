@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "label": "化学・糖・amino acid・protein",
+  "label": "化学・地理・物理・英語・数学",
   "files": [
     "./chemistry-2017-2026-v3.json",
     "./amino-protein-detection-v3.json",
@@ -8,6 +8,15 @@
     "./sugar-names-v3.json",
     "./amino-acid-names-v3.json",
     "./sugar-occurrence-v3.json",
-    "./sugar-hydrolysis-v3.json"
+    "./sugar-hydrolysis-v3.json",
+    "./geography-agriculture-v3.json",
+    "./geography-industry-v3.json",
+    "./geography-trade-v3.json",
+    "./geography-cities-v3.json",
+    "./chemistry-combustion-v3.json",
+    "./chemistry-equilibrium-v3.json",
+    "./physics-fundamentals-v3.json",
+    "./english-vocabulary-v3.json",
+    "./mathematics-summation-v3.json"
   ]
 }

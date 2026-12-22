@@ -1,0 +1,575 @@
+{
+  "version": 3,
+  "title": "化学　完全燃焼と元素分析",
+  "description": "原子数保存を出発点に、質量・気体の体積から組成式と分子式を決める。時間は解答の目安。",
+  "table": [
+    {
+      "id": "oxygen-coeff",
+      "conceptId": "oxygen-coeff",
+      "question": [
+        "炭化水素（hydrocarbon）CₓHᵧ 1 mol が完全燃焼するとき、消費する酸素（oxygen, O₂）は何 mol か。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "x ＋ y/4",
+      "choices": [
+        [
+          "x ＋ y/4"
+        ],
+        [
+          "x/2 ＋ y/4"
+        ],
+        [
+          "2x ＋ y/2"
+        ],
+        [
+          "x ＋ y/2"
+        ]
+      ],
+      "explanation": [
+        "先に炭素（carbon, C）と水素（hydrogen, H）の原子数を合わせる。二酸化炭素（carbon dioxide, CO₂）1分子はCを1個、水（water, H₂O）1分子はHを2個含む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"175\" viewBox=\"0 0 360 175\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"175\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#102f4e\">炭化水素 1 mol の完全燃焼</text><rect x=\"10\" y=\"43\" width=\"135\" height=\"38\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"77\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">C 原子　x mol</text><line x1=\"150\" y1=\"62\" x2=\"188\" y2=\"62\" stroke=\"#007568\" stroke-width=\"2\"/><line x1=\"188\" y1=\"62\" x2=\"180.9\" y2=\"65.7\" stroke=\"#007568\" stroke-width=\"2\"/><line x1=\"188\" y1=\"62\" x2=\"180.9\" y2=\"58.3\" stroke=\"#007568\" stroke-width=\"2\"/><rect x=\"194\" y=\"43\" width=\"156\" height=\"38\" rx=\"4\" fill=\"#e2f4ef\"/><text x=\"272\" y=\"67\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">CO₂　x mol</text><rect x=\"10\" y=\"93\" width=\"135\" height=\"38\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"77\" y=\"117\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">H 原子　y mol</text><line x1=\"150\" y1=\"112\" x2=\"188\" y2=\"112\" stroke=\"#007568\" stroke-width=\"2\"/><line x1=\"188\" y1=\"112\" x2=\"180.9\" y2=\"115.7\" stroke=\"#007568\" stroke-width=\"2\"/><line x1=\"188\" y1=\"112\" x2=\"180.9\" y2=\"108.3\" stroke=\"#007568\" stroke-width=\"2\"/><rect x=\"194\" y=\"93\" width=\"156\" height=\"38\" rx=\"4\" fill=\"#e2f4ef\"/><text x=\"272\" y=\"117\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">H₂O　y/2 mol</text><text x=\"180\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#1460a0\">生成物の O 原子は合計 (2x ＋ y/2) mol</text></svg>",
+          "alt": "C原子x molからCO₂がx mol、H原子y molからH₂Oがy/2 mol生成する。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "必要な酸素原子は 2x ＋ y/2 mol。O₂は2原子分子なので全体を2で割る。",
+        {
+          "type": "br"
+        },
+        "CₓHᵧ ＋ (x ＋ y/4) O₂ → x CO₂ ＋ (y/2) H₂O",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "2x ＋ y/2 は原子を数えた段階、x ＋ y/2 は水の係数をそのまま足した値である。x/2 ＋ y/4 ではCO₂の酸素を半分しか供給できない。係数に分数が残っても物質量比として使える。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry"
+      ]
+    },
+    {
+      "id": "water-mass",
+      "conceptId": "water-mass",
+      "question": [
+        "完全燃焼で試料中の水素がすべて水（water, H₂O）になり、水を27.0 mg得た。試料中の水素原子（hydrogen, H）は何 mmol か。H₂O のモル質量は18.0 g/mol とする。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "3.00 mmol",
+      "choices": [
+        [
+          "3.00 mmol"
+        ],
+        [
+          "0.750 mmol"
+        ],
+        [
+          "27.0 mmol"
+        ],
+        [
+          "1.50 mmol"
+        ]
+      ],
+      "explanation": [
+        "1 mol ＝ 1000 mmol、1 g ＝ 1000 mg なので、18.0 g/mol は 18.0 mg/mmol と等しい。mg のまま割ると mmol が得られる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "n(H₂O) ＝ 27.0 mg ÷ (18.0 mg/mmol) ＝ 1.50 mmol",
+        {
+          "type": "br"
+        },
+        "n(H) ＝ 2 n(H₂O) ＝ 3.00 mmol",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "1.50 は水分子の物質量である。水分子から水素原子を数えるときは2倍し、逆に水素原子から水分子の数を求めるときに2で割る。27.0のままでは質量を物質量に換算していない。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry"
+      ]
+    },
+    {
+      "id": "oxygen-difference",
+      "conceptId": "oxygen-difference",
+      "question": [
+        "C、H、O のみからなる試料24.0 mgを完全燃焼させ、CO₂ 66.0 mg、H₂O 27.0 mgを得た。試料に含まれた酸素（oxygen, O）の質量は何 mg か。原子量は C＝12、H＝1、O＝16。",
+        {
+          "type": "br"
+        },
+        "〔目標45秒・打切75秒〕"
+      ],
+      "answer": "3.0 mg",
+      "choices": [
+        [
+          "72.0 mg"
+        ],
+        [
+          "69.0 mg"
+        ],
+        [
+          "6.0 mg"
+        ],
+        [
+          "3.0 mg"
+        ]
+      ],
+      "explanation": [
+        "燃焼に使ったO₂にも酸素原子がある。生成物から試料由来の量を直接求めやすいのは炭素（carbon）と水素（hydrogen）である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "CO₂ の炭素　66.0 × 12/44 ＝ 18.0 mg",
+        {
+          "type": "br"
+        },
+        "H₂O の水素　27.0 × 2/18 ＝ 3.0 mg",
+        {
+          "type": "br"
+        },
+        "試料の酸素　24.0 − 18.0 − 3.0 ＝ 3.0 mg",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"145\" viewBox=\"0 0 360 145\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"145\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"12\" y=\"32\" width=\"336\" height=\"33\" rx=\"4\" fill=\"#dce7f1\"/><rect x=\"12\" y=\"32\" width=\"252\" height=\"33\" rx=\"0\" fill=\"#1460a0\"/><text x=\"138\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"white\">炭素　18.0 mg</text><text x=\"306\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">残り</text><text x=\"180\" y=\"21\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">試料全体　24.0 mg</text><line x1=\"264\" y1=\"68\" x2=\"202\" y2=\"98\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"348\" y1=\"68\" x2=\"348\" y2=\"98\" stroke=\"#456078\" stroke-width=\"2\"/><rect x=\"202\" y=\"99\" width=\"73\" height=\"32\" rx=\"0\" fill=\"#007568\"/><rect x=\"275\" y=\"99\" width=\"73\" height=\"32\" rx=\"0\" fill=\"#ac451c\"/><text x=\"238\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"white\">H 3.0</text><text x=\"311\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"white\">O 3.0</text><text x=\"95\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">残りを拡大（mg）</text></svg>",
+          "alt": "試料24 mgのうち炭素18 mg、残り6 mgの内訳は水素3 mgと酸素3 mg。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "6.0 mgには水素も含まれる。生成物の質量増加69.0 mgは外部から加わった酸素、72.0 mgは生成物中の全酸素である。両者の差も3.0 mgとなる。ほかの元素が含まれる場合は、差をすべて酸素にはできない。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry"
+      ]
+    },
+    {
+      "id": "atom-ratio",
+      "conceptId": "atom-ratio",
+      "question": [
+        "炭素（carbon）9.0 mg、水素（hydrogen）1.5 mg、酸素（oxygen）4.0 mg のみを含む試料の組成式（empirical formula）はどれか。原子量は C＝12、H＝1、O＝16。",
+        {
+          "type": "br"
+        },
+        "〔目標40秒・打切65秒〕"
+      ],
+      "answer": "C₃H₆O",
+      "choices": [
+        [
+          "C₉H₁₅O₄"
+        ],
+        [
+          "C₃H₆O"
+        ],
+        [
+          "C₆H₁₂O₂"
+        ],
+        [
+          "C₁₈H₃O₈"
+        ]
+      ],
+      "explanation": [
+        "式の添字は原子数の比を示す。同じ質量なら軽い原子ほど数が多いので、各元素の質量をそれぞれのモル質量で割る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "C　9.0/12 ＝ 0.75 mmol",
+        {
+          "type": "br"
+        },
+        "H　1.5/1 ＝ 1.5 mmol",
+        {
+          "type": "br"
+        },
+        "O　4.0/16 ＝ 0.25 mmol",
+        {
+          "type": "br"
+        },
+        "0.75 : 1.5 : 0.25 ＝ 3 : 6 : 1",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "3項すべてを同じ0.25で割った。C₁₈H₃O₈は質量比を整数化した結果で、C₉H₁₅O₄は水素だけ小数点を動かしている。C₆H₁₂O₂は原子数比こそ同じだが、組成式では最簡整数比を用いる。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas"
+      ]
+    },
+    {
+      "id": "ratio-half",
+      "conceptId": "ratio-half",
+      "question": [
+        "元素分析で得た原子の物質量比が C : H : O ＝ 0.60 : 1.00 : 0.40 である。組成式はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "C₃H₅O₂",
+      "choices": [
+        [
+          "C₆H₁₀O₄"
+        ],
+        [
+          "C₃H₅O₂"
+        ],
+        [
+          "C₂H₃O"
+        ],
+        [
+          "CH₂O"
+        ]
+      ],
+      "explanation": [
+        "最も小さい0.40で割ると 1.5 : 2.5 : 1 となる。0.5は小さい測定誤差とみなしてよい差ではない。分母2を払うため3項全部を2倍する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "1.5 : 2.5 : 1 ＝ 3 : 5 : 2",
+        {
+          "type": "br"
+        },
+        "別解として、初めから3項全部を0.20で割ってもよい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "項ごとに四捨五入すると 2 : 3 : 1、切り捨てると 1 : 2 : 1 となり、どちらも比が変わる。6 : 10 : 4 には公約数2が残る。これは組成式を求める操作であり、実際の1分子の原子数は別途決める。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas"
+      ]
+    },
+    {
+      "id": "molecule",
+      "conceptId": "molecule",
+      "question": [
+        "ある分子性化合物の組成式は C₂H₄O、モル質量は88 g/molである。分子式（molecular formula）はどれか。原子量は C＝12、H＝1、O＝16。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "C₄H₈O₂",
+      "choices": [
+        [
+          "C₈H₁₆O₄"
+        ],
+        [
+          "C₄H₈O₂"
+        ],
+        [
+          "C₄H₈O"
+        ],
+        [
+          "C₂H₄O"
+        ]
+      ],
+      "explanation": [
+        "組成式1単位の式量は 2 × 12 ＋ 4 × 1 ＋ 16 ＝ 44。分子量は88なので、1分子は組成式の2単位分に当たる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "炭素、水素、酸素の添字をすべて2倍して C₄H₈O₂ を得る。検算すると 48 ＋ 8 ＋ 32 ＝ 88 となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"140\" viewBox=\"0 0 360 140\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"140\" rx=\"8\" fill=\"#ffffff\"/><text x=\"98\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">C₄H₈O₂ の構造例</text><path d=\"M 84 89 L 125 65 L 166 89 L 207 65 L 239 83\" stroke=\"#102f4e\" stroke-width=\"2\" fill=\"none\"/><line x1=\"204\" y1=\"67\" x2=\"204\" y2=\"38\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"210\" y1=\"67\" x2=\"210\" y2=\"38\" stroke=\"#102f4e\" stroke-width=\"2\"/><text x=\"207\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"400\" fill=\"#102f4e\">O</text><text x=\"258\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"400\" fill=\"#102f4e\">OH</text><text x=\"180\" y=\"123\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">butanoic acid（酪酸）</text></svg>",
+          "alt": "酪酸の骨格構造式。炭素4個の直鎖の末端にカルボキシ基がある。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "図はこの分子式を持つ一例である。構造までは一意に決まらない。C₂H₄Oに戻すと分子量が半分、C₈H₁₆O₄では2倍になる。C₄H₈Oでは酸素だけ倍率が異なり、元素比が合わない。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas"
+      ]
+    },
+    {
+      "id": "residual",
+      "conceptId": "residual",
+      "question": [
+        "炭化水素を酸素（oxygen）90 mLで完全燃焼させた。水をすべて除いた気体は66 mL、さらに二酸化炭素（carbon dioxide）だけを完全に吸収させると30 mLになった。消費した酸素の体積はどれか。全気体を同温・同圧の理想気体とする。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "60 mL",
+      "choices": [
+        [
+          "60 mL"
+        ],
+        [
+          "66 mL"
+        ],
+        [
+          "36 mL"
+        ],
+        [
+          "30 mL"
+        ]
+      ],
+      "explanation": [
+        "燃焼後の乾燥気体は生成したCO₂と未反応のO₂の混合物である。CO₂だけを取り除いた後に残る30 mLが未反応のO₂である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"154\" viewBox=\"0 0 360 154\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"154\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"21\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">乾燥後の気体（同温・同圧）</text><rect x=\"20\" y=\"36\" width=\"174.5\" height=\"34\" rx=\"0\" fill=\"#1460a0\"/><rect x=\"194.5\" y=\"36\" width=\"145.5\" height=\"34\" rx=\"0\" fill=\"#007568\"/><text x=\"107\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"white\">CO₂　36 mL</text><text x=\"267\" y=\"58\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"white\">O₂　30 mL</text><line x1=\"267\" y1=\"74\" x2=\"267\" y2=\"102\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"267\" y1=\"102\" x2=\"263.3\" y2=\"94.9\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"267\" y1=\"102\" x2=\"270.7\" y2=\"94.9\" stroke=\"#102f4e\" stroke-width=\"2\"/><rect x=\"194.5\" y=\"106\" width=\"145.5\" height=\"34\" rx=\"0\" fill=\"#007568\"/><text x=\"267\" y=\"129\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"white\">O₂　30 mL</text><text x=\"114\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#456078\">CO₂ を吸収</text></svg>",
+          "alt": "乾燥後66 mLの内訳は二酸化炭素36 mLと酸素30 mL。吸収後は酸素だけが残る。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "消費したO₂ ＝ 最初のO₂ − 残ったO₂",
+        {
+          "type": "br"
+        },
+        "＝ 90 − 30 ＝ 60 mL",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "36 mLは生成したCO₂、66 mLは乾燥後の気体の全体積である。化学種を区別して、同じO₂の前後の差を取ることが重要である。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions"
+      ]
+    },
+    {
+      "id": "volume-ratio",
+      "conceptId": "volume-ratio",
+      "question": [
+        "気体の炭化水素 CₓHᵧ 12 mLを完全燃焼させると、酸素（oxygen）54 mLを消費し、二酸化炭素（carbon dioxide）36 mLが生じた。分子式はどれか。気体の体積はすべて同温・同圧で測り、理想気体とする。",
+        {
+          "type": "br"
+        },
+        "〔目標45秒・打切75秒〕"
+      ],
+      "answer": "C₃H₆",
+      "choices": [
+        [
+          "C₃H₈"
+        ],
+        [
+          "C₆H₁₂"
+        ],
+        [
+          "CH₂"
+        ],
+        [
+          "C₃H₆"
+        ]
+      ],
+      "explanation": [
+        "同温・同圧では気体の体積比が物質量比に等しい。燃料を1とするため、燃料・消費O₂・生成CO₂の3項すべてを12で割る。",
+        {
+          "type": "br"
+        },
+        "12 : 54 : 36 ＝ 1 : 4.5 : 3",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "CₓHᵧ ＋ (x ＋ y/4) O₂ → x CO₂ ＋ (y/2) H₂O",
+        {
+          "type": "br"
+        },
+        "CO₂の係数から x ＝ 3。酸素の係数から 3 ＋ y/4 ＝ 4.5 なので y ＝ 6。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "燃料1分子に対応する炭素数まで決まったので分子式はC₃H₆である。CH₂とC₆H₁₂は同じ組成比でもCO₂の量が合わない。C₃H₈ならO₂を燃料の5倍、60 mL消費する。"
+      ],
+      "source": [
+        "OpenStax, Chemistry 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "combustion",
+      "label": "化学　完全燃焼と元素分析",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

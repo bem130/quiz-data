@@ -1,0 +1,528 @@
+{
+  "version": 3,
+  "title": "地理　首位都市と都市構造",
+  "description": "首位性、順位・規模法則、昼夜間人口と都市の変化を模式図や仮想統計から読み解く。",
+  "table": [
+    {
+      "id": "primate",
+      "conceptId": "primate",
+      "question": [
+        "一国の都市体系で、第2位以下を人口規模で大きく引き離し、政治・経済・文化などの機能が際立って集中する都市を何と呼ぶか。"
+      ],
+      "answer": "プライメートシティ（首位都市）",
+      "choices": [
+        [
+          "プライメートシティ（首位都市）"
+        ],
+        [
+          "首都"
+        ],
+        [
+          "衛星都市"
+        ],
+        [
+          "コナーベーション"
+        ]
+      ],
+      "explanation": [
+        "人口の絶対値よりも、国内の他都市との開きに注目する。プライメートシティ（primate city）は、都市の中で一つが突出していることを表す。タイのバンコクが典型例である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "首都は中央政府などが置かれる政治上の中心で、人口が第1位とは限らない。衛星都市は大都市と強く結び付いた周辺の都市、コナーベーションは複数の都市の市街地が連続した地域を指す。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "首位性を調べる簡単な指標は第1位人口 ÷ 第2位人口である。都市の範囲を行政市と都市圏のどちらに取るかで値が変わるため、比較の単位をそろえる。"
+      ],
+      "source": [
+        "World Bank, Thailand Economic Monitor, July 2024, Box 4",
+        {
+          "type": "br"
+        },
+        "https://documents1.worldbank.org/curated/en/099062924133030977/pdf/P501009-4f72508e-80b1-4b5f-b921-803e7e17020a.pdf#page=40"
+      ]
+    },
+    {
+      "id": "bangkok",
+      "conceptId": "bangkok",
+      "question": [
+        "世界銀行がタイの都市集積地域を比較した2024年の報告で、人口が次位のチェンマイの約29倍とされた都市はどれか。"
+      ],
+      "answer": "バンコク",
+      "choices": [
+        [
+          "バンコク"
+        ],
+        [
+          "コンケン"
+        ],
+        [
+          "プーケット"
+        ],
+        [
+          "チェンライ"
+        ]
+      ],
+      "explanation": [
+        "タイ中部のチャオプラヤ川下流にあるバンコクである。首都機能に加えて、企業・高等教育機関・交通網の集中が雇用や人口を引き付け、さらに大きな市場をつくる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"107\" viewBox=\"0 0 360 107\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"107\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">都市集積地域の人口比</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">次位＝1</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">バンコク</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">29</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">チェンマイ</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"4.62\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text></svg>",
+          "alt": "都市集積地域の人口比（次位＝1）。バンコク 29、チェンマイ 1"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "南部のプーケット、北部のチェンライ、東北部のコンケンにも観光や地域の中心としての役割がある。報告の倍率は市役所の管轄範囲だけを比べた値ではない。タイに固有の事例であり、29倍が定義上の基準という意味でもない。"
+      ],
+      "source": [
+        "World Bank, Thailand Economic Monitor, July 2024, Box 4",
+        {
+          "type": "br"
+        },
+        "https://documents1.worldbank.org/curated/en/099062924133030977/pdf/P501009-4f72508e-80b1-4b5f-b921-803e7e17020a.pdf#page=40"
+      ]
+    },
+    {
+      "id": "rank-size",
+      "conceptId": "rank-size",
+      "question": [
+        "第1位の人口が840万人の国で、都市人口が順位・規模法則に厳密に従うと仮定する。第4位の人口は何万人か。"
+      ],
+      "answer": "210万人",
+      "choices": [
+        [
+          "210万人"
+        ],
+        [
+          "105万人"
+        ],
+        [
+          "280万人"
+        ],
+        [
+          "420万人"
+        ]
+      ],
+      "explanation": [
+        "順位を r、第1位の人口を P₁ とすると、このモデルは Pᵣ ＝ P₁ / r である。第4位なら 840 ÷ 4 ＝ 210 万人となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"171\" viewBox=\"0 0 360 171\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"171\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">順位・規模法則の例</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">万人</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">第1位</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">840</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">第2位</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"67.0\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">420</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">第3位</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"44.67\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">280</text><text x=\"11\" y=\"148\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">第4位</text><rect x=\"130\" y=\"134\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"134\" width=\"33.5\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"148\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">210</text></svg>",
+          "alt": "順位・規模法則の例（万人）。第1位 840、第2位 420、第3位 280、第4位 210"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "毎回半分にすると105万人になるが、分母は1、2、3、4と進む。420万人と280万人はそれぞれ第2位、第3位の人口である。現実の都市の並びからのずれも都市体系の特徴になる。"
+      ],
+      "source": [
+        "Human Geography, Urbanization（都市の順位と規模）",
+        {
+          "type": "br"
+        },
+        "https://pressbooks.pub/humangeo/chapter/urbanization/",
+        {
+          "type": "br"
+        },
+        "数値は仮想例。"
+      ]
+    },
+    {
+      "id": "dominance",
+      "conceptId": "dominance",
+      "question": [
+        "図の4か国で、第1位都市の人口を第2位都市の人口で割った値が最大の国はどれか。各国の都市の範囲は同じ基準で定めた。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"220\" viewBox=\"0 0 360 220\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#102f4e\">上位3都市の人口</text><text x=\"346\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">単位　万人</text><rect x=\"15\" y=\"56.0\" width=\"20\" height=\"108.0\" rx=\"1\" fill=\"#007568\"/><text x=\"25\" y=\"50.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">900</text><rect x=\"38\" y=\"110.0\" width=\"20\" height=\"54.0\" rx=\"1\" fill=\"#1460a0\"/><text x=\"48\" y=\"104.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">450</text><rect x=\"61\" y=\"128.0\" width=\"20\" height=\"36.0\" rx=\"1\" fill=\"#456078\"/><text x=\"71\" y=\"122.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">300</text><line x1=\"12\" y1=\"165\" x2=\"85\" y2=\"165\" stroke=\"#456078\" stroke-width=\"1\"/><text x=\"48\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">甲</text><rect x=\"101\" y=\"77.6\" width=\"20\" height=\"86.4\" rx=\"1\" fill=\"#007568\"/><text x=\"111\" y=\"71.6\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">720</text><rect x=\"124\" y=\"153.2\" width=\"20\" height=\"10.8\" rx=\"1\" fill=\"#1460a0\"/><text x=\"134\" y=\"147.2\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">90</text><rect x=\"147\" y=\"155.4\" width=\"20\" height=\"8.6\" rx=\"1\" fill=\"#456078\"/><text x=\"157\" y=\"149.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">72</text><line x1=\"98\" y1=\"165\" x2=\"171\" y2=\"165\" stroke=\"#456078\" stroke-width=\"1\"/><text x=\"134\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">乙</text><rect x=\"187\" y=\"96.8\" width=\"20\" height=\"67.2\" rx=\"1\" fill=\"#007568\"/><text x=\"197\" y=\"90.8\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">560</text><rect x=\"210\" y=\"130.4\" width=\"20\" height=\"33.6\" rx=\"1\" fill=\"#1460a0\"/><text x=\"220\" y=\"124.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">280</text><rect x=\"233\" y=\"134.0\" width=\"20\" height=\"30.0\" rx=\"1\" fill=\"#456078\"/><text x=\"243\" y=\"128.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">250</text><line x1=\"184\" y1=\"165\" x2=\"257\" y2=\"165\" stroke=\"#456078\" stroke-width=\"1\"/><text x=\"220\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">丙</text><rect x=\"273\" y=\"106.4\" width=\"20\" height=\"57.6\" rx=\"1\" fill=\"#007568\"/><text x=\"283\" y=\"100.4\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">480</text><rect x=\"296\" y=\"116.0\" width=\"20\" height=\"48.0\" rx=\"1\" fill=\"#1460a0\"/><text x=\"306\" y=\"110.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">400</text><rect x=\"319\" y=\"125.6\" width=\"20\" height=\"38.4\" rx=\"1\" fill=\"#456078\"/><text x=\"329\" y=\"119.6\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">320</text><line x1=\"270\" y1=\"165\" x2=\"343\" y2=\"165\" stroke=\"#456078\" stroke-width=\"1\"/><text x=\"306\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">丁</text><text x=\"180\" y=\"209\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#456078\">各組の左から第1位、第2位、第3位</text></svg>",
+          "alt": "第1位から順に万人単位。甲 900、450、300。乙 720、90、72。丙 560、280、250。丁 480、400、320。"
+        }
+      ],
+      "answer": "乙",
+      "choices": [
+        [
+          "乙"
+        ],
+        [
+          "甲"
+        ],
+        [
+          "丁"
+        ],
+        [
+          "丙"
+        ]
+      ],
+      "explanation": [
+        "第1位の棒の高さだけで選ぶと甲になる。首位への集中をここで指定された比で測るには、各国の1本目の値を隣の2本目の値で割る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "甲　900 ÷ 450 ＝ 2",
+        {
+          "type": "br"
+        },
+        "乙　720 ÷ 90 ＝ 8",
+        {
+          "type": "br"
+        },
+        "丙　560 ÷ 280 ＝ 2",
+        {
+          "type": "br"
+        },
+        "丁　480 ÷ 400 ＝ 1.2",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "乙の首位都市は次位の8倍に達する。甲と丙はこの比が等しいが、第3位まで見ると、甲の方が順位・規模法則に近い。一つの比だけでは下位の分布までは分からない。"
+      ],
+      "source": [
+        "Human Geography, Urbanization（都市の順位と規模）",
+        {
+          "type": "br"
+        },
+        "https://pressbooks.pub/humangeo/chapter/urbanization/",
+        {
+          "type": "br"
+        },
+        "4か国の数値は演習用の架空データ。"
+      ]
+    },
+    {
+      "id": "day-night",
+      "conceptId": "day-night",
+      "question": [
+        "ある市の夜間人口は16万人。市外から通勤・通学する人が6万人、市外へ通勤・通学する人が2万人である。昼夜間人口比率はいくらか。"
+      ],
+      "answer": "125",
+      "choices": [
+        [
+          "80"
+        ],
+        [
+          "125"
+        ],
+        [
+          "150"
+        ],
+        [
+          "25"
+        ]
+      ],
+      "explanation": [
+        "夜間人口を出発点として、市外へ出る人を引き、市外から来る人を足す。市内に住み市内で働く人は既に数えている。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"126\" viewBox=\"0 0 360 126\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"126\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"103\" y=\"30\" width=\"154\" height=\"76\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"180\" y=\"57\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">市内の常住者</text><text x=\"180\" y=\"85\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#102f4e\">16万人</text><line x1=\"12\" y1=\"66\" x2=\"98\" y2=\"66\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"98\" y1=\"66\" x2=\"90.9\" y2=\"69.7\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"98\" y1=\"66\" x2=\"90.9\" y2=\"62.3\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"262\" y1=\"66\" x2=\"348\" y2=\"66\" stroke=\"#ac451c\" stroke-width=\"3\"/><line x1=\"348\" y1=\"66\" x2=\"340.9\" y2=\"69.7\" stroke=\"#ac451c\" stroke-width=\"3\"/><line x1=\"348\" y1=\"66\" x2=\"340.9\" y2=\"62.3\" stroke=\"#ac451c\" stroke-width=\"3\"/><text x=\"54\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">流入 6万</text><text x=\"306\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#ac451c\">流出 2万</text></svg>",
+          "alt": "常住者16万人の市に6万人が流入し、2万人が流出する。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "昼間人口 ＝ 16 − 2 ＋ 6 ＝ 20万人",
+        {
+          "type": "br"
+        },
+        "昼夜間人口比率 ＝ 20 ÷ 16 × 100 ＝ 125",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "80は分母と分子を逆にした値、25は夜間人口に対する純増分の割合、150は流出も加えた場合の値である。100を超えるので通勤・通学による流入超過である。"
+      ],
+      "source": [
+        "総務省統計局　国勢調査・昼間人口と夜間人口",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/kokusei/2010/pdf/waga7.pdf#page=26",
+        {
+          "type": "br"
+        },
+        "人口は仮想例。"
+      ]
+    },
+    {
+      "id": "cbd",
+      "conceptId": "cbd",
+      "question": [
+        "大都市の中心部で、企業の本社や金融機関が集中し、地価が高く、昼間人口が夜間人口を大きく上回る地区を指す語はどれか。"
+      ],
+      "answer": "CBD（中心業務地区）",
+      "choices": [
+        [
+          "グリーンベルト"
+        ],
+        [
+          "ニュータウン"
+        ],
+        [
+          "CBD（中心業務地区）"
+        ],
+        [
+          "衛星都市"
+        ]
+      ],
+      "explanation": [
+        "CBD は central business district の略である。鉄道の結節点など、広い範囲から人が集まりやすい立地に業務機能が集中する。高い地価に対応して、限られた土地を高層化して利用する例も多い。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "郊外の住宅中心のニュータウンでは、通勤で昼間人口が減少することもある。グリーンベルトは市街地の拡大抑制などを目的とする緑地帯、衛星都市は大都市圏を構成する周辺都市である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "工業団地や大学周辺でも昼夜間人口比率は高くなり得る。資料では比率に加え、業務の種類や都心からの距離を照合する。"
+      ],
+      "source": [
+        "Human Geography, Defining Cities and Urban Centers",
+        {
+          "type": "br"
+        },
+        "https://pressbooks.pub/humangeography/chapter/7-1/",
+        {
+          "type": "br"
+        },
+        "総務省統計局　国勢調査・昼間人口と夜間人口",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/kokusei/2010/pdf/waga7.pdf#page=26"
+      ]
+    },
+    {
+      "id": "reurban",
+      "conceptId": "reurban",
+      "question": [
+        "図は同じ都市圏の常住人口を時点A、B、Cの順に示す。A→Bでは郊外への転出、B→Cでは都心住宅の供給による都心への転入が進んだ。この順に対応する語はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"182\" viewBox=\"0 0 360 182\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"182\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#102f4e\">常住人口の推移（万人）</text><text x=\"89\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">都心部</text><line x1=\"14\" y1=\"151\" x2=\"164\" y2=\"151\" stroke=\"#456078\" stroke-width=\"1\"/><rect x=\"21\" y=\"92.5\" width=\"36\" height=\"58.5\" rx=\"2\" fill=\"#1460a0\"/><text x=\"39\" y=\"86.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">45</text><text x=\"39\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">A</text><rect x=\"71\" y=\"118.5\" width=\"36\" height=\"32.5\" rx=\"2\" fill=\"#1460a0\"/><text x=\"89\" y=\"112.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">25</text><text x=\"89\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">B</text><rect x=\"121\" y=\"101.6\" width=\"36\" height=\"49.4\" rx=\"2\" fill=\"#1460a0\"/><text x=\"139\" y=\"95.6\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">38</text><text x=\"139\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">C</text><text x=\"264\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">郊外</text><line x1=\"189\" y1=\"151\" x2=\"339\" y2=\"151\" stroke=\"#456078\" stroke-width=\"1\"/><rect x=\"196\" y=\"112.0\" width=\"36\" height=\"39.0\" rx=\"2\" fill=\"#007568\"/><text x=\"214\" y=\"106.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">30</text><text x=\"214\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">A</text><rect x=\"246\" y=\"73.0\" width=\"36\" height=\"78.0\" rx=\"2\" fill=\"#007568\"/><text x=\"264\" y=\"67.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">60</text><text x=\"264\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">B</text><rect x=\"296\" y=\"69.1\" width=\"36\" height=\"81.9\" rx=\"2\" fill=\"#007568\"/><text x=\"314\" y=\"63.099999999999994\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">63</text><text x=\"314\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">C</text></svg>",
+          "alt": "A、B、Cの順に都心部は45、25、38万人。郊外は30、60、63万人。"
+        }
+      ],
+      "answer": "ドーナツ化現象 → 都心回帰",
+      "choices": [
+        [
+          "都心回帰 → 都市の連接"
+        ],
+        [
+          "都心回帰 → ドーナツ化現象"
+        ],
+        [
+          "ドーナツ化現象 → 都心回帰"
+        ],
+        [
+          "ドーナツ化現象 → 過疎化"
+        ]
+      ],
+      "explanation": [
+        "A→Bでは都心部が45万人から25万人に減り、郊外は30万人から60万人に増えた。中心部で居住人口が減り、周辺部で増える現象がドーナツ化である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "B→Cでは都心部の常住人口が38万人へ回復した。再開発や集合住宅の供給などに伴って居住者が中心部へ戻る都心回帰である。郊外の人口が同時に増えていても矛盾しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "都心の人口が増えているので過疎化とは読めない。市街地が連続したかどうかを判定するには土地利用図などが必要になる。"
+      ],
+      "source": [
+        "国土交通省　平成18年度国土交通白書「人口の動向」",
+        {
+          "type": "br"
+        },
+        "https://www.mlit.go.jp/hakusyo/mlit/h18/hakusho/h19/html/i1121000.html",
+        {
+          "type": "br"
+        },
+        "図の数量は架空。"
+      ]
+    },
+    {
+      "id": "conurbation",
+      "conceptId": "conurbation",
+      "question": [
+        "別々の中心をもって発達した隣接都市の市街地が、図のように拡大して連続した。このような都市地域を何と呼ぶか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"163\" viewBox=\"0 0 360 163\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"163\" rx=\"8\" fill=\"#ffffff\"/><text x=\"87\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">拡大前</text><rect x=\"10\" y=\"36\" width=\"154\" height=\"91\" rx=\"4\" fill=\"#eff6fa\"/><circle cx=\"51\" cy=\"81\" r=\"23\" fill=\"#93cbd4\"/><circle cx=\"123\" cy=\"81\" r=\"23\" fill=\"#93cbd4\"/><circle cx=\"51\" cy=\"81\" r=\"12\" fill=\"#102f4e\"/><text x=\"51\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#fff\">A</text><circle cx=\"123\" cy=\"81\" r=\"12\" fill=\"#102f4e\"/><text x=\"123\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#fff\">B</text><text x=\"273\" y=\"25\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">拡大後</text><rect x=\"196\" y=\"36\" width=\"154\" height=\"91\" rx=\"4\" fill=\"#eff6fa\"/><circle cx=\"237\" cy=\"81\" r=\"42\" fill=\"#93cbd4\"/><circle cx=\"309\" cy=\"81\" r=\"42\" fill=\"#93cbd4\"/><circle cx=\"237\" cy=\"81\" r=\"12\" fill=\"#102f4e\"/><text x=\"237\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#fff\">A</text><circle cx=\"309\" cy=\"81\" r=\"12\" fill=\"#102f4e\"/><text x=\"309\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#fff\">B</text><line x1=\"166\" y1=\"82\" x2=\"193\" y2=\"82\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"193\" y1=\"82\" x2=\"185.9\" y2=\"85.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"193\" y1=\"82\" x2=\"185.9\" y2=\"78.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><text x=\"180\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">水色は市街地、A・B は旧来の中心</text></svg>",
+          "alt": "当初離れていた都市AとBの市街地が、両方の中心を残して連続する。"
+        }
+      ],
+      "answer": "コナーベーション（連接都市）",
+      "choices": [
+        [
+          "CBD"
+        ],
+        [
+          "コナーベーション（連接都市）"
+        ],
+        [
+          "プライメートシティ"
+        ],
+        [
+          "グリーンベルト"
+        ]
+      ],
+      "explanation": [
+        "コナーベーション（conurbation）は、もともと別々だった都市の市街地が互いに広がり、連続するようになった地域を指す。行政上の合併は条件に含まれない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "首位都市は国内の規模や機能の集中、CBDは一つの都市の中の業務の集中を表す。グリーンベルトは市街地の連続的な拡大を抑える役割を持ち得る。図では二つの市街地の間にあった空間が埋まる過程に注目する。"
+      ],
+      "source": [
+        "Cambridge Dictionary, conurbation",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/conurbation",
+        {
+          "type": "br"
+        },
+        "図は模式図。"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "cities",
+      "label": "地理　首位都市と都市構造",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "version": 3,
+  "title": "英語　文脈・品詞・感情の読み分け",
+  "description": "短い英文から、語法、修飾関係、場面の変化と感情の主体を確かめる。全問に和訳と選択肢の解説を収録。",
+  "table": [
+    {
+      "id": "excel",
+      "conceptId": "excel",
+      "question": [
+        "The two sisters ＿＿＿ at repairing old clocks, even when a part is missing.",
+        {
+          "type": "br"
+        },
+        "空欄に入る語はどれか。"
+      ],
+      "answer": "excel",
+      "choices": [
+        [
+          "excellence"
+        ],
+        [
+          "excellent"
+        ],
+        [
+          "excel"
+        ],
+        [
+          "excels"
+        ]
+      ],
+      "explanation": [
+        "「その姉妹は、部品が一つ欠けている場合でさえ、古い時計の修理を得意としている。」",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "主語 The two sisters に続く主節の動詞が必要である。excel at doing は「〜するのが非常に得意だ」。at が前置詞なので、その後ろでは repair を repairing にする。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "主語が複数なので現在形は excel となる。excels は主語が三人称単数の場合に用いる。excellent は形容詞で、The sisters are excellent at repairing clocks. とすれば使える。excellence は名詞で「卓越、優秀さ」を表す。"
+      ],
+      "source": [
+        "Cambridge Dictionary",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/excel",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/excellent",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/excellence"
+      ]
+    },
+    {
+      "id": "virtue",
+      "conceptId": "virtue",
+      "question": [
+        "The villagers admired honesty but regarded greed as a serious ＿＿＿.",
+        {
+          "type": "br"
+        },
+        "対比が成立する語を選べ。"
+      ],
+      "answer": "vice",
+      "choices": [
+        [
+          "benefit"
+        ],
+        [
+          "vice"
+        ],
+        [
+          "reward"
+        ],
+        [
+          "virtue"
+        ]
+      ],
+      "explanation": [
+        "「村の人々は正直さを称賛したが、強欲を重大な悪徳と見なした。」regard A as B は「AをBと見なす」。as の直後に、強欲に対する評価が続く。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "but の前後で admired honesty と regarded greed as ... を対比させる。正直さのように望ましい人格上の性質が virtue（美徳）、強欲のように好ましくない性質が vice（悪徳）である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "benefit は「利益・恩恵」、reward は「報酬・褒美」。いずれも性格の欠点を非難する語ではない。vice president の vice- は「副〜」を表す別の用法である。"
+      ],
+      "source": [
+        "Cambridge Dictionary",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/virtue",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/vice"
+      ]
+    },
+    {
+      "id": "persist",
+      "conceptId": "persist",
+      "question": [
+        "Although the first three designs failed, the team persisted ＿＿＿ testing new materials.",
+        {
+          "type": "br"
+        },
+        "空欄に入る前置詞を選べ。"
+      ],
+      "answer": "in",
+      "choices": [
+        [
+          "to"
+        ],
+        [
+          "in"
+        ],
+        [
+          "of"
+        ],
+        [
+          "for"
+        ]
+      ],
+      "explanation": [
+        "「最初の三つの設計は失敗したが、チームは新しい材料を試し続けた。」although が失敗という障害を示し、主節がそれでも続いた行動を述べている。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "困難があっても行為を続けることを表す定型表現は persist in doing である。in は前置詞なので、後ろには動名詞 testing が置かれる。名詞 persistence は「粘り強さ・持続」である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "of は the process of testing（試験の過程）などで名詞に説明を加えるが、persist にこの形では続かない。continue to do のように不定詞を続ける形とも区別する。for は The noise persisted for hours. のように、状態の続いた期間を示せる。"
+      ],
+      "source": [
+        "Cambridge Dictionary",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/persist",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/persistence"
+      ]
+    },
+    {
+      "id": "modest",
+      "conceptId": "modest",
+      "question": [
+        "The change brought a modest increase in sales: just two extra orders a month.",
+        {
+          "type": "br"
+        },
+        "この modest に最も近い意味はどれか。"
+      ],
+      "answer": "比較的小さな",
+      "choices": [
+        [
+          "予想外の"
+        ],
+        [
+          "比較的小さな"
+        ],
+        [
+          "急激な"
+        ],
+        [
+          "自慢をしない"
+        ]
+      ],
+      "explanation": [
+        "「その変更で売上はわずかに増えた。月に注文がたった2件増えただけだった。」後半の just two extra orders が、増加の規模を具体化している。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "modest が人を修飾すれば「自分の能力をひけらかさない、謙虚な」という意味になる。ここで修飾されるのは数量の変化を表す increase なので、「控えめな規模の」と読む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "増加の速さや予測からのずれについては記述がない。名詞 modesty は、She accepted the award with modesty. のように謙虚な態度を表せる。"
+      ],
+      "source": [
+        "Cambridge Dictionary",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/modest",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/modesty"
+      ]
+    },
+    {
+      "id": "relief",
+      "conceptId": "relief",
+      "question": [
+        "I thought I had deleted the only copy of the recording. When I found a backup, I felt ＿＿＿ because the recording was safe.",
+        {
+          "type": "br"
+        },
+        "心配の原因がなくなったことを最も直接に表す語はどれか。"
+      ],
+      "answer": "relieved",
+      "choices": [
+        [
+          "relieved"
+        ],
+        [
+          "disappointed"
+        ],
+        [
+          "comforted"
+        ],
+        [
+          "ashamed"
+        ]
+      ],
+      "explanation": [
+        "「録音の唯一のコピーを消してしまったと思った。バックアップを見つけ、録音が無事だと分かってほっとした。」",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "relieved は恐れていた事態が起こらないと分かったときなどの安堵を表す。名詞は relief で、to my relief は「ほっとしたことに」を意味する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "comforted は慰めや心の支えを得たことに焦点を当てる。例えば録音が戻らなくても、友人の言葉に慰められれば felt comforted と言える。ashamed は恥ずかしさ、disappointed は期待が外れた失望で、いずれも発見後の理由と合わない。"
+      ],
+      "source": [
+        "Cambridge Dictionary",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/relieved",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/comfort"
+      ]
+    },
+    {
+      "id": "stand",
+      "conceptId": "stand",
+      "question": [
+        "On this map, a small triangle stands for a campsite.",
+        {
+          "type": "br"
+        },
+        "この文の stands for と置き換えられるものはどれか。"
+      ],
+      "answer": "represents",
+      "choices": [
+        [
+          "looks for"
+        ],
+        [
+          "represents"
+        ],
+        [
+          "tolerates"
+        ],
+        [
+          "stands beside"
+        ]
+      ],
+      "explanation": [
+        "「この地図では、小さな三角形がキャンプ場を表している。」主語は記号、目的語は記号の指す対象である。この関係を1語で表すと represents になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "略語を尋ねる What does the letter P stand for? でも同じ意味になる。疑問文では does が時制と主語との一致を担うため、stand は原形である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "stand for には I will not stand for such behavior. のように「我慢する」の用法もある。ここで三角形が何かに耐えるとは読めない。stands beside は「隣に立つ」、looks for は「探す」である。"
+      ],
+      "source": [
+        "Cambridge Dictionary",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/stand-for",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/represent"
+      ]
+    },
+    {
+      "id": "emotion",
+      "conceptId": "emotion",
+      "question": [
+        "A pianist feared the hall would be empty. Just before she began, she saw that every seat was taken. She breathed a sigh of relief. After the concert, the organizer thanked her for saving the evening.",
+        {
+          "type": "br"
+        },
+        "演奏者の開演前の感情の変化はどれか。"
+      ],
+      "answer": "anxious → relieved",
+      "choices": [
+        [
+          "relieved → grateful"
+        ],
+        [
+          "grateful → anxious"
+        ],
+        [
+          "anxious → disappointed"
+        ],
+        [
+          "anxious → relieved"
+        ]
+      ],
+      "explanation": [
+        "「ピアニストは会場が空席だらけになるのを恐れていた。演奏を始める直前に満席だと分かり、安堵のため息をついた。終演後、主催者は公演を救ってくれた彼女に感謝した。」",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "最初の feared と次の a sigh of relief が、同じ人物の不安と安堵を示す。every seat was taken は「席がすべて埋まっていた」という意味で、心配していた空席が解消されたことを裏付ける。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "最後の thanked の主語は the organizer であり、感謝を示したのは主催者である。grateful を演奏者の感情に移してはいけない。満席は望んだ結果なので disappointed も合わない。"
+      ],
+      "source": [
+        "Cambridge Dictionary",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/anxious",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/relieved",
+        {
+          "type": "br"
+        },
+        "https://dictionary.cambridge.org/dictionary/english/grateful"
+      ]
+    },
+    {
+      "id": "participle",
+      "conceptId": "participle",
+      "question": [
+        "The samples collected near the waterfall contained very little salt.",
+        {
+          "type": "br"
+        },
+        "collected near the waterfall を意味を保って節に書き換えるとどれか。"
+      ],
+      "answer": "that were collected near the waterfall",
+      "choices": [
+        [
+          "that were collected near the waterfall"
+        ],
+        [
+          "that were collecting near the waterfall"
+        ],
+        [
+          "that collected near the waterfall"
+        ],
+        [
+          "that had to collect near the waterfall"
+        ]
+      ],
+      "explanation": [
+        "「滝の近くで採取された試料には、塩分がほとんど含まれていなかった。」まず主節の骨格 The samples contained very little salt. を取り出す。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"126\" viewBox=\"0 0 360 126\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"126\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">主語の中心と述語動詞</text><rect x=\"9\" y=\"35\" width=\"119\" height=\"33\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"69\" y=\"57\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#1460a0\">The samples</text><line x1=\"136\" y1=\"51\" x2=\"219\" y2=\"51\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"219\" y1=\"51\" x2=\"211.9\" y2=\"54.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"219\" y1=\"51\" x2=\"211.9\" y2=\"47.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><rect x=\"228\" y=\"35\" width=\"120\" height=\"33\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"288\" y=\"57\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#1460a0\">contained</text><line x1=\"69\" y1=\"92\" x2=\"69\" y2=\"71\" stroke=\"#007568\" stroke-width=\"2\"/><line x1=\"69\" y1=\"71\" x2=\"72.7\" y2=\"78.1\" stroke=\"#007568\" stroke-width=\"2\"/><line x1=\"69\" y1=\"71\" x2=\"65.3\" y2=\"78.1\" stroke=\"#007568\" stroke-width=\"2\"/><text x=\"175\" y=\"113\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#007568\">collected near the waterfall</text></svg>",
+          "alt": "主語の中心は samples。collected 以下が samples を修飾し、主節の動詞は contained。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "試料は人が採取する対象なので受動態を使う。複数の samples を先行詞として that were collected ... と展開できる。過去分詞だけで時制が決まるわけではなく、ここでは過去の採取と分析の文脈に合わせて were を用いた。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "that collected と that were collecting は能動の形で、試料を採取の対象として表せない。had to collect はさらに「集める必要があった」という義務を加えてしまう。"
+      ],
+      "source": [
+        "British Council, LearnEnglish, Participle clauses",
+        {
+          "type": "br"
+        },
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "vocabulary",
+      "label": "英語　文脈・品詞・感情の読み分け",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "version": 3,
+  "title": "物理　条件から選ぶ基本法則",
+  "description": "熱・電気・波・光・原子・電磁気。系の境界や向きを図と式で確かめる。",
+  "table": [
+    {
+      "id": "heat",
+      "conceptId": "heat",
+      "question": [
+        "一定量の単原子分子理想気体を、圧力100 kPaで体積1.0 Lから3.0 Lまで準静的に膨張させる。体積変化による仕事だけを考えると、気体が吸収した熱量はどれか。"
+      ],
+      "answer": "500 J",
+      "choices": [
+        [
+          "300 J"
+        ],
+        [
+          "500 J"
+        ],
+        [
+          "100 J"
+        ],
+        [
+          "200 J"
+        ]
+      ],
+      "explanation": [
+        "気体を系とする。外部へした仕事 W_out は P–V 図で経路の下の面積に等しい。1 kPa・L は 10³ Pa × 10⁻³ m³ ＝ 1 J なので、そのまま掛け算できる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"197\" viewBox=\"0 0 360 197\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"197\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"21\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#102f4e\">気体の状態変化</text><line x1=\"51\" y1=\"163\" x2=\"330\" y2=\"163\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"330\" y1=\"163\" x2=\"322.9\" y2=\"166.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"330\" y1=\"163\" x2=\"322.9\" y2=\"159.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"51\" y1=\"163\" x2=\"51\" y2=\"29\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"51\" y1=\"29\" x2=\"54.7\" y2=\"36.1\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"51\" y1=\"29\" x2=\"47.3\" y2=\"36.1\" stroke=\"#102f4e\" stroke-width=\"2\"/><text x=\"45\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">P / kPa</text><text x=\"323\" y=\"187\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">V / L</text><rect x=\"119\" y=\"63\" width=\"136\" height=\"100\" rx=\"0\" fill=\"#dbf2ef\"/><line x1=\"51\" y1=\"63\" x2=\"119\" y2=\"63\" stroke=\"#456078\" stroke-width=\"1\"/><text x=\"28\" y=\"69\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">100</text><line x1=\"119\" y1=\"63\" x2=\"203\" y2=\"63\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"203\" y1=\"63\" x2=\"195.9\" y2=\"66.7\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"203\" y1=\"63\" x2=\"195.9\" y2=\"59.3\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"203\" y1=\"63\" x2=\"255\" y2=\"63\" stroke=\"#007568\" stroke-width=\"3\"/><circle cx=\"119\" cy=\"63\" r=\"4\" fill=\"#102f4e\"/><circle cx=\"255\" cy=\"63\" r=\"4\" fill=\"#102f4e\"/><text x=\"119\" y=\"51\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">A</text><text x=\"255\" y=\"51\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">B</text><text x=\"119\" y=\"184\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">1.0</text><text x=\"255\" y=\"184\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">3.0</text><text x=\"187\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"17\" font-weight=\"400\" fill=\"#007568\">200 J</text><text x=\"38\" y=\"181\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">0</text></svg>",
+          "alt": "圧力100 kPaのまま1.0 Lから3.0 Lへ膨張。経路の下の長方形の面積が200 J。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "W_out ＝ PΔV ＝ 100 × 2.0 ＝ 200 J",
+        {
+          "type": "br"
+        },
+        "単原子分子理想気体では U ＝ (3/2)nRT ＝ (3/2)PV。定圧なので ΔU ＝ (3/2)PΔV ＝ 300 J。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "第一法則 ΔU ＝ Q_in − W_out より、Q_in ＝ 300 ＋ 200 ＝ 500 J。300 Jは内部エネルギーの増加分、200 Jは仕事だけである。気体は仕事をして外部にもエネルギーを渡すので、熱量を求める段階では両者を足す。"
+      ],
+      "source": [
+        "OpenStax, College Physics 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/college-physics-2e/pages/15-section-summary"
+      ]
+    },
+    {
+      "id": "engine",
+      "conceptId": "engine",
+      "question": [
+        "熱機関が1サイクルごとに高温熱源から800 Jを受け取り、低温熱源に560 Jを放出する。他に熱の出入りはない。熱効率はどれか。"
+      ],
+      "answer": "30％",
+      "choices": [
+        [
+          "約43％"
+        ],
+        [
+          "70％"
+        ],
+        [
+          "30％"
+        ],
+        [
+          "100％"
+        ]
+      ],
+      "explanation": [
+        "1サイクルで作動物質は元の状態へ戻る。内部エネルギーの変化は0なので、吸収した熱のうち放出されなかった分が正味の仕事になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"205\" viewBox=\"0 0 360 205\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"205\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"10\" y=\"54\" width=\"83\" height=\"42\" rx=\"4\" fill=\"#fff0de\"/><text x=\"51\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#ac451c\">高温源</text><line x1=\"97\" y1=\"75\" x2=\"149\" y2=\"75\" stroke=\"#ac451c\" stroke-width=\"3\"/><line x1=\"149\" y1=\"75\" x2=\"141.9\" y2=\"78.7\" stroke=\"#ac451c\" stroke-width=\"3\"/><line x1=\"149\" y1=\"75\" x2=\"141.9\" y2=\"71.3\" stroke=\"#ac451c\" stroke-width=\"3\"/><text x=\"121\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#ac451c\">800 J</text><rect x=\"153\" y=\"54\" width=\"70\" height=\"42\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"188\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">機関</text><line x1=\"227\" y1=\"75\" x2=\"295\" y2=\"75\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"295\" y1=\"75\" x2=\"287.9\" y2=\"78.7\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"295\" y1=\"75\" x2=\"287.9\" y2=\"71.3\" stroke=\"#007568\" stroke-width=\"3\"/><text x=\"264\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">240 J</text><text x=\"322\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">仕事</text><line x1=\"188\" y1=\"101\" x2=\"188\" y2=\"148\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"188\" y1=\"148\" x2=\"184.3\" y2=\"140.9\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"188\" y1=\"148\" x2=\"191.7\" y2=\"140.9\" stroke=\"#1460a0\" stroke-width=\"3\"/><text x=\"218\" y=\"130\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#1460a0\">560 J</text><rect x=\"146\" y=\"153\" width=\"84\" height=\"36\" rx=\"4\" fill=\"#dce7f1\"/><text x=\"188\" y=\"176\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">低温源</text></svg>",
+          "alt": "800 Jの吸熱が正味仕事240 Jと放熱560 Jに分かれる。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "正味仕事 ＝ W_out − W_in ＝ Q_in − Q_out",
+        {
+          "type": "br"
+        },
+        "＝ 800 − 560 ＝ 240 J",
+        {
+          "type": "br"
+        },
+        "熱効率 η ＝ 正味仕事 / Q_in ＝ 240/800 ＝ 0.30",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "70％は捨てた熱の割合。約43％は放熱量を分母にした値である。熱の差を分母にすると常に100％になり、投入した熱の何割を仕事にできたかを測れない。"
+      ],
+      "source": [
+        "OpenStax, College Physics 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/college-physics-2e/pages/15-section-summary"
+      ]
+    },
+    {
+      "id": "capacitor",
+      "conceptId": "capacitor",
+      "question": [
+        "充電後に電池を外して両極板を孤立させた平行板コンデンサーで、極板間隔を2倍にする。面積と誘電率は一定で、端効果と漏電を無視する。静電エネルギーは何倍になるか。"
+      ],
+      "answer": "2倍",
+      "choices": [
+        [
+          "変わらない"
+        ],
+        [
+          "2倍"
+        ],
+        [
+          "4倍"
+        ],
+        [
+          "1/2倍"
+        ]
+      ],
+      "explanation": [
+        "電池を外したので各極板と外部との間で電荷が移動せず、電荷の大きさ Q は一定である。容量は C ＝ εS/d だから、間隔を2倍にすると半分になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"184\" viewBox=\"0 0 360 184\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"184\" rx=\"8\" fill=\"#ffffff\"/><text x=\"84\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">初め</text><line x1=\"66.5\" y1=\"42\" x2=\"66.5\" y2=\"137\" stroke=\"#ac451c\" stroke-width=\"4\"/><text x=\"51.5\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#ac451c\">＋</text><text x=\"51.5\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#ac451c\">＋</text><text x=\"51.5\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#ac451c\">＋</text><line x1=\"101.5\" y1=\"42\" x2=\"101.5\" y2=\"137\" stroke=\"#1460a0\" stroke-width=\"4\"/><text x=\"116.5\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#1460a0\">−</text><text x=\"116.5\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#1460a0\">−</text><text x=\"116.5\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#1460a0\">−</text><line x1=\"66.5\" y1=\"150\" x2=\"101.5\" y2=\"150\" stroke=\"#102f4e\" stroke-width=\"2\"/><text x=\"84\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">d</text><text x=\"272\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">広げた後</text><line x1=\"237.0\" y1=\"42\" x2=\"237.0\" y2=\"137\" stroke=\"#ac451c\" stroke-width=\"4\"/><text x=\"222.0\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#ac451c\">＋</text><text x=\"222.0\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#ac451c\">＋</text><text x=\"222.0\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#ac451c\">＋</text><line x1=\"307.0\" y1=\"42\" x2=\"307.0\" y2=\"137\" stroke=\"#1460a0\" stroke-width=\"4\"/><text x=\"322.0\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#1460a0\">−</text><text x=\"322.0\" y=\"88\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#1460a0\">−</text><text x=\"322.0\" y=\"116\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#1460a0\">−</text><line x1=\"237.0\" y1=\"150\" x2=\"307.0\" y2=\"150\" stroke=\"#102f4e\" stroke-width=\"2\"/><text x=\"272\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#102f4e\">2d</text><line x1=\"147\" y1=\"90\" x2=\"205\" y2=\"90\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"205\" y1=\"90\" x2=\"197.9\" y2=\"93.7\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"205\" y1=\"90\" x2=\"197.9\" y2=\"86.3\" stroke=\"#456078\" stroke-width=\"2\"/></svg>",
+          "alt": "極板間隔がdから2dになっても両極板の正負の電荷量は変わらない。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "U ＝ Q²/(2C) に C/2 を代入すると U′ ＝ 2U。増えた分は、引き合う極板を離すために外部がした仕事に由来する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "電池をつなぎ電圧 V を一定にすれば U ＝ CV²/2 から半分になる。今回は V も2倍になるため、V²だけ見て4倍とするのも、Qだけ見て不変とするのも誤りである。"
+      ],
+      "source": [
+        "OpenStax, College Physics 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/college-physics-2e/pages/19-section-summary"
+      ]
+    },
+    {
+      "id": "doppler",
+      "conceptId": "doppler",
+      "question": [
+        "静止した空気中で音速を c、音源の振動数を f とする。音源が静止した観測者へ速さ u（0 ＜ u ＜ c）で直進するとき、観測者に届く音の波長はどれか。"
+      ],
+      "answer": "(c − u)/f",
+      "choices": [
+        [
+          "c²/((c ＋ u)f)"
+        ],
+        [
+          "(c ＋ u)/f"
+        ],
+        [
+          "c/f"
+        ],
+        [
+          "(c − u)/f"
+        ]
+      ],
+      "explanation": [
+        "1周期 T ＝ 1/f の間に、先に出た波面は cT 進む。次の波を出す位置も観測者に向けて uT だけ進む。したがって前方での間隔は cT − uT となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"188\" viewBox=\"0 0 360 188\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"188\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">右向きに進む波面の間隔</text><text x=\"9\" y=\"62\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">音源が静止</text><circle cx=\"124\" cy=\"57\" r=\"6\" fill=\"#ac451c\"/><line x1=\"166\" y1=\"40\" x2=\"166\" y2=\"74\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"214\" y1=\"40\" x2=\"214\" y2=\"74\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"262\" y1=\"40\" x2=\"262\" y2=\"74\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"310\" y1=\"40\" x2=\"310\" y2=\"74\" stroke=\"#1460a0\" stroke-width=\"3\"/><text x=\"9\" y=\"132\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">音源が右へ移動</text><circle cx=\"124\" cy=\"127\" r=\"6\" fill=\"#ac451c\"/><line x1=\"125\" y1=\"105\" x2=\"155\" y2=\"105\" stroke=\"#ac451c\" stroke-width=\"2\"/><line x1=\"155\" y1=\"105\" x2=\"147.9\" y2=\"108.7\" stroke=\"#ac451c\" stroke-width=\"2\"/><line x1=\"155\" y1=\"105\" x2=\"147.9\" y2=\"101.3\" stroke=\"#ac451c\" stroke-width=\"2\"/><line x1=\"166\" y1=\"110\" x2=\"166\" y2=\"144\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"202\" y1=\"110\" x2=\"202\" y2=\"144\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"238\" y1=\"110\" x2=\"238\" y2=\"144\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"274\" y1=\"110\" x2=\"274\" y2=\"144\" stroke=\"#1460a0\" stroke-width=\"3\"/><text x=\"180\" y=\"172\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#456078\">青線は連続する圧縮部（模式図）</text></svg>",
+          "alt": "動く音源の進行方向では、静止時より波面が密になる。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "波長 λ ＝ (c − u)/f。波は空気に対して速さ c で進むので観測振動数は c/λ ＝ cf/(c − u) と高くなる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "プラス符号は後方の波長を表す。音源が静止して観測者だけが動く場合は波長が c/f のままである。観測者が速さ u で近づく例では、観測振動数は (c ＋ u)f/c になる。これで c を割った c²/((c ＋ u)f) は、音源が動く今回の波長には使えない。"
+      ],
+      "source": [
+        "OpenStax, College Physics 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms"
+      ]
+    },
+    {
+      "id": "lens",
+      "conceptId": "lens",
+      "question": [
+        "焦点距離12 cmの薄い凸レンズの左6 cmに小さな実物体を置く。左から右へ進む光がレンズを通ったとき、像はどこにできるか。"
+      ],
+      "answer": "左12 cmに正立の虚像",
+      "choices": [
+        [
+          "左6 cmに正立の虚像"
+        ],
+        [
+          "右12 cmに倒立の実像"
+        ],
+        [
+          "左12 cmに正立の虚像"
+        ],
+        [
+          "右4 cmに倒立の実像"
+        ]
+      ],
+      "explanation": [
+        "物体が焦点よりレンズに近いので、出射光は広がって進む。通過後の光線を逆向きに延長すると、物体側で交わる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"207\" viewBox=\"0 0 360 207\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"207\" rx=\"8\" fill=\"#ffffff\"/><line x1=\"12\" y1=\"123\" x2=\"348\" y2=\"123\" stroke=\"#456078\" stroke-width=\"1\"/><path d=\"M174 32 Q151 120 174 180 Q197 120 174 32\" stroke=\"#1460a0\" stroke-width=\"1.5\" fill=\"#d9eafa\"/><circle cx=\"94\" cy=\"123\" r=\"3\" fill=\"#102f4e\"/><text x=\"94\" y=\"143\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">F</text><circle cx=\"254\" cy=\"123\" r=\"3\" fill=\"#102f4e\"/><text x=\"254\" y=\"143\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">F</text><line x1=\"134\" y1=\"123\" x2=\"134\" y2=\"88\" stroke=\"#102f4e\" stroke-width=\"3\"/><line x1=\"134\" y1=\"88\" x2=\"137.7\" y2=\"95.1\" stroke=\"#102f4e\" stroke-width=\"3\"/><line x1=\"134\" y1=\"88\" x2=\"130.3\" y2=\"95.1\" stroke=\"#102f4e\" stroke-width=\"3\"/><line x1=\"94\" y1=\"123\" x2=\"94\" y2=\"53\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"94\" y1=\"53\" x2=\"97.7\" y2=\"60.1\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"94\" y1=\"53\" x2=\"90.3\" y2=\"60.1\" stroke=\"#007568\" stroke-width=\"3\"/><text x=\"76\" y=\"43\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#007568\">虚像</text><text x=\"133\" y=\"157\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">物体</text><text x=\"214\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#1460a0\">凸レンズ</text><path d=\"M134 88 H174 L326 154.5\" stroke=\"#ac451c\" stroke-width=\"2\" fill=\"none\"/><path d=\"M134 88 L254 193\" stroke=\"#1460a0\" stroke-width=\"2\" fill=\"none\"/><line x1=\"94\" y1=\"53.0\" x2=\"99\" y2=\"55.1875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/><line x1=\"94\" y1=\"53.0\" x2=\"99\" y2=\"57.375\" stroke=\"#1460a0\" stroke-width=\"1.6\"/><line x1=\"102\" y1=\"56.5\" x2=\"107\" y2=\"58.6875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/><line x1=\"102\" y1=\"60.0\" x2=\"107\" y2=\"64.375\" stroke=\"#1460a0\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"60.0\" x2=\"115\" y2=\"62.1875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"67.0\" x2=\"115\" y2=\"71.375\" stroke=\"#1460a0\" stroke-width=\"1.6\"/><line x1=\"118\" y1=\"63.5\" x2=\"123\" y2=\"65.6875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/><line x1=\"118\" y1=\"74.0\" x2=\"123\" y2=\"78.375\" stroke=\"#1460a0\" stroke-width=\"1.6\"/><line x1=\"126\" y1=\"67.0\" x2=\"131\" y2=\"69.1875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/><line x1=\"126\" y1=\"81.0\" x2=\"131\" y2=\"85.375\" stroke=\"#1460a0\" stroke-width=\"1.6\"/><line x1=\"134\" y1=\"70.5\" x2=\"139\" y2=\"72.6875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/><line x1=\"142\" y1=\"74.0\" x2=\"147\" y2=\"76.1875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"77.5\" x2=\"155\" y2=\"79.6875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/><line x1=\"158\" y1=\"81.0\" x2=\"163\" y2=\"83.1875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/><line x1=\"166\" y1=\"84.5\" x2=\"171\" y2=\"86.6875\" stroke=\"#ac451c\" stroke-width=\"1.6\"/></svg>",
+          "alt": "物体が左焦点Fとレンズの間にあり、光線の逆延長が左方で交わって2倍の正立虚像をつくる。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "物体距離 a ＝ 6 cm、焦点距離 f ＝ 12 cm とし、像距離 b は右を正とする。",
+        {
+          "type": "br"
+        },
+        "1/b ＝ 1/f − 1/a ＝ 1/12 − 1/6 ＝ −1/12",
+        {
+          "type": "br"
+        },
+        "よって b ＝ −12 cm、横倍率 −b/a ＝ ＋2。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "負の像距離は左側、正の倍率は正立を意味する。右4 cmという値は逆数を足した結果である。像が元の物体より遠くに見えても、左側にスクリーンを置いてその虚像を映すことはできない。"
+      ],
+      "source": [
+        "OpenStax, College Physics 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses"
+      ]
+    },
+    {
+      "id": "photoelectric",
+      "conceptId": "photoelectric",
+      "question": [
+        "金属に限界振動数を超える単色光を当てる。振動数を一定に保って光の強度だけを2倍にしたとき、光電子の最大運動エネルギーと飽和光電流はどうなるか。通常の1光子過程を考え、量子効率と照射面積は一定とする。"
+      ],
+      "answer": "最大値は不変、電流は2倍",
+      "choices": [
+        [
+          "最大値は不変、電流は2倍"
+        ],
+        [
+          "最大値は2倍、電流は不変"
+        ],
+        [
+          "両方とも2倍"
+        ],
+        [
+          "両方とも不変"
+        ]
+      ],
+      "explanation": [
+        "光子1個のエネルギーは hν である。金属から電子を取り出すのに必要な最小エネルギーを仕事関数 Φ とすると、最大運動エネルギーは K_max ＝ hν − Φ である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ν も Φ も一定なので K_max は変わらない。一方、同じ面積に毎秒届く光エネルギーは2倍になる。1個当たりが同じなら、届く光子数が2倍である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "量子効率一定なら毎秒放出される電子数も2倍になる。全ての放出電子を集める飽和光電流は2倍である。最大運動エネルギーを変えるには、例えば光の振動数を変える。"
+      ],
+      "source": [
+        "OpenStax, College Physics 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/college-physics-2e/pages/29-2-the-photoelectric-effect"
+      ]
+    },
+    {
+      "id": "magnetic",
+      "conceptId": "magnetic",
+      "question": [
+        "電場がない領域で、電子の速度ベクトル v は紙面の右向き、磁束密度ベクトル B は紙面の上向きである。この瞬間の電子に働く磁気力の向きはどれか。"
+      ],
+      "answer": "紙面の奥",
+      "choices": [
+        [
+          "紙面の手前"
+        ],
+        [
+          "紙面の右"
+        ],
+        [
+          "紙面の上"
+        ],
+        [
+          "紙面の奥"
+        ]
+      ],
+      "explanation": [
+        "右を x、上を y、手前を z とする右手系を取る。ローレンツ力の磁場項は次式である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "katex",
+          "value": "\\vec F=q(\\vec v\\times\\vec B)"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"173\" viewBox=\"0 0 360 173\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"173\" rx=\"8\" fill=\"#ffffff\"/><line x1=\"113\" y1=\"122\" x2=\"263\" y2=\"122\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"263\" y1=\"122\" x2=\"255.9\" y2=\"125.7\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"263\" y1=\"122\" x2=\"255.9\" y2=\"118.3\" stroke=\"#1460a0\" stroke-width=\"3\"/><line x1=\"113\" y1=\"122\" x2=\"113\" y2=\"25\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"113\" y1=\"25\" x2=\"116.7\" y2=\"32.1\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"113\" y1=\"25\" x2=\"109.3\" y2=\"32.1\" stroke=\"#007568\" stroke-width=\"3\"/><text x=\"283\" y=\"129\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"400\" fill=\"#1460a0\">v</text><text x=\"93\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"18\" font-weight=\"400\" fill=\"#007568\">B</text><circle cx=\"113\" cy=\"122\" r=\"12\" fill=\"#ac451c\"/><circle cx=\"113\" cy=\"122\" r=\"10\" fill=\"white\"/><circle cx=\"113\" cy=\"122\" r=\"4\" fill=\"#ac451c\"/><text x=\"182\" y=\"156\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#ac451c\">v × B は紙面の手前向き</text></svg>",
+          "alt": "速度は右、磁場は上。速度と磁束密度の外積は手前に向く。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "右手系で x 方向と y 方向の外積は z 方向。ここまでで得たのは正電荷に対する向きである。電子は q ＝ −e なので、力は反対の奥を向く。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "力は速度と磁束密度の両方に垂直である。したがって上向きと右向きは除ける。磁場だけなら力と速度の内積が0で、速さは変化しない。"
+      ],
+      "source": [
+        "OpenStax, College Physics 2e",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/college-physics-2e/pages/22-section-summary"
+      ]
+    },
+    {
+      "id": "emf",
+      "conceptId": "emf",
+      "question": [
+        "実験室系で、紙面内で上下に延びる導体棒が右向きに等速運動する。磁場は一様で紙面の奥向き。外部回路につながず電荷の偏りが定常になったとき、棒の両端の電位はどうなるか。"
+      ],
+      "answer": "上端の方が高い",
+      "choices": [
+        [
+          "下端の方が高い"
+        ],
+        [
+          "等電位になる"
+        ],
+        [
+          "上端の方が高い"
+        ],
+        [
+          "棒の速さによって高い側が逆転する"
+        ]
+      ],
+      "explanation": [
+        "右を x、上を y、紙面の手前を z とする。棒の速度と磁束密度の外積は x 方向と −z 方向の外積なので上向きになる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"211\" viewBox=\"0 0 360 211\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"211\" rx=\"8\" fill=\"#ffffff\"/><circle cx=\"55\" cy=\"38\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"50\" y1=\"33\" x2=\"60\" y2=\"43\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"60\" y1=\"33\" x2=\"50\" y2=\"43\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"38\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"105\" y1=\"33\" x2=\"115\" y2=\"43\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"115\" y1=\"33\" x2=\"105\" y2=\"43\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"38\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"215\" y1=\"33\" x2=\"225\" y2=\"43\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"225\" y1=\"33\" x2=\"215\" y2=\"43\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"38\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"270\" y1=\"33\" x2=\"280\" y2=\"43\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"280\" y1=\"33\" x2=\"270\" y2=\"43\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"82\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"50\" y1=\"77\" x2=\"60\" y2=\"87\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"60\" y1=\"77\" x2=\"50\" y2=\"87\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"82\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"105\" y1=\"77\" x2=\"115\" y2=\"87\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"115\" y1=\"77\" x2=\"105\" y2=\"87\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"82\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"215\" y1=\"77\" x2=\"225\" y2=\"87\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"225\" y1=\"77\" x2=\"215\" y2=\"87\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"82\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"270\" y1=\"77\" x2=\"280\" y2=\"87\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"280\" y1=\"77\" x2=\"270\" y2=\"87\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"55\" cy=\"126\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"50\" y1=\"121\" x2=\"60\" y2=\"131\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"60\" y1=\"121\" x2=\"50\" y2=\"131\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"126\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"105\" y1=\"121\" x2=\"115\" y2=\"131\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"115\" y1=\"121\" x2=\"105\" y2=\"131\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"126\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"215\" y1=\"121\" x2=\"225\" y2=\"131\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"225\" y1=\"121\" x2=\"215\" y2=\"131\" stroke=\"#456078\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"126\" r=\"10\" fill=\"#eff6fa\"/><line x1=\"270\" y1=\"121\" x2=\"280\" y2=\"131\" stroke=\"#456078\" stroke-width=\"2\"/><line x1=\"280\" y1=\"121\" x2=\"270\" y2=\"131\" stroke=\"#456078\" stroke-width=\"2\"/><rect x=\"156\" y=\"20\" width=\"18\" height=\"130\" rx=\"2\" fill=\"#dce7f1\"/><line x1=\"165\" y1=\"127\" x2=\"165\" y2=\"45\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"165\" y1=\"45\" x2=\"168.7\" y2=\"52.1\" stroke=\"#007568\" stroke-width=\"3\"/><line x1=\"165\" y1=\"45\" x2=\"161.3\" y2=\"52.1\" stroke=\"#007568\" stroke-width=\"3\"/><text x=\"165\" y=\"16\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">上端</text><text x=\"165\" y=\"169\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">下端</text><line x1=\"176\" y1=\"61\" x2=\"257\" y2=\"61\" stroke=\"#ac451c\" stroke-width=\"3\"/><line x1=\"257\" y1=\"61\" x2=\"249.9\" y2=\"64.7\" stroke=\"#ac451c\" stroke-width=\"3\"/><line x1=\"257\" y1=\"61\" x2=\"249.9\" y2=\"57.3\" stroke=\"#ac451c\" stroke-width=\"3\"/><text x=\"261\" y=\"54\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#ac451c\">v</text><text x=\"180\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"400\" fill=\"#456078\">× は紙面の奥向きの磁場</text></svg>",
+          "alt": "棒は右へ動き、磁場は紙面の奥向き。正電荷に働く磁気力は上向き。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "電子は負に帯電しているので下向きに偏り、下端が負、上端が正となる。開回路で電流が止まるのは電場が生じて磁気力とつり合うためである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "katex",
+          "value": "\\vec E=-\\vec v\\times\\vec B"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "katex",
+          "value": "V_{\\mathrm{top}}-V_{\\mathrm{bottom}}=\\int_{\\mathrm{bottom}}^{\\mathrm{top}}(\\vec v\\times\\vec B)\\cdot d\\vec l>0"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "積分は下端から上端に向ける。速さだけを変えても極性は変わらず、運動方向または磁場の一方を反転すると逆転する。"
+      ],
+      "source": [
+        "OpenStax, College Physics",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/college-physics/pages/23-section-summary"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "fundamentals",
+      "label": "物理　条件から選ぶ基本法則",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

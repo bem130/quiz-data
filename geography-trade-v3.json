@@ -1,0 +1,613 @@
+{
+  "version": 3,
+  "title": "地理　各国の輸出品・国内の作物・統計の読み方",
+  "description": "HS 6桁の輸出額、4品目の国内生産量、輸出と生産、指数と実量を比較する。",
+  "table": [
+    {
+      "id": "exports-bra",
+      "conceptId": "exports-bra",
+      "question": [
+        "2023年、ブラジルの対世界輸出額で第1位の品目はどれか。世界銀行 WITS のHS 6桁分類で比べる。"
+      ],
+      "answer": "大豆",
+      "choices": [
+        [
+          "鉄鉱石・精鉱（非凝結）"
+        ],
+        [
+          "大豆"
+        ],
+        [
+          "原油"
+        ],
+        [
+          "とうもろこし（種子用を除く）"
+        ]
+      ],
+      "explanation": [
+        "南米東部のブラジルでは、中西部の大規模な耕地から港へ大豆を運び、搾油や飼料向けに輸出する。2023年の輸出額は大豆だけで約532億米ドルに達した。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">ブラジルの上位3品目</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">億米ドル・概数</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">大豆</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">532</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">原油</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"107.3\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">426</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">鉄鉱石・精鉱</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"68.76\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">273</text></svg>",
+          "alt": "ブラジルの上位3品目（億米ドル・概数）。大豆 532、原油 426、鉄鉱石・精鉱 273"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "沖合油田の原油や内陸の鉄鉱石も重要だが、この年の順位はそれぞれ2位、3位である。とうもろこしも有力な輸出作物で4位。農産物と鉱産物の両方が上位に入る点も国を識別する手掛かりになる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "HSは貿易品を分類するためのコードである。6桁の個別品目と、複数の品目を合算した産業別の輸出額は区別する。"
+      ],
+      "source": [
+        "世界銀行 WITS・UN Comtrade　ブラジルの対世界輸出、2023年（HS 6桁）",
+        {
+          "type": "br"
+        },
+        "https://wits.worldbank.org/CountryProfile/en/Country/BRA/Year/2023/Summarytext"
+      ]
+    },
+    {
+      "id": "exports-aus",
+      "conceptId": "exports-aus",
+      "question": [
+        "2023年、オーストラリアの対世界輸出額で第1位の品目はどれか。世界銀行 WITS のHS 6桁分類で比べる。"
+      ],
+      "answer": "鉄鉱石・精鉱（非凝結）",
+      "choices": [
+        [
+          "鉄鉱石・精鉱（非凝結）"
+        ],
+        [
+          "瀝青炭（非凝結）"
+        ],
+        [
+          "液化天然ガス"
+        ],
+        [
+          "金の半製品（貨幣用を除く）"
+        ]
+      ],
+      "explanation": [
+        "北西部のピルバラで産出する鉄鉱石を港まで鉄道で運び、東アジアの製鉄所などへ船で輸送する。鉱石中の鉄の量を問う統計と異なり、ここでは取引額を比べる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">オーストラリアの上位3品目</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">億米ドル・概数</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">鉄鉱石・精鉱</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">899</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">瀝青炭</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"100.76\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">676</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">液化天然ガス</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"73.78\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">495</text></svg>",
+          "alt": "オーストラリアの上位3品目（億米ドル・概数）。鉄鉱石・精鉱 899、瀝青炭 676、液化天然ガス 495"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "東部の石炭、北西部沖などの天然ガスも重要で、金の半製品は4位である。鉱物資源が並ぶ資料では、重量当たりの価格が大きく異なるため、重量の順位をそのまま金額に移せない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "HSは貿易品を分類するためのコードである。6桁の個別品目と、複数の品目を合算した産業別の輸出額は区別する。"
+      ],
+      "source": [
+        "世界銀行 WITS・UN Comtrade　オーストラリアの対世界輸出、2023年（HS 6桁）",
+        {
+          "type": "br"
+        },
+        "https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2023/Summarytext"
+      ]
+    },
+    {
+      "id": "exports-chl",
+      "conceptId": "exports-chl",
+      "question": [
+        "2023年、チリの対世界輸出額で第1位の品目はどれか。世界銀行 WITS のHS 6桁分類で比べる。"
+      ],
+      "answer": "銅鉱・精鉱",
+      "choices": [
+        [
+          "銅鉱・精鉱"
+        ],
+        [
+          "精製銅の陰極とその切断片"
+        ],
+        [
+          "生鮮サクランボ"
+        ],
+        [
+          "炭酸リチウム"
+        ]
+      ],
+      "explanation": [
+        "太平洋とアンデス山脈に挟まれたチリでは、銅鉱山から得た鉱石を選鉱し、銅の割合を高めた精鉱も輸出する。この銅鉱・精鉱が1位である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">チリの上位3品目</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">億米ドル・概数</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">銅鉱・精鉱</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">243</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">精製銅の陰極等</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"93.19\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">169</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">炭酸リチウム</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"29.78\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">54</text></svg>",
+          "alt": "チリの上位3品目（億米ドル・概数）。銅鉱・精鉱 243、精製銅の陰極等 169、炭酸リチウム 54"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "精製工程を経た陰極銅は別の品目で2位。塩湖資源に由来する炭酸リチウムが3位、北半球と収穫期がずれる生鮮サクランボが4位である。同じ銅が含まれていても加工段階を読む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "HSは貿易品を分類するためのコードである。6桁の個別品目と、複数の品目を合算した産業別の輸出額は区別する。"
+      ],
+      "source": [
+        "世界銀行 WITS・UN Comtrade　チリの対世界輸出、2023年（HS 6桁）",
+        {
+          "type": "br"
+        },
+        "https://wits.worldbank.org/CountryProfile/en/Country/CHL/Year/2023/Summarytext"
+      ]
+    },
+    {
+      "id": "exports-kor",
+      "conceptId": "exports-kor",
+      "question": [
+        "2023年、韓国の対世界輸出額で第1位の品目はどれか。世界銀行 WITS のHS 6桁分類で比べる。"
+      ],
+      "answer": "デジタル式モノリシック集積回路",
+      "choices": [
+        [
+          "石油製品（原油を除く該当区分）"
+        ],
+        [
+          "原油"
+        ],
+        [
+          "乗用車のうちその他の区分"
+        ],
+        [
+          "デジタル式モノリシック集積回路"
+        ]
+      ],
+      "explanation": [
+        "東アジアの韓国では、首都圏南部などに半導体の生産拠点が立地する。多数の電子素子を一つの基板上に形成する集積回路のうち、資料のデジタル式の区分が首位に来る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">韓国の上位3品目</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">億米ドル・概数</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">集積回路</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">858</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">石油製品</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"79.49\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">509</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">乗用車の一区分</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"37.79\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">242</text></svg>",
+          "alt": "韓国の上位3品目（億米ドル・概数）。集積回路 858、石油製品 509、乗用車の一区分 242"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "輸入原油を臨海部で精製して輸出できるため、産油国でなくても石油製品が上位に入る。原油そのものとは区別する。乗用車も重要だが、HS 6桁では複数の区分に分かれる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "HSは貿易品を分類するためのコードである。6桁の個別品目と、複数の品目を合算した産業別の輸出額は区別する。"
+      ],
+      "source": [
+        "世界銀行 WITS・UN Comtrade　韓国の対世界輸出、2023年（HS 6桁）",
+        {
+          "type": "br"
+        },
+        "https://wits.worldbank.org/CountryProfile/en/Country/KOR/Year/2023/Summarytext"
+      ]
+    },
+    {
+      "id": "exports-sau",
+      "conceptId": "exports-sau",
+      "question": [
+        "2023年、サウジアラビアの対世界輸出額で第1位の品目はどれか。世界銀行 WITS のHS 6桁分類で比べる。"
+      ],
+      "answer": "原油",
+      "choices": [
+        [
+          "石油製品（原油を除く該当区分）"
+        ],
+        [
+          "原油"
+        ],
+        [
+          "一次製品のポリプロピレン"
+        ],
+        [
+          "液化プロパン"
+        ]
+      ],
+      "explanation": [
+        "アラビア半島東部のペルシア湾側に大油田と積出港がある。採掘後の原油の輸出額は、2023年にはこの表の石油製品の区分の約2.9倍に達した。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">サウジアラビアの上位3品目</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">億米ドル・概数</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">原油</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1,760</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">石油製品</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"46.44\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">610</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">液化プロパン</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"7.23\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">95</text></svg>",
+          "alt": "サウジアラビアの上位3品目（億米ドル・概数）。原油 1,760、石油製品 610、液化プロパン 95"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "原油、精製した燃料などの石油製品、液化プロパン、合成樹脂のポリプロピレンは別の品目である。石油・ガスを産出する国が、加工度を高めた製品も輸出していることを読み取れる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "HSは貿易品を分類するためのコードである。6桁の個別品目と、複数の品目を合算した産業別の輸出額は区別する。"
+      ],
+      "source": [
+        "世界銀行 WITS・UN Comtrade　サウジアラビアの対世界輸出、2023年（HS 6桁）",
+        {
+          "type": "br"
+        },
+        "https://wits.worldbank.org/CountryProfile/en/Country/SAU/Year/2023/Summarytext"
+      ]
+    },
+    {
+      "id": "domestic-cn",
+      "conceptId": "domestic-cn",
+      "question": [
+        "2023年の中国で、次の4品目のうち生産量が重量で最も多いものはどれか。"
+      ],
+      "answer": "とうもろこし",
+      "choices": [
+        [
+          "とうもろこし"
+        ],
+        [
+          "小麦"
+        ],
+        [
+          "大豆"
+        ],
+        [
+          "米"
+        ]
+      ],
+      "explanation": [
+        "東北部などで栽培するとうもろこしは飼料需要も大きい。南方の稲作、華北の小麦作の印象が強くても、中国全土の収穫重量ではとうもろこしが両方を上回る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"171\" viewBox=\"0 0 360 171\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"171\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">中国　2023年</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">とうもろこし</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">288,842</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"95.85\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">206,603</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">小麦</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"63.37\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">136,590</text><text x=\"11\" y=\"148\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">大豆</text><rect x=\"130\" y=\"134\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"134\" width=\"9.04\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"148\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">19,491</text></svg>",
+          "alt": "中国　2023年（千t）。とうもろこし 288,842、米 206,603、小麦 136,590、大豆 19,491"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "最大のとうもろこしと2位の米の差は82,239千t。ここでは国内で品目を比較した。作物ごとの収穫面積を比べるには、各品目の単位面積当たり収量も必要になる。"
+      ],
+      "source": [
+        "総務省統計局『世界の統計2026』表4-3（2023年）",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ]
+    },
+    {
+      "id": "domestic-in",
+      "conceptId": "domestic-in",
+      "question": [
+        "2023年のインドで、次の4品目のうち生産量が重量で最も多いものはどれか。"
+      ],
+      "answer": "米",
+      "choices": [
+        [
+          "小麦"
+        ],
+        [
+          "米"
+        ],
+        [
+          "大豆"
+        ],
+        [
+          "とうもろこし"
+        ]
+      ],
+      "explanation": [
+        "多雨な東部などの米と、北西部などで冬の作期に栽培する小麦の両方が重要である。米は小麦の約1.9倍で、残る2品目の合計をも大きく上回る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"171\" viewBox=\"0 0 360 171\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"171\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">インド　2023年</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">206,727</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">小麦</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"71.66\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">110,554</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">とうもろこし</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"24.69\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">38,085</text><text x=\"11\" y=\"148\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">大豆</text><rect x=\"130\" y=\"134\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"134\" width=\"9.71\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"148\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">14,985</text></svg>",
+          "alt": "インド　2023年（千t）。米 206,727、小麦 110,554、とうもろこし 38,085、大豆 14,985"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "最大の米と2位の小麦の差は96,173千t。ここでは国内で品目を比較した。作物ごとの収穫面積を比べるには、各品目の単位面積当たり収量も必要になる。"
+      ],
+      "source": [
+        "総務省統計局『世界の統計2026』表4-3（2023年）",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ]
+    },
+    {
+      "id": "domestic-br",
+      "conceptId": "domestic-br",
+      "question": [
+        "2023年のブラジルで、次の4品目のうち生産量が重量で最も多いものはどれか。"
+      ],
+      "answer": "大豆",
+      "choices": [
+        [
+          "米"
+        ],
+        [
+          "大豆"
+        ],
+        [
+          "とうもろこし"
+        ],
+        [
+          "コーヒー豆"
+        ]
+      ],
+      "explanation": [
+        "ブラジルはコーヒー豆の世界最大の生産国でもある。ただし、国内の収穫重量で比較すると大豆ととうもろこしが突出する。世界での順位と、同じ国の中での量の大小は別の問いである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"171\" viewBox=\"0 0 360 171\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"171\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">ブラジル　2023年</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">大豆</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">152,144</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">とうもろこし</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"116.21\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">131,950</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"9.06\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">10,286</text><text x=\"11\" y=\"148\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">コーヒー豆</text><rect x=\"130\" y=\"134\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"134\" width=\"3.0\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"148\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3,405</text></svg>",
+          "alt": "ブラジル　2023年（千t）。大豆 152,144、とうもろこし 131,950、米 10,286、コーヒー豆 3,405"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "最大の大豆と2位のとうもろこしの差は20,194千t。ここでは国内で品目を比較した。作物ごとの収穫面積を比べるには、各品目の単位面積当たり収量も必要になる。"
+      ],
+      "source": [
+        "総務省統計局『世界の統計2026』表4-3（2023年）",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ]
+    },
+    {
+      "id": "wheat-flow",
+      "conceptId": "wheat-flow",
+      "question": [
+        "農林水産政策研究所のセミナー資料第3表（2023/24年度）で、小麦の生産量が最大の国と輸出量が最大の国を順に並べた組はどれか。"
+      ],
+      "answer": "中国 → ロシア",
+      "choices": [
+        [
+          "中国 → ロシア"
+        ],
+        [
+          "中国 → カナダ"
+        ],
+        [
+          "ロシア → 中国"
+        ],
+        [
+          "インド → オーストラリア"
+        ]
+      ],
+      "explanation": [
+        "国内で収穫した量と、国境を越えて販売した量を分ける。資料で生産量が最大なのは中国の1億3660万t。輸出量が最大なのはロシアの5100万tである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ロシアの生産量9150万tに対し、輸出量の割合は約56％。カナダやオーストラリアはこの比率が75％以上でも、輸出量そのものはロシアより小さい。インドも国内消費の大きな生産国である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "期首在庫＋生産＋輸入＝国内利用＋輸出＋期末在庫。国内利用や在庫変動もあるため、生産量だけでは輸出量は決まらない。資料公表時点の推計と後日の改訂値は区別する。"
+      ],
+      "source": [
+        "農林水産政策研究所　2024年3月26日セミナー資料、第3表（USDA PS&D）",
+        {
+          "type": "br"
+        },
+        "https://www.maff.go.jp/primaff/koho/seminar/2023/attach/pdf/240326_01.pdf#page=11"
+      ]
+    },
+    {
+      "id": "index-base",
+      "conceptId": "index-base",
+      "question": [
+        "架空の2港の貨物取扱量を、各港の基準年を100として指数化した。基準年は甲港が80万t、乙港が50万t。図の比較年にはどちらが何万t多いか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"107\" viewBox=\"0 0 360 107\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"107\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">比較年の貨物取扱量</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">基準年＝100</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">甲港</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"93.06\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">125</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">乙港</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">180</text></svg>",
+          "alt": "比較年の貨物取扱量（基準年＝100）。甲港 125、乙港 180"
+        }
+      ],
+      "answer": "甲港が10万t多い",
+      "choices": [
+        [
+          "両港とも同量"
+        ],
+        [
+          "乙港が55万t多い"
+        ],
+        [
+          "甲港が10万t多い"
+        ],
+        [
+          "乙港が10万t多い"
+        ]
+      ],
+      "explanation": [
+        "指数は各港の基準年を分母とする。長い棒は基準年に対する倍率が大きいことを示す。分母の異なる2本の棒だけから取扱量の順位は決められない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "比較年の実量＝基準年の実量 × 指数 ÷ 100",
+        {
+          "type": "br"
+        },
+        "甲港　80 × 125 ÷ 100 ＝ 100万t",
+        {
+          "type": "br"
+        },
+        "乙港　50 × 180 ÷ 100 ＝ 90万t",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "差は甲港の方が10万t多い。180 − 125 ＝ 55 は指数の差で、単位は万tではない。増加率なら甲港25％、乙港80％となり、順位が逆転する。"
+      ],
+      "source": [
+        "指数の定義による計算。港名・数量は演習用の架空データ。"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "trade",
+      "label": "地理　各国の輸出品・国内の作物・統計の読み方",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "version": 3,
+  "title": "数学　総和の導出と境界処理",
+  "description": "二乗和、三乗和、連続整数の積、等差×等比、望遠鏡和、添字の上下端を扱う。",
+  "table": [
+    {
+      "id": "squares",
+      "conceptId": "squares",
+      "question": [
+        "すべての正の整数 $n$ について、$\\displaystyle\\sum_{k=1}^{n}k^2$ に等しい式はどれか。"
+      ],
+      "answer": "$\\frac{n(n+1)(2n+1)}6$",
+      "choices": [
+        [
+          "$\\frac{n(n-1)(2n-1)}6$"
+        ],
+        [
+          "$\\frac{n(n+1)(2n+1)}3$"
+        ],
+        [
+          "$\\frac{n^2(n+1)^2}4$"
+        ],
+        [
+          "$\\frac{n(n+1)(2n+1)}6$"
+        ]
+      ],
+      "explanation": [
+        "二乗を作るには、三乗の差を取ればよい。展開の最高次が打ち消されて一つ次数が下がる。",
+        {
+          "type": "br"
+        },
+        "$(k+1)^3-k^3=3k^2+3k+1$",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "$k=1$ から $n$ まで加える。左辺では途中の項が消え、右辺の定数項は $n$ 個ある。$S=\\sum_{k=1}^n k^2$ と置くと、",
+        {
+          "type": "br"
+        },
+        "$(n+1)^3-1=3S+\\frac{3n(n+1)}{2}+n$",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "移項して $3S=n(2n^2+3n+1)/2$。括弧内を $(n+1)(2n+1)$ と因数分解し、さらに3で割るので分母は6になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "$n=2$ では $1+4=5$。分母3の式は10、上端を一つ下げた式は1、三乗和の式は9になる。小さい値の代入は誤りの発見に使え、一般の証明は上の差分が担う。"
+      ],
+      "source": [
+        "Wolfram MathWorld, PowerSum",
+        {
+          "type": "br"
+        },
+        "https://mathworld.wolfram.com/PowerSum.html"
+      ]
+    },
+    {
+      "id": "cubes",
+      "conceptId": "cubes",
+      "question": [
+        "すべての正の整数 $n$ について、$\\displaystyle\\sum_{k=1}^{n}k^3$ に等しい式はどれか。"
+      ],
+      "answer": "$\\left(\\frac{n(n+1)}2\\right)^2$",
+      "choices": [
+        [
+          "$\\left(\\frac{n(n+1)}2\\right)^2$"
+        ],
+        [
+          "$\\frac{n^2(n+1)^2}2$"
+        ],
+        [
+          "$\\frac{n(n+1)(2n+1)}6$"
+        ],
+        [
+          "$\\frac{n(n+1)}2$"
+        ]
+      ],
+      "explanation": [
+        "三角数 $T_k=k(k+1)/2$ を考える。隣り合う三角数の差は $k$、和は $k^2$ になる。",
+        {
+          "type": "br"
+        },
+        "$T_k-T_{k-1}=k$",
+        {
+          "type": "br"
+        },
+        "$T_k+T_{k-1}=k^2$",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "これらを掛けると平方の差に変わる。",
+        {
+          "type": "br"
+        },
+        "$k^3=T_k^2-T_{k-1}^2$",
+        {
+          "type": "br"
+        },
+        "総和を取ると途中が消え、$T_n^2-T_0^2=T_n^2$ が残る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "一次の和全体を二乗するため、分母の2も二乗して4になる。$n=3$ なら $1+8+27=36$。一次の和は6、二乗和は14、分母だけ二乗し忘れると72になる。"
+      ],
+      "source": [
+        "Wolfram MathWorld, PowerSum",
+        {
+          "type": "br"
+        },
+        "https://mathworld.wolfram.com/PowerSum.html"
+      ]
+    },
+    {
+      "id": "consecutive",
+      "conceptId": "consecutive",
+      "question": [
+        "正の整数 $n$ に対し、$\\displaystyle\\sum_{k=1}^{n}k(k+1)$ の一般式はどれか。"
+      ],
+      "answer": "$\\frac{n(n+1)(n+2)}3$",
+      "choices": [
+        [
+          "$\\frac{n(n+1)(n+2)}6$"
+        ],
+        [
+          "$\\frac{n(n+1)(2n+1)}6$"
+        ],
+        [
+          "$\\frac{(n-1)n(n+1)}3$"
+        ],
+        [
+          "$\\frac{n(n+1)(n+2)}3$"
+        ]
+      ],
+      "explanation": [
+        "$k(k+1)=k^2+k$ と展開する。二乗和と一次の和を加え、共通因子を先にくくる。",
+        {
+          "type": "br"
+        },
+        "$\\frac{n(n+1)}6\\{(2n+1)+3\\}$",
+        {
+          "type": "br"
+        },
+        "$=\\frac{n(n+1)(n+2)}3$",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "別解では連続する3整数の積を使う。$F(k)=k(k+1)(k+2)$ とすると、",
+        {
+          "type": "br"
+        },
+        "$F(k)-F(k-1)=3k(k+1)$",
+        {
+          "type": "br"
+        },
+        "共通因子 $k(k+1)$ を残して引くと差が3になるためである。よって答えは $(F(n)-F(0))/3$。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "分子が $n(n+1)(n+2)$ で分母が6の候補は求める値の半分。$(n-1)$ を含む候補は上端が $n-1$ の場合で、二乗和だけの候補では各項の $+k$ を落としている。"
+      ],
+      "source": [
+        "Wolfram MathWorld, PowerSum",
+        {
+          "type": "br"
+        },
+        "https://mathworld.wolfram.com/PowerSum.html"
+      ]
+    },
+    {
+      "id": "weighted",
+      "conceptId": "weighted",
+      "question": [
+        "$S=\\displaystyle\\sum_{k=1}^{n}kr^k$ とする。正の整数 $n$ と実数 $r$ について、$(1-r)S$ を表す恒等式の右辺はどれか。"
+      ],
+      "answer": "$\\sum_{k=1}^{n}r^k-nr^{n+1}$",
+      "choices": [
+        [
+          "$\\sum_{k=1}^{n}r^k-nr^{n+1}$"
+        ],
+        [
+          "$\\sum_{k=1}^{n}r^k-nr^n$"
+        ],
+        [
+          "$\\sum_{k=1}^{n}r^k+nr^{n+1}$"
+        ],
+        [
+          "$\\sum_{k=1}^{n}r^k$"
+        ]
+      ],
+      "explanation": [
+        "$r$ を掛ける目的は次数を一つずらすことである。同じ次数を縦にそろえて引くと、係数の差が $k-(k-1)=1$ になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"186\" viewBox=\"0 0 360 186\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"8\" fill=\"#ffffff\"/><text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">S と rS の各次数の係数（n＝4）</text><rect x=\"10\" y=\"37\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37\" y=\"59\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">次数</text><rect x=\"10\" y=\"72\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">S</text><rect x=\"10\" y=\"107\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37\" y=\"129\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">rS</text><rect x=\"10\" y=\"142\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#007568\"/><text x=\"37\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">差</text><rect x=\"67\" y=\"37\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"94\" y=\"59\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">1</text><rect x=\"67\" y=\"72\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"94\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">1</text><rect x=\"67\" y=\"107\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"94\" y=\"129\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">0</text><rect x=\"67\" y=\"142\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#007568\"/><text x=\"94\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">1</text><rect x=\"124\" y=\"37\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"151\" y=\"59\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">2</text><rect x=\"124\" y=\"72\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"151\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">2</text><rect x=\"124\" y=\"107\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"151\" y=\"129\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">1</text><rect x=\"124\" y=\"142\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#007568\"/><text x=\"151\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">1</text><rect x=\"181\" y=\"37\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"208\" y=\"59\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">3</text><rect x=\"181\" y=\"72\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"208\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">3</text><rect x=\"181\" y=\"107\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"208\" y=\"129\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">2</text><rect x=\"181\" y=\"142\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#007568\"/><text x=\"208\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">1</text><rect x=\"238\" y=\"37\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"265\" y=\"59\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">4</text><rect x=\"238\" y=\"72\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"265\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">4</text><rect x=\"238\" y=\"107\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"265\" y=\"129\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">3</text><rect x=\"238\" y=\"142\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#007568\"/><text x=\"265\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">1</text><rect x=\"295\" y=\"37\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"322\" y=\"59\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">5</text><rect x=\"295\" y=\"72\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"322\" y=\"94\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">0</text><rect x=\"295\" y=\"107\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"322\" y=\"129\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#102f4e\">4</text><rect x=\"295\" y=\"142\" width=\"54\" height=\"32\" rx=\"2\" fill=\"#ac451c\"/><text x=\"322\" y=\"164\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"white\">−4</text></svg>",
+          "alt": "nが4のとき1次から5次までの係数はSで1、2、3、4、0。rSで0、1、2、3、4。差は1、1、1、1、−4。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "最高次だけに注意する。$rS$ の最後は $nr^{n+1}$ で、$S$ には同じ次数の項がない。$S-rS$ なので負の符号で残る。これが項の欠落、指数のずれ、符号の反転を区別する手掛かりになる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "$r\\ne1$ なら等比和を代入し、もう一度 $1-r$ で割ると",
+        {
+          "type": "br"
+        },
+        "$S=\\frac{r-(n+1)r^{n+1}+nr^{n+2}}{(1-r)^2}$",
+        {
+          "type": "br"
+        },
+        "となる。$r=1$ でも引き算の恒等式は成立するが、この割り算はできない。元の和は $n(n+1)/2$ となる。"
+      ],
+      "source": [
+        "Wolfram MathWorld, GeometricSeries",
+        {
+          "type": "br"
+        },
+        "https://mathworld.wolfram.com/GeometricSeries.html"
+      ]
+    },
+    {
+      "id": "telescope",
+      "conceptId": "telescope",
+      "question": [
+        "整数 $n\\ge 3$ に対し、$\\displaystyle\\sum_{k=1}^{n}\\left(\\frac1k-\\frac1{k+2}\\right)$ はどれか。"
+      ],
+      "answer": "$\\frac32-\\frac1{n+1}-\\frac1{n+2}$",
+      "choices": [
+        [
+          "$\\frac32-\\frac1n-\\frac1{n+1}$"
+        ],
+        [
+          "$1-\\frac1{n+2}$"
+        ],
+        [
+          "$\\frac32+\\frac1{n+1}+\\frac1{n+2}$"
+        ],
+        [
+          "$\\frac32-\\frac1{n+1}-\\frac1{n+2}$"
+        ]
+      ],
+      "explanation": [
+        "後ろの分母は前の分母より2大きい。正の項の分母は1から $n$、負の項の分母は3から $n+2$ までである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "両方に現れる3から $n$ までを取り消す。正の側では $1+1/2$、負の側では $-1/(n+1)-1/(n+2)$ が残る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ずれが2なので、両端にそれぞれ2項ずつ残る。末尾の分母は $k=n$ を代入して確かめる。$n$ を大きくしても和は $3/2$ を下回るので、末尾が正の候補も除外できる。"
+      ],
+      "source": [
+        "Wolfram MathWorld, TelescopingSum",
+        {
+          "type": "br"
+        },
+        "https://mathworld.wolfram.com/TelescopingSum.html"
+      ]
+    },
+    {
+      "id": "boundary",
+      "conceptId": "boundary",
+      "question": [
+        "整数 $n\\ge2$ に対し、$\\displaystyle\\sum_{k=0}^{n-1}(2k+3)$ を整理した式はどれか。"
+      ],
+      "answer": "$n(n+2)$",
+      "choices": [
+        [
+          "$n(n+4)$"
+        ],
+        [
+          "$(n-1)(n+3)$"
+        ],
+        [
+          "$n(n-1)$"
+        ],
+        [
+          "$n(n+2)$"
+        ]
+      ],
+      "explanation": [
+        "添字は0から $n-1$ までなので項数は $(n-1)-0+1=n$。$k=0$ でも定数3が残ることに注意する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "$\\displaystyle 2\\sum_{k=0}^{n-1}k+3n$",
+        {
+          "type": "br"
+        },
+        "$=2\\cdot\\frac{(n-1)n}{2}+3n=n(n+2)$",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "別解では初項3、末項 $2n+1$ の等差数列と見る。両端の平均 $n+2$ に項数 $n$ を掛ければ同じ値になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "$n(n+4)$ は範囲を1から $n$ へずらした結果。$(n-1)(n+3)$ は $k=0$ を除いた結果。$n(n-1)$ は全項の定数3を落とした結果である。"
+      ],
+      "source": [
+        "Wolfram MathWorld, PowerSum",
+        {
+          "type": "br"
+        },
+        "https://mathworld.wolfram.com/PowerSum.html"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "summation",
+      "label": "数学　総和の導出と境界処理",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

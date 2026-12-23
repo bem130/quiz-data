@@ -1,0 +1,513 @@
+{
+  "version": 3,
+  "title": "化学　半反応式の組み立てと滴定",
+  "description": "生成物を手掛かりに原子数と電荷を合わせ、電子数を物質量に換算する。 個別の反応式は導出過程から解説する。",
+  "table": [
+    {
+      "id": "oxidant",
+      "conceptId": "oxidant",
+      "question": [
+        "弱酸 HClO は酸性条件で Cl⁻ まで還元される。HClO 1分子の役割と電子数はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切55秒〕"
+      ],
+      "answer": "酸化剤、2個受け取る",
+      "choices": [
+        [
+          "還元剤、2個放出する"
+        ],
+        [
+          "酸化剤、1個受け取る"
+        ],
+        [
+          "酸化剤、2個受け取る"
+        ],
+        [
+          "弱酸なので電子は移動しない"
+        ]
+      ],
+      "explanation": [
+        "HClO の Cl は 1＋x−2＝0 より＋1。Cl⁻ は−1なので電子を2個受け取る。相手から電子を奪う物質が酸化剤である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "O は右に H₂O を1個置き、左には H が既に1個あるので H⁺ を1個補う。左の電荷＋1を右の−1に合わせる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "HClO＋H⁺＋2e⁻ → Cl⁻＋H₂O。弱酸という性質は H⁺ の渡しやすさを表す。電子を受け取る能力とは区別する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【検算の規則】単体の酸化数は0。通常 H は＋1、O は−2。酸化数の総和は粒子の電荷に等しい。電子1個の電荷は−1として数える。"
+      ],
+      "source": [
+        "10.4: Oxyacids of Chlorine - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Chemistry_of_the_Main_Group_Elements_%28Barron%29/10%253A_The_Halogens/10.04%253A_Oxyacids_of_Chlorine"
+      ]
+    },
+    {
+      "id": "nitrate",
+      "conceptId": "nitrate",
+      "question": [
+        "酸性条件で NO₃⁻ が NO₂ になる。NO₃⁻ 1個に対し、左辺に補う H⁺ と電子の数を順に選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標35秒・打切60秒〕"
+      ],
+      "answer": "2、1",
+      "choices": [
+        [
+          "2、1"
+        ],
+        [
+          "2、3"
+        ],
+        [
+          "4、3"
+        ],
+        [
+          "1、2"
+        ]
+      ],
+      "explanation": [
+        "濃硝酸と銅の反応で赤褐色の NO₂ が生じることは経験的な知識。ここでは生成物が与えられている。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "N は1個ずつ。余る O 1個を右の H₂O に、必要な H 2個を左の 2H⁺ にする。左の電荷は−1＋2＝＋1、右は0なので左に電子1個を置く。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "NO₃⁻＋2H⁺＋e⁻ → NO₂＋H₂O。N の酸化数も＋5から＋4へ1下がる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【検算の規則】単体の酸化数は0。通常 H は＋1、O は−2。酸化数の総和は粒子の電荷に等しい。電子1個の電荷は−1として数える。"
+      ],
+      "source": [
+        "18.8: Occurrence, Preparation, and Properties of Nitrogen - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Chemistry_-_Atoms_First_2e_%28OpenStax%29/18%3A_Representative_Metals_Metalloids_and_Nonmetals/18.08%3A_Occurrence_Preparation_and_Properties_of_Nitrogen"
+      ]
+    },
+    {
+      "id": "copper_nitrate",
+      "conceptId": "copper_nitrate",
+      "question": [
+        "銅は Cu²⁺ に、濃硝酸の NO₃⁻ は NO₂ になる。NO₃⁻＋2H⁺＋e⁻ → NO₂＋H₂O を用いて、Cu 1 mol に必要な HNO₃ と生じる NO₂ の物質量を順に求めよ。",
+        {
+          "type": "br"
+        },
+        "〔目標60秒・打切100秒〕"
+      ],
+      "answer": "4 mol、2 mol",
+      "choices": [
+        [
+          "2 mol、2 mol"
+        ],
+        [
+          "4 mol、4 mol"
+        ],
+        [
+          "2 mol、1 mol"
+        ],
+        [
+          "4 mol、2 mol"
+        ]
+      ],
+      "explanation": [
+        "Cu → Cu²⁺＋2e⁻。NO₃⁻ は1個につき電子1個を受け取るので、与式を2倍して加える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Cu＋2NO₃⁻＋4H⁺ → Cu²⁺＋2NO₂＋2H₂O。必要な H⁺ 4個は HNO₃ 4個から来る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "そのうち NO₃⁻ 2個が還元され、残り2個が Cu²⁺ に対応する。Cu＋4HNO₃ → Cu(NO₃)₂＋2NO₂＋2H₂O。左の N 4個は右で2個ずつ分かれる。"
+      ],
+      "source": [
+        "18.8: Occurrence, Preparation, and Properties of Nitrogen - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Chemistry_-_Atoms_First_2e_%28OpenStax%29/18%3A_Representative_Metals_Metalloids_and_Nonmetals/18.08%3A_Occurrence_Preparation_and_Properties_of_Nitrogen"
+      ]
+    },
+    {
+      "id": "manganese",
+      "conceptId": "manganese",
+      "question": [
+        "二酸化マンガンと濃塩酸の反応では MnO₂ → Mn²⁺、Cl⁻ → Cl₂ と変化する。MnO₂ 1 mol 当たり、酸化される Cl⁻ は何 mol か。",
+        {
+          "type": "br"
+        },
+        "〔目標45秒・打切75秒〕"
+      ],
+      "answer": "2 mol",
+      "choices": [
+        [
+          "1 mol"
+        ],
+        [
+          "2 mol"
+        ],
+        [
+          "4 mol"
+        ],
+        [
+          "0.5 mol"
+        ]
+      ],
+      "explanation": [
+        "MnO₂ の O 2個を右の 2H₂O にする。左へ 4H⁺ を置くと電荷は左＋4、右＋2。左に電子2個を足す。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "MnO₂＋4H⁺＋2e⁻ → Mn²⁺＋2H₂O。Cl₂ には Cl が2個必要で、2Cl⁻ → Cl₂＋2e⁻。電子がちょうど消える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "MnO₂＋4HCl → MnCl₂＋Cl₂＋2H₂O。4個の Cl⁻ のうち2個が酸化され、残り2個は Mn²⁺ に対応する。Cl₂ は黄緑色。CaF₂ から生じる無色の HF と区別する。ここには F 原子がなく、H の行き先は水である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【検算の規則】単体の酸化数は0。通常 H は＋1、O は−2。酸化数の総和は粒子の電荷に等しい。電子1個の電荷は−1として数える。"
+      ],
+      "source": [
+        "4.6.2: Chemistry of Manganese - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Sandboxes/khaas/Inorganic_Chemistry_II_%28CHEM4210%29/04%3A_d-Block_Metal_Chemistry/4.06%3A_Group_7_Transition_Metals/4.6.02%3A_Chemistry_of_Manganese"
+      ]
+    },
+    {
+      "id": "permanganate",
+      "conceptId": "permanganate",
+      "question": [
+        "酸性条件で MnO₄⁻ が Mn²⁺ になる。MnO₄⁻ 1個とともに左辺へ加える H⁺ と電子の数を順に選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標40秒・打切75秒〕"
+      ],
+      "answer": "8、5",
+      "choices": [
+        [
+          "8、3"
+        ],
+        [
+          "4、5"
+        ],
+        [
+          "4、3"
+        ],
+        [
+          "8、5"
+        ]
+      ],
+      "explanation": [
+        "酸性での還元先 Mn²⁺ を手掛かりにする。O 4個を右の 4H₂O にすると H が8個必要なので左に 8H⁺ を置く。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "左辺は−1＋8＝＋7、右辺は＋2。左辺に 5e⁻ を加えると一致する。MnO₄⁻＋8H⁺＋5e⁻ → Mn²⁺＋4H₂O。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Mn の酸化数も x−8＝−1 より＋7で、＋2まで5下がる。中性付近で MnO₂ が生じる場合は＋4までの3電子になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【検算の規則】単体の酸化数は0。通常 H は＋1、O は−2。酸化数の総和は粒子の電荷に等しい。電子1個の電荷は−1として数える。"
+      ],
+      "source": [
+        "22.10: Balancing Redox Reactions- Half-Reaction Method - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_%28CK-12%29/22%3A_Oxidation-Reduction_Reactions/22.10%3A_Balancing_Redox_Reactions-_Half-Reaction_Method"
+      ]
+    },
+    {
+      "id": "dichromate",
+      "conceptId": "dichromate",
+      "question": [
+        "酸性で Cr₂O₇²⁻ 1個がすべて Cr³⁺ に還元される。必要な電子数はいくつか。",
+        {
+          "type": "br"
+        },
+        "〔目標45秒・打切80秒〕"
+      ],
+      "answer": "6個",
+      "choices": [
+        [
+          "3個"
+        ],
+        [
+          "7個"
+        ],
+        [
+          "6個"
+        ],
+        [
+          "12個"
+        ]
+      ],
+      "explanation": [
+        "Cr の酸化数は 2x−14＝−2 より＋6。1原子が＋3になるまでに電子3個、Cr は2原子なので計6個を受け取る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "右に 2Cr³⁺ と 7H₂O を置く。H が14個になるので左に 14H⁺。左の電荷＋12、右＋6の差を電子で補う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Cr₂O₇²⁻＋14H⁺＋6e⁻ → 2Cr³⁺＋7H₂O。CrO₄²⁻ と Cr₂O₇²⁻ の相互変換では両方とも＋6なので、この6電子は登場しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【検算の規則】単体の酸化数は0。通常 H は＋1、O は−2。酸化数の総和は粒子の電荷に等しい。電子1個の電荷は−1として数える。"
+      ],
+      "source": [
+        "4.5.1.1: Chemistry of Chromium - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Courses/Tennessee_State_University/CHEM_4210%3A_Inorganic_Chem_II_%28Siddiquee%29/04%3A_d-Block_Metal_Chemistry/4.05%3A_Transition_Metals/4.5.01%3A_Chemistry_of_Chromium/4.5.1.01%3A_Chemistry_of_Chromium"
+      ]
+    },
+    {
+      "id": "oxalate",
+      "conceptId": "oxalate",
+      "question": [
+        "酸性でシュウ酸 H₂C₂O₄ の炭素がすべて CO₂ になる。CO₂ 以外に半反応式の右辺へ何を置くか。",
+        {
+          "type": "br"
+        },
+        "〔目標35秒・打切65秒〕"
+      ],
+      "answer": "2H⁺＋2e⁻",
+      "choices": [
+        [
+          "H₂ のみ"
+        ],
+        [
+          "2H⁺＋2e⁻"
+        ],
+        [
+          "2H⁺ のみ"
+        ],
+        [
+          "H₂O＋2e⁻"
+        ]
+      ],
+      "explanation": [
+        "炭素が2個なので右に 2CO₂ を置く。O は4個ずつで既に一致し、水の追加は不要。残る H 2個を 2H⁺ とする。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "右の電荷＋2を0に戻すため右へ 2e⁻ を加え、H₂C₂O₄ → 2CO₂＋2H⁺＋2e⁻。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "H₂ と書くと原子数は合うが、水素まで還元されてしまう。ここでは相手の酸化剤へ電子を渡す過程を表したい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【検算の規則】単体の酸化数は0。通常 H は＋1、O は−2。酸化数の総和は粒子の電荷に等しい。電子1個の電荷は−1として数える。"
+      ],
+      "source": [
+        "5.4: Titrations - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Courses/Bellarmine_University/BU%3A_Chem_103_%28Christianson%29/Phase_2%3A_Chemical_Problem-Solving/5%3A_Reaction_Stoichiometry/5.4%3A_Titrations"
+      ]
+    },
+    {
+      "id": "titration",
+      "conceptId": "titration",
+      "question": [
+        "酸性で MnO₄⁻ 1個は電子5個を受け取り、H₂C₂O₄ 1分子は電子2個を放出する。シュウ酸水溶液 25.0 mL が 0.0200 mol/L の過マンガン酸カリウム水溶液 15.0 mL と過不足なく反応した。シュウ酸の濃度は何 mol/L か。",
+        {
+          "type": "br"
+        },
+        "〔目標60秒・打切100秒〕"
+      ],
+      "answer": "0.0300",
+      "choices": [
+        [
+          "0.0300"
+        ],
+        [
+          "0.0120"
+        ],
+        [
+          "0.00480"
+        ],
+        [
+          "0.0750"
+        ]
+      ],
+      "explanation": [
+        "まず電子を10個にそろえる。MnO₄⁻ は2個、シュウ酸は5分子必要なので、物質量比は2対5。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "濃度を mol/L、体積を mL で掛けると mmol になる。MnO₄⁻ は 0.0200×15.0＝0.300 mmol。シュウ酸は 0.300×5÷2＝0.750 mmol。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "0.750 mmol ÷ 25.0 mL＝0.0300 mol/L。電子で検算すると 5×0.300＝2×0.750＝1.50 mmol。0.0120 は係数比を1対1とした値である。"
+      ],
+      "source": [
+        "5.4: Titrations - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Courses/Bellarmine_University/BU%3A_Chem_103_%28Christianson%29/Phase_2%3A_Chemical_Problem-Solving/5%3A_Reaction_Stoichiometry/5.4%3A_Titrations"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "redox_steps",
+      "label": "化学　半反応式の組み立てと滴定",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

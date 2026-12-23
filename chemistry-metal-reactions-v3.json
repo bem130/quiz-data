@@ -1,0 +1,594 @@
+{
+  "version": 3,
+  "title": "化学　金属の分離・電池・電気分解",
+  "description": "沈澱と錯イオンを区別し、電子を介して物質収支を求める。解答後に金属イオンの一覧表を表示する。 個別の反応式は導出過程から解説する。",
+  "table": [
+    {
+      "id": "zinc_hydroxide",
+      "conceptId": "zinc_hydroxide",
+      "question": [
+        "Zn²⁺ に少量の OH⁻ を加えると白色の水酸化物が沈澱する。さらに OH⁻ を加えると、OH⁻ が計4個配位した錯イオンになる。沈澱中の Zn 原子1個当たり新たに加わる OH⁻ の数と錯イオンの電荷はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切55秒〕"
+      ],
+      "answer": "2個、−2",
+      "choices": [
+        [
+          "4個、−2"
+        ],
+        [
+          "2個、＋2"
+        ],
+        [
+          "2個、−2"
+        ],
+        [
+          "4個、＋2"
+        ]
+      ],
+      "explanation": [
+        "最初は＋2の電荷を消すため、−1の OH⁻ が2個必要。Zn²⁺＋2OH⁻ → Zn(OH)₂↓。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "錯イオンの OH⁻ は合計4個なので、沈澱に含まれる2個を引いてあと2個。Zn(OH)₂＋2OH⁻ ⇄ [Zn(OH)₄]²⁻。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "電荷も＋2−4＝−2。白色沈澱が過剰の強塩基に溶ける性質と、配位数4を覚えれば、追加量と電荷は求められる。"
+      ],
+      "source": [
+        "Characteristic Reactions of Zinc Ions (Zn²⁺) - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_%28Analytical_Chemistry%29/Qualitative_Analysis/Characteristic_Reactions_of_Select_Metal_Ions/Characteristic_Reactions_of_Zinc_Ions_%28Zn%29"
+      ]
+    },
+    {
+      "id": "ammine",
+      "conceptId": "ammine",
+      "question": [
+        "白色の Zn(OH)₂ に過剰のアンモニア水を加えると、NH₃ が4個配位する。NH₃ の電荷は0。水酸化物の O と H が OH⁻ として離れるとき、生成物はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標40秒・打切70秒〕"
+      ],
+      "answer": "[Zn(NH₃)₄]²⁺＋2OH⁻",
+      "choices": [
+        [
+          "[Zn(NH₃)₄]²⁺＋2OH⁻"
+        ],
+        [
+          "[Zn(NH₃)₄]²⁻＋2OH⁻"
+        ],
+        [
+          "[Zn(NH₃)₄]²⁺＋4OH⁻"
+        ],
+        [
+          "[Zn(NH₃)₂]²⁺＋2OH⁻"
+        ]
+      ],
+      "explanation": [
+        "中心の Zn²⁺ に中性の NH₃ を4個付けるので、電荷は＋2のまま。初めから含まれる OH が2個離れて、右辺全体の電荷は＋2−2＝0。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Zn(OH)₂＋4NH₃ ⇄ [Zn(NH₃)₄]²⁺＋2OH⁻。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "この錯イオンは無色で正四面体形。OH⁻ が4個配位するときは配位子自身が負電荷をもつので錯イオンは−2になる。"
+      ],
+      "source": [
+        "Characteristic Reactions of Zinc Ions (Zn²⁺) - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_%28Analytical_Chemistry%29/Qualitative_Analysis/Characteristic_Reactions_of_Select_Metal_Ions/Characteristic_Reactions_of_Zinc_Ions_%28Zn%29"
+      ]
+    },
+    {
+      "id": "separation",
+      "conceptId": "separation",
+      "question": [
+        "Zn²⁺ と Al³⁺ が共存する。両者は白色の水酸化物をつくり、過剰の NaOH には両方溶ける。過剰のアンモニア水でアンミン錯イオンになるのは Zn²⁺ だけである。元の混合水溶液に過剰のアンモニア水を加えてろ過するとどうなるか。",
+        {
+          "type": "br"
+        },
+        "〔目標50秒・打切90秒〕"
+      ],
+      "answer": "沈澱に Al、ろ液に Zn",
+      "choices": [
+        [
+          "沈澱に Zn、ろ液に Al"
+        ],
+        [
+          "両方ともろ液"
+        ],
+        [
+          "両方とも沈澱"
+        ],
+        [
+          "沈澱に Al、ろ液に Zn"
+        ]
+      ],
+      "explanation": [
+        "アンモニアは水から H⁺ を受け取り、NH₃＋H₂O ⇄ NH₄⁺＋OH⁻。陽イオンの電荷を打ち消す個数の OH⁻ が結びつく。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Al³⁺＋3OH⁻ → Al(OH)₃↓。Zn²⁺＋2OH⁻ → Zn(OH)₂↓。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "過剰の NH₃ が Zn に4個配位すると Zn(OH)₂＋4NH₃ ⇄ [Zn(NH₃)₄]²⁺＋2OH⁻。Zn は溶液に戻り、固体の Al(OH)₃ だけがろ紙に残る。過剰試薬の種類が分離を決める。"
+      ],
+      "source": [
+        "Characteristic Reactions of Aluminum Ions (Al³⁺) - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_%28Analytical_Chemistry%29/Qualitative_Analysis/Characteristic_Reactions_of_Select_Metal_Ions/Characteristic_Reactions_of_Aluminum_Ions_%28Al%29"
+      ]
+    },
+    {
+      "id": "filtrate",
+      "conceptId": "filtrate",
+      "question": [
+        "Cu と Zn の混合物に希塩酸を加え、Zn をすべて溶かしてろ過した。別の酸化剤はない。イオン化列は Zn ＞ (H₂) ＞ Cu。ろ液に硫化物を加えても黒色の CuS ができない理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標40秒・打切75秒〕"
+      ],
+      "answer": "Cu が固体のままろ紙に残った",
+      "choices": [
+        [
+          "CuS が無色だから"
+        ],
+        [
+          "Cu が固体のままろ紙に残った"
+        ],
+        [
+          "Zn が全く溶けなかった"
+        ],
+        [
+          "Cu がすべて気体になった"
+        ]
+      ],
+      "explanation": [
+        "希塩酸中で H⁺ に電子を渡せるのは、水素より左の Zn。Zn → Zn²⁺＋2e⁻ と 2H⁺＋2e⁻ → H₂ を加える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Zn＋2H⁺ → Zn²⁺＋H₂。残る Cu はろ過で除かれる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "黒色の CuS をつくるには Cu²⁺＋S²⁻ → CuS のように銅の供給が必要。電荷＋2と−2が1対1で対応する。色を検討する前に、その元素がどの容器にあるか追う。"
+      ],
+      "source": [
+        "22.7: Corrosion - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/ChemPRIME_%28Moore_et_al.%29/22%3A_Metals/22.07%3A_Corrosion"
+      ]
+    },
+    {
+      "id": "silver",
+      "conceptId": "silver",
+      "question": [
+        "黄色の CrO₄²⁻ と無色の Ag⁺ を混ぜて難溶性のクロム酸銀が生じた。沈澱は赤褐色と観察された。組成式と、CrO₄²⁻ 1個に必要な Ag⁺ の数を選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切55秒〕"
+      ],
+      "answer": "Ag₂CrO₄、2個",
+      "choices": [
+        [
+          "AgCrO₄、1個"
+        ],
+        [
+          "Ag₂Cr₂O₇、2個"
+        ],
+        [
+          "Ag(CrO₄)₂、1個"
+        ],
+        [
+          "Ag₂CrO₄、2個"
+        ]
+      ],
+      "explanation": [
+        "CrO₄²⁻ は1組で−2。Ag⁺ を2個合わせると 2×1−2＝0 となる。2Ag⁺＋CrO₄²⁻ → Ag₂CrO₄↓。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Cr と O の数はそのまま。Cr₂O₇²⁻ は別のイオンである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "電荷から予測できるのは個数比。クロム酸イオン水溶液の黄とクロム酸銀の赤褐は、別々の観察事実として覚える。"
+      ],
+      "source": [
+        "Characteristic Reactions of Silver Ions (Ag⁺) - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_%28Analytical_Chemistry%29/Qualitative_Analysis/Characteristic_Reactions_of_Select_Metal_Ions/Characteristic_Reactions_of_Silver_Ions_%28Ag%29"
+      ]
+    },
+    {
+      "id": "iron",
+      "conceptId": "iron",
+      "question": [
+        "Fe²⁺ と Fe³⁺ の別々の水溶液に OH⁻ を加える。＋2の鉄は緑白色、＋3の鉄は赤褐色の水酸化物を生じる。赤褐色の沈澱 0.020 mol について、組成式中の OH の物質量はいくらか。",
+        {
+          "type": "br"
+        },
+        "〔目標35秒・打切60秒〕"
+      ],
+      "answer": "0.060 mol",
+      "choices": [
+        [
+          "0.040 mol"
+        ],
+        [
+          "0.020 mol"
+        ],
+        [
+          "0.060 mol"
+        ],
+        [
+          "0.010 mol"
+        ]
+      ],
+      "explanation": [
+        "色から赤褐色は Fe³⁺ に対応する。OH⁻ は−1なので、＋3を打ち消すには3個必要。Fe³⁺＋3OH⁻ → Fe(OH)₃↓。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Fe(OH)₃ 1 mol に OH が3 mol 含まれる。0.020×3＝0.060 mol。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Fe²⁺＋2OH⁻ → Fe(OH)₂↓ なら緑白色で、同じ量の沈澱中の OH は 0.020×2＝0.040 mol。水溶液の色と固体の色は分けて覚える。"
+      ],
+      "source": [
+        "22.10: Balancing Redox Reactions- Half-Reaction Method - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_%28CK-12%29/22%3A_Oxidation-Reduction_Reactions/22.10%3A_Balancing_Redox_Reactions-_Half-Reaction_Method"
+      ]
+    },
+    {
+      "id": "corrosion",
+      "conceptId": "corrosion",
+      "question": [
+        "中性の水滴の下で Zn と Fe が電気的に接触している。Zn が先に酸化され、Fe 表面では O₂ が電子を受け取って OH⁻ になる。O₂ 1 mol に対し溶ける Zn は何 mol か。Zn は Zn²⁺ となる。",
+        {
+          "type": "br"
+        },
+        "〔目標45秒・打切80秒〕"
+      ],
+      "answer": "2 mol",
+      "choices": [
+        [
+          "0.5 mol"
+        ],
+        [
+          "2 mol"
+        ],
+        [
+          "1 mol"
+        ],
+        [
+          "4 mol"
+        ]
+      ],
+      "explanation": [
+        "Zn は Fe よりイオン化傾向が大きい。Zn → Zn²⁺＋2e⁻。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Fe 表面では O₂ の O 2個に水2分子を足すと O 4個、H 4個になる。右に 4OH⁻、左に 4e⁻ を置く。O₂＋2H₂O＋4e⁻ → 4OH⁻。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Zn の式を2倍すれば電子4個が消える。O₂ 1 mol 当たり Zn は 4÷2＝2 mol。Fe 表面付近では OH⁻ が増え、Zn が先に溶けて Fe を守る。これが犠牲防食である。"
+      ],
+      "source": [
+        "22.7: Corrosion - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/ChemPRIME_%28Moore_et_al.%29/22%3A_Metals/22.07%3A_Corrosion"
+      ]
+    },
+    {
+      "id": "efficiency",
+      "conceptId": "efficiency",
+      "question": [
+        "電気分解の陽極では水から O₂ だけが発生した。陰極で電子の75%が Zn²⁺ の還元に使われた。O₂ が 0.40 mol 発生したとき、析出した Zn は何 mol か。",
+        {
+          "type": "br"
+        },
+        "〔目標55秒・打切90秒〕"
+      ],
+      "answer": "0.60 mol",
+      "choices": [
+        [
+          "0.60 mol"
+        ],
+        [
+          "0.30 mol"
+        ],
+        [
+          "0.80 mol"
+        ],
+        [
+          "1.20 mol"
+        ]
+      ],
+      "explanation": [
+        "陽極は O をそろえて 2H₂O → O₂、残る H を 4H⁺ にし、電荷を消すため右に 4e⁻ を加える。2H₂O → O₂＋4H⁺＋4e⁻。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "O₂ 0.40 mol から電子は 0.40×4＝1.60 mol。その75%は 1.60×0.75＝1.20 mol。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "陰極は Zn²⁺＋2e⁻ → Zn。Zn は 1.20÷2＝0.60 mol。75%は電子の配分率である。グラフで横軸を O₂、縦軸を Zn の物質量にすれば傾きは 4×0.75÷2＝1.5。"
+      ],
+      "source": [
+        "17.8: Electrolysis and the Faraday - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Thermodynamics_and_Chemical_Equilibrium_%28Ellgen%29/17%253A_Electrochemistry/17.08%253A_Electrolysis_and_the_Faraday"
+      ]
+    },
+    {
+      "id": "lead",
+      "conceptId": "lead",
+      "question": [
+        "鉛蓄電池の放電では Pb と PbO₂ がともに PbSO₄ になる。硫酸から SO₄²⁻ と H⁺ が供給され、水が生じる。電子 2 mol が外部回路を流れるとき消費する H₂SO₄ と生成する H₂O は順に何 mol か。",
+        {
+          "type": "br"
+        },
+        "〔目標60秒・打切100秒〕"
+      ],
+      "answer": "2、2",
+      "choices": [
+        [
+          "1、1"
+        ],
+        [
+          "2、2"
+        ],
+        [
+          "2、1"
+        ],
+        [
+          "1、2"
+        ]
+      ],
+      "explanation": [
+        "負極は Pb に SO₄²⁻ を1個付け、電荷を合わせる。Pb＋SO₄²⁻ → PbSO₄＋2e⁻。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "正極は PbO₂ の O を 2H₂O にし、左に 4H⁺ を置く。SO₄²⁻ を1個加えると左は＋2なので電子2個を受け取る。PbO₂＋SO₄²⁻＋4H⁺＋2e⁻ → PbSO₄＋2H₂O。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "加算して電子を消す。4H⁺ と 2SO₄²⁻ は硫酸2個分。Pb＋PbO₂＋2H₂SO₄ → 2PbSO₄＋2H₂O。同じ電子が両極を結ぶので移動量は2 mol と数える。"
+      ],
+      "source": [
+        "8.3: Electrochemistry- Cells and Batteries - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_%28Hill_and_McCreary%29/08%253A_Oxidation_and_Reduction/8.03%253A_Electrochemistry-_Cells_and_Batteries"
+      ]
+    },
+    {
+      "id": "acid_mass",
+      "conceptId": "acid_mass",
+      "question": [
+        "鉛蓄電池の放電で電子 1 mol 当たり H₂SO₄ が 1 mol 減り、水が 1 mol 増える。質量分率30%の希硫酸 200 g で電子 0.20 mol が移動した。放電後の濃度は約何%か。モル質量は硫酸98、水18 g/mol。",
+        {
+          "type": "br"
+        },
+        "〔目標70秒・打切115秒〕"
+      ],
+      "answer": "22.0%",
+      "choices": [
+        [
+          "20.2%"
+        ],
+        [
+          "22.4%"
+        ],
+        [
+          "22.0%"
+        ],
+        [
+          "30.0%"
+        ]
+      ],
+      "explanation": [
+        "初めの硫酸は 200×0.30＝60 g、水は 200−60＝140 g。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "消費した硫酸は 0.20×98＝19.6 g、生成した水は 0.20×18＝3.6 g。放電後は硫酸 60−19.6＝40.4 g、水 140＋3.6＝143.6 g。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "溶液全体は 40.4＋143.6＝184.0 g。よって 40.4÷184.0×100＝21.956…% ≈ 22.0%。分母を200 gのままにすると20.2%になる。質量が電極へ移るので、溶液だけの質量は一定ではない。"
+      ],
+      "source": [
+        "8.3: Electrochemistry- Cells and Batteries - Chemistry LibreTexts",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_%28Hill_and_McCreary%29/08%253A_Oxidation_and_Reduction/8.03%253A_Electrochemistry-_Cells_and_Batteries"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "metal_reactions",
+      "label": "化学　金属の分離・電池・電気分解",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【金属イオンの表】",
+            {
+              "type": "br"
+            },
+            "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+              "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+            },
+            {
+              "type": "br"
+            },
+            "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+          ]
+        }
+      ]
+    }
+  ]
+}

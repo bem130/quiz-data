@@ -1,0 +1,828 @@
+{
+  "version": 3,
+  "title": "地理　エネルギー資源・電源構成・輸送",
+  "description": "電力と一次エネルギー、量と比率、産出地と輸送経路を区別し、国ごとの電源構成や資源輸入の特徴を読む。",
+  "table": [
+    {
+      "id": "en-mix",
+      "conceptId": "en-mix",
+      "question": [
+        "表はデンマーク、フランス、ノルウェーの国内総発電量に占める各電源の割合である。表の「—」は原子力発電の実績が示されていない欄である。甲・乙・丙の順に国を選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">2022年　主な電源の構成比（％）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"36.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"112.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">水力</text><text x=\"208.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">風力</text><text x=\"304.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">原子力</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"36.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"112.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">88.2</text><text x=\"208.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">10.1</text><text x=\"304.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">—</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"36.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"112.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">0.04</text><text x=\"208.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">54.2</text><text x=\"304.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">—</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"36.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"112.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">10.8</text><text x=\"208.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">8.0</text><text x=\"304.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">62.1</text></svg>",
+          "alt": "2022年　主な電源の構成比（％）。列順は国、水力、風力、原子力。甲、88.2、10.1、—。乙、0.04、54.2、—。丙、10.8、8.0、62.1。"
+        }
+      ],
+      "answer": "ノルウェー・デンマーク・フランス",
+      "choices": [
+        [
+          "ノルウェー・フランス・デンマーク"
+        ],
+        [
+          "デンマーク・ノルウェー・フランス"
+        ],
+        [
+          "フランス・デンマーク・ノルウェー"
+        ],
+        [
+          "ノルウェー・デンマーク・フランス"
+        ]
+      ],
+      "explanation": [
+        "甲は水力が約9割のノルウェー、乙は風力が過半のデンマーク、丙は原子力が約6割のフランスである。まず各行で突出する列を探す。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "山地の落差と水を利用するノルウェーに対し、デンマークは風を受ける海域にも風車を設置してきた。フランスの原子力には、長期にわたる発電設備への投資が反映される。自然条件と設備の選択を分けて考える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "同じ北欧という情報だけでは甲と乙を区別できない。表は選んだ3電源の対総発電量比で、残りには火力や太陽光などがある。電力輸入も国内発電量には入らない。"
+      ],
+      "source": [
+        "総務省統計局『世界の統計2026』表6-4（2022年、発電量は自家発電を含む）",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=140",
+        {
+          "type": "br"
+        },
+        "ノルウェー政府　Electricity production",
+        {
+          "type": "br"
+        },
+        "https://energifaktanorge.no/en/norsk-energiforsyning/kraftproduksjon/",
+        {
+          "type": "br"
+        },
+        "デンマーク・エネルギー庁　Facts about Offshore Wind Power",
+        {
+          "type": "br"
+        },
+        "https://ens.dk/en/energy-sources/offshore-wind-power/facts-about-offshore-wind-power"
+      ]
+    },
+    {
+      "id": "en-scale",
+      "conceptId": "en-scale",
+      "question": [
+        "表の3か国で、水力の発電量が最大の国と、総発電量に占める水力の比率が最大の国を順に選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">2022年の発電量　TWh・概数</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"68.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"181.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">総計</text><text x=\"293.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">うち水力</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"68.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">中国</text><text x=\"181.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">8,849</text><text x=\"293.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">1,352</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"68.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">ノルウェー</text><text x=\"181.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">147</text><text x=\"293.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">129</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"68.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">ブラジル</text><text x=\"181.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">677</text><text x=\"293.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">427</text></svg>",
+          "alt": "2022年の発電量　TWh・概数。列順は国、総計、うち水力。中国、8,849、1,352。ノルウェー、147、129。ブラジル、677、427。"
+        }
+      ],
+      "answer": "中国・ノルウェー",
+      "choices": [
+        [
+          "ノルウェー・中国"
+        ],
+        [
+          "中国・ノルウェー"
+        ],
+        [
+          "中国・ブラジル"
+        ],
+        [
+          "ブラジル・ノルウェー"
+        ]
+      ],
+      "explanation": [
+        "水力の列で最大の1,352は中国である。各国で水力を総計で割ると、中国は約15％、ブラジルは約63％、ノルウェーは約88％となり、順序が逆転する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"180\" viewBox=\"0 0 360 180\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"180\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"22\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">水力発電　2022年・概数</text><text x=\"157.5\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#456078\">発電（TWh）</text><text x=\"286.5\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#456078\">構成比（％）</text><text x=\"10\" y=\"74\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">中国</text><rect x=\"95\" y=\"60\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"95\" y=\"60\" width=\"82.0\" height=\"16\" rx=\"1\" fill=\"#007568\"/><text x=\"215\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#007568\">1352</text><rect x=\"224\" y=\"60\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"224\" y=\"60\" width=\"13.977\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"344\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">15</text><text x=\"10\" y=\"104\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">ブラジル</text><rect x=\"95\" y=\"90\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"95\" y=\"90\" width=\"25.898\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"215\" y=\"104\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">427</text><rect x=\"224\" y=\"90\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"224\" y=\"90\" width=\"58.705\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"344\" y=\"104\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">63</text><text x=\"10\" y=\"134\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">ノルウェー</text><rect x=\"95\" y=\"120\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"95\" y=\"120\" width=\"7.824\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"215\" y=\"134\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">129</text><rect x=\"224\" y=\"120\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"224\" y=\"120\" width=\"82.0\" height=\"16\" rx=\"1\" fill=\"#007568\"/><text x=\"344\" y=\"134\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#007568\">88</text><text x=\"180\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#456078\">各列で最大値を基準にした棒の長さ</text></svg>",
+          "alt": "水力発電　2022年・概数。発電（TWh）、構成比（％）の順。中国　1352、15。ブラジル　427、63。ノルウェー　129、88"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "大規模な電力市場では、水力が一部の電源でも発電量自体は大きくなり得る。中国では水力のほかに火力の発電量も非常に大きく、分母が大きい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ブラジルは国内で水力が過半を占め、絶対量もノルウェーを上回る。どの国を水力の大国と呼ぶかは、量と構成比のどちらに着目するかで変わる。"
+      ],
+      "source": [
+        "総務省統計局『世界の統計2026』表6-4（2022年、発電量は自家発電を含む）",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=140"
+      ]
+    },
+    {
+      "id": "en-head",
+      "conceptId": "en-head",
+      "question": [
+        "水力発電所の候補地を比べる。水車と発電機の効率は等しい。表の流量が続く瞬間に最も大きな出力を得られる地点はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"177\" viewBox=\"0 0 360 177\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"177\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">候補地点の比較（仮想）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"40.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">地点</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">流量（m³/s）</text><text x=\"282.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">有効落差（m）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"40.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">10</text><text x=\"282.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">180</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"40.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">100</text><text x=\"282.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">20</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"40.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">40</text><text x=\"282.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">60</text><rect x=\"8\" y=\"143\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"40.0\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丁</text><text x=\"142.0\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">50</text><text x=\"282.0\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">30</text></svg>",
+          "alt": "候補地点の比較（仮想）。列順は地点、流量（m³/s）、有効落差（m）。甲、10、180。乙、100、20。丙、40、60。丁、50、30。"
+        }
+      ],
+      "answer": "丙",
+      "choices": [
+        [
+          "乙"
+        ],
+        [
+          "丁"
+        ],
+        [
+          "甲"
+        ],
+        [
+          "丙"
+        ]
+      ],
+      "explanation": [
+        "水の位置エネルギーは質量と高さの積に比例する。1秒に流れる水の質量は流量に比例するので、流量 × 有効落差を比較する。甲1,800、乙2,000、丙2,400、丁1,500となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "高落差の山地と、落差は小さくても流量の多い大河のどちらでも発電は可能である。甲は落差、乙は流量だけを見たときの最大値である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "年間発電量を求めるには渇水期や融雪期を含む流量の変化も必要になる。貯水池を持つ水力では、水を使う時期をある程度ずらせる。"
+      ],
+      "source": [
+        "米国エネルギー省　How Hydropower Works",
+        {
+          "type": "br"
+        },
+        "https://www.energy.gov/cmei/water/how-hydropower-works",
+        {
+          "type": "br"
+        },
+        "ノルウェー政府　Electricity production",
+        {
+          "type": "br"
+        },
+        "https://energifaktanorge.no/en/norsk-energiforsyning/kraftproduksjon/",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    },
+    {
+      "id": "en-primary",
+      "conceptId": "en-primary",
+      "question": [
+        "輸入した天然ガスを国内の発電所で燃焼し、家庭に電力を送った。この経路について適切な説明はどれか。"
+      ],
+      "answer": "一次は天然ガス、二次は電力",
+      "choices": [
+        [
+          "一次は天然ガス、二次は電力"
+        ],
+        [
+          "国産の一次エネルギーが電力分だけ増える"
+        ],
+        [
+          "一次は電力、二次は天然ガス"
+        ],
+        [
+          "天然ガスと電力の合計が一次供給になる"
+        ]
+      ],
+      "explanation": [
+        "自然界から得る天然ガスが一次エネルギー、それを発電所で変換した電力が二次エネルギーである。国内に発電所があっても、ガスの産出地は国外のままである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">天然ガス火力の例（同じ熱量単位）</text><rect x=\"8.0\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"59.33\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">国外で採取</text><text x=\"59.33\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">ガス100</text><rect x=\"128.67\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#d6f1ee\"/><text x=\"180.0\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">国内で発電</text><text x=\"180.0\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">損失55</text><line x1=\"112.66999999999999\" y1=\"68\" x2=\"125.66999999999999\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><rect x=\"249.33\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"300.66\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">送電前</text><text x=\"300.66\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">電力45</text><line x1=\"233.33\" y1=\"68\" x2=\"246.33\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><text x=\"180\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#456078\">入力100 ＝ 電力45 ＋ 損失55</text></svg>",
+          "alt": "天然ガス火力の例（同じ熱量単位）。国外で採取（ガス100） → 国内で発電（損失55） → 送電前（電力45）。入力100 ＝ 電力45 ＋ 損失55"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "輸入燃料に依存する国でも国内で大量に発電できる。輸送用の燃料や産業の熱源もあるので、発電の内訳だけで国全体のエネルギー構成を表すことはできない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "変換前と後を足すと同じエネルギーを二度数える。例えばガス100から電力45を得て残りを熱として失えば、投入は100のままである。"
+      ],
+      "source": [
+        "資源エネルギー庁　2023年度エネルギー需給実績（確報）",
+        {
+          "type": "br"
+        },
+        "https://www.enecho.meti.go.jp/statistics/total_energy/pdf/honbun2023fykaku.pdf",
+        {
+          "type": "br"
+        },
+        "数値は変換を示す仮想例。"
+      ]
+    },
+    {
+      "id": "en-denominator",
+      "conceptId": "en-denominator",
+      "question": [
+        "日本の2023年度の統計で、再生可能エネルギーの発電比率22.9％がエネルギー自給率15.3％を上回る。この2値をどう読むか。"
+      ],
+      "answer": "発電量と一次エネルギー国内供給では分母が違う",
+      "choices": [
+        [
+          "発電量と一次エネルギー国内供給では分母が違う"
+        ],
+        [
+          "電力の輸入割合が差の7.6％である"
+        ],
+        [
+          "輸入原油の割合が84.7％である"
+        ],
+        [
+          "再生可能エネルギーの全量が輸入である"
+        ]
+      ],
+      "explanation": [
+        "22.9％の分母は国内の発電電力量である。15.3％は、一次エネルギー国内供給のうち国内産出で賄う割合をIEAの定義で計算した値である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "発電部門で再生可能エネルギーの利用が進んでも、運輸の石油などを海外に頼れば国全体の自給率は低くなり得る。エネルギーを何に使うかまで考える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "差の7.6ポイントは輸入電力を示さない。自給率の補数から原油だけの割合も分からない。まず二つの分母を同じ範囲にそろえる必要がある。"
+      ],
+      "source": [
+        "資源エネルギー庁　2023年度エネルギー需給実績（確報）",
+        {
+          "type": "br"
+        },
+        "https://www.enecho.meti.go.jp/statistics/total_energy/pdf/honbun2023fykaku.pdf"
+      ]
+    },
+    {
+      "id": "en-fossil",
+      "conceptId": "en-fossil",
+      "question": [
+        "日本の2023年度の発電量に占める非化石電源の比率と、化石電源の比率をこの順に選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">日本の発電電力量　2023年度</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"120.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">区分</text><text x=\"292.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">構成比</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"120.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">再生可能エネルギー</text><text x=\"292.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">22.9％</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"120.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">原子力</text><text x=\"292.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">8.5％</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"120.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">化石電源</text><text x=\"292.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">残り</text></svg>",
+          "alt": "日本の発電電力量　2023年度。列順は区分、構成比。再生可能エネルギー、22.9％。原子力、8.5％。化石電源、残り。"
+        }
+      ],
+      "answer": "31.4％・68.6％",
+      "choices": [
+        [
+          "8.5％・91.5％"
+        ],
+        [
+          "22.9％・77.1％"
+        ],
+        [
+          "68.6％・31.4％"
+        ],
+        [
+          "31.4％・68.6％"
+        ]
+      ],
+      "explanation": [
+        "非化石電源はこの区分では再生可能エネルギー22.9％と原子力8.5％の合計31.4％。残りの68.6％が化石電源である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "再生可能かどうかと化石燃料を使うかどうかは別の分類軸である。ウランを利用する原子力は再生可能には含めず、石炭・石油・天然ガスを使う発電と区別して非化石に含める。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "22.9％だけを引くと原子力まで化石側に入る。フランスのように原子力の多い国では、この二つの分類で割合の差が大きくなる。"
+      ],
+      "source": [
+        "資源エネルギー庁　2023年度エネルギー需給実績（確報）",
+        {
+          "type": "br"
+        },
+        "https://www.enecho.meti.go.jp/statistics/total_energy/pdf/honbun2023fykaku.pdf",
+        {
+          "type": "br"
+        },
+        "総務省統計局『世界の統計2026』表6-4（2022年、発電量は自家発電を含む）",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=140"
+      ]
+    },
+    {
+      "id": "en-capacity",
+      "conceptId": "en-capacity",
+      "question": [
+        "同じ1年間に、甲の太陽光発電所と乙の風力発電所が発電した電力量の比、甲 ÷ 乙 はいくらか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">二つの発電所（仮想）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"61.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">発電所</text><text x=\"170.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">定格出力</text><text x=\"288.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">設備利用率</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"61.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲 太陽光</text><text x=\"170.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">80 MW</text><text x=\"288.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">15％</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"61.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙 風力</text><text x=\"170.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">50 MW</text><text x=\"288.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">30％</text></svg>",
+          "alt": "二つの発電所（仮想）。列順は発電所、定格出力、設備利用率。甲 太陽光、80 MW、15％。乙 風力、50 MW、30％。"
+        }
+      ],
+      "answer": "0.8",
+      "choices": [
+        [
+          "1.25"
+        ],
+        [
+          "1.6"
+        ],
+        [
+          "0.5"
+        ],
+        [
+          "0.8"
+        ]
+      ],
+      "explanation": [
+        "年間発電量は定格出力 × 年間時間 × 設備利用率である。共通の時間を消すと、甲は80 × 0.15 ＝ 12 MW、乙は50 × 0.30 ＝ 15 MWの平均出力なので、12 ÷ 15 ＝ 0.8 となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "設備容量は出せる出力の規模を示す。日射や風況、停止時間によって同じ容量から得られる電力量は変わる。設備を増やした割合と発電量の伸びが一致するとは限らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "1.6は設備容量だけ、0.5は利用率だけの比、1.25は乙 ÷ 甲である。ここでの利用率は特定の仮想設備の値で、電源ごとに固定された定数ではない。"
+      ],
+      "source": [
+        "米国エネルギー情報局（EIA）Capacity factor",
+        {
+          "type": "br"
+        },
+        "https://www.eia.gov/tools/glossary/index.php?id=Capacity_factor",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    },
+    {
+      "id": "en-strait",
+      "conceptId": "en-strait",
+      "question": [
+        "ペルシア湾の奥から日本へ向かうタンカーが、インド洋からマレー半島とスマトラ島の間を通って南シナ海へ入る。図の甲・乙に当たる海峡はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"112\" viewBox=\"0 0 360 112\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"112\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">西から東へ向かう一航路（模式図）</text><rect x=\"8.0\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"59.33\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">ペルシア湾</text><text x=\"59.33\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">甲を通過</text><rect x=\"128.67\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#d6f1ee\"/><text x=\"180.0\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">インド洋</text><text x=\"180.0\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">乙を通過</text><line x1=\"112.66999999999999\" y1=\"68\" x2=\"125.66999999999999\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><rect x=\"249.33\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"300.66\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">南シナ海</text><text x=\"300.66\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">日本へ</text><line x1=\"233.33\" y1=\"68\" x2=\"246.33\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/></svg>",
+          "alt": "西から東へ向かう一航路（模式図）。ペルシア湾（甲を通過） → インド洋（乙を通過） → 南シナ海（日本へ）。"
+        }
+      ],
+      "answer": "ホルムズ・マラッカ",
+      "choices": [
+        [
+          "ホルムズ・ジブラルタル"
+        ],
+        [
+          "マラッカ・ホルムズ"
+        ],
+        [
+          "ホルムズ・マラッカ"
+        ],
+        [
+          "バブエルマンデブ・マラッカ"
+        ]
+      ],
+      "explanation": [
+        "ペルシア湾からオマーン湾へ出る甲はホルムズ海峡、マレー半島とスマトラ島に挟まれる乙はマラッカ海峡である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "陸地に挟まれ航路が集まる狭い水域では、通航障害が遠い輸入国にも及び得る。原油の調達先と、途中で同じ海峡を通る度合いは別々に考える必要がある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "バブエルマンデブ海峡は紅海の南口、ジブラルタル海峡は地中海の西口である。マラッカ海峡には別の海峡を回る経路もあり、全船が同じ経路を取るとは限らない。"
+      ],
+      "source": [
+        "米国エネルギー情報局（EIA）World Oil Transit Chokepoints",
+        {
+          "type": "br"
+        },
+        "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+        {
+          "type": "br"
+        },
+        "資源エネルギー庁『日本のエネルギー2024』化石燃料の輸入先",
+        {
+          "type": "br"
+        },
+        "https://www.enecho.meti.go.jp/about/pamphlet/pdf/energy_in_japan2024.pdf#page=4"
+      ]
+    },
+    {
+      "id": "en-lng",
+      "conceptId": "en-lng",
+      "question": [
+        "海底パイプラインがない遠隔のガス田から、日本の沿岸部へ天然ガスを大量輸送する。LNGの供給経路として適切なものはどれか。"
+      ],
+      "answer": "産出側で液化 → 専用船 → 受入側で気化",
+      "choices": [
+        [
+          "産出側で発電 → LNG船 → 国内送電網"
+        ],
+        [
+          "産出側で原油に精製 → タンカー → 製油所"
+        ],
+        [
+          "産出側で気化 → 専用船 → 受入側で液化"
+        ],
+        [
+          "産出側で液化 → 専用船 → 受入側で気化"
+        ]
+      ],
+      "explanation": [
+        "天然ガスを冷却して液化すると、常温・大気圧の気体の約600分の1の体積になる。専用船で運び、消費地側の基地で気化して供給する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"112\" viewBox=\"0 0 360 112\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"112\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">海上輸送の前後で状態を変える</text><rect x=\"8.0\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"59.33\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">輸出基地</text><text x=\"59.33\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">気体→液体</text><rect x=\"128.67\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#d6f1ee\"/><text x=\"180.0\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">LNG船</text><text x=\"180.0\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">低温を維持</text><line x1=\"112.66999999999999\" y1=\"68\" x2=\"125.66999999999999\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><rect x=\"249.33\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"300.66\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">受入基地</text><text x=\"300.66\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">液体→気体</text><line x1=\"233.33\" y1=\"68\" x2=\"246.33\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/></svg>",
+          "alt": "海上輸送の前後で状態を変える。輸出基地（気体→液体） → LNG船（低温を維持） → 受入基地（液体→気体）。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "大陸内ではパイプラインでガスのまま送る方法もある。海を越えるLNG輸送では液化設備、貯蔵タンク、船が接岸できる港などが必要になり、受入拠点は沿岸に立地する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "液化は物質の状態変化で、原油をつくる工程ではない。発電した電力を運ぶ設備は送電線である。日本のLNG輸入と原油輸入では調達先の地域構成も異なる。"
+      ],
+      "source": [
+        "EIA　Liquefied natural gas",
+        {
+          "type": "br"
+        },
+        "https://www.eia.gov/energyexplained/natural-gas/liquefied-natural-gas.php",
+        {
+          "type": "br"
+        },
+        "資源エネルギー庁『日本のエネルギー2024』化石燃料の輸入先",
+        {
+          "type": "br"
+        },
+        "https://www.enecho.meti.go.jp/about/pamphlet/pdf/energy_in_japan2024.pdf#page=4"
+      ]
+    },
+    {
+      "id": "en-crude",
+      "conceptId": "en-crude",
+      "question": [
+        "2023年の原油生産量で、EIAがコンデンセートを含めて日量約1,290万バレルとした世界首位の国はどこか。"
+      ],
+      "answer": "米国",
+      "choices": [
+        [
+          "ロシア"
+        ],
+        [
+          "カナダ"
+        ],
+        [
+          "米国"
+        ],
+        [
+          "サウジアラビア"
+        ]
+      ],
+      "explanation": [
+        "米国である。水平掘削と水圧破砕を組み合わせる技術の普及が、従来は取り出しにくかった地層からの生産拡大を可能にした。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "供給の地理は地質条件と採油技術の両方で変化する。原油を国内の製油所で使う量も国により大きく異なるため、生産順位から輸出順位を決めることはできない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "日本向け原油で中東が目立つのは、日本がどこから買うかを示す。サウジアラビアやロシアも主要産油国だが、世界の生産量、日本への輸出量、確認埋蔵量はそれぞれ別の統計である。"
+      ],
+      "source": [
+        "EIA　米国の2023年の原油生産、2024年3月公表",
+        {
+          "type": "br"
+        },
+        "https://www.eia.gov/todayinenergy/detail.php?id=61545",
+        {
+          "type": "br"
+        },
+        "資源エネルギー庁『日本のエネルギー2024』化石燃料の輸入先",
+        {
+          "type": "br"
+        },
+        "https://www.enecho.meti.go.jp/about/pamphlet/pdf/energy_in_japan2024.pdf#page=4"
+      ]
+    },
+    {
+      "id": "en-coal",
+      "conceptId": "en-coal",
+      "question": [
+        "2023年、国内で大量の石炭を生産しながら、輸入量も約4億8,100万tで世界最大だった国はどこか。"
+      ],
+      "answer": "中国",
+      "choices": [
+        [
+          "中国"
+        ],
+        [
+          "インド"
+        ],
+        [
+          "日本"
+        ],
+        [
+          "インドネシア"
+        ]
+      ],
+      "explanation": [
+        "中国である。輸入量の第2位はインド、第3位は日本。インドネシアはこの年、石炭の輸出量が最大だった。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">石炭輸入量　2023年</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">百万t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">481</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インド</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"69.09\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">248</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">日本</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"46.52\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">167</text></svg>",
+          "alt": "石炭輸入量　2023年（百万t）。中国 481、インド 248、日本 167"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "国内需要が大きければ、国内産出が多くても輸入が必要になる。さらに産炭地と消費地が離れていれば、沿岸の発電所では内陸から運ぶより海上輸送が有利な場合がある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "輸入量の大きさだけでは輸入依存度を判定できない。大量に産出する中国と海外調達に頼る日本を比べるなら、総供給量や国内生産量を合わせて調べる。"
+      ],
+      "source": [
+        "IEA　Coal 2024、2023年実績（単位を換算）",
+        {
+          "type": "br"
+        },
+        "https://www.iea.org/reports/coal-2024/trade",
+        {
+          "type": "br"
+        },
+        "https://www.iea.org/reports/coal-2024/supply",
+        {
+          "type": "br"
+        },
+        "資源エネルギー庁『日本のエネルギー2024』化石燃料の輸入先",
+        {
+          "type": "br"
+        },
+        "https://www.enecho.meti.go.jp/about/pamphlet/pdf/energy_in_japan2024.pdf#page=4"
+      ]
+    },
+    {
+      "id": "en-risk",
+      "conceptId": "en-risk",
+      "question": [
+        "図の現状と2案はいずれも原油の輸入量が同じである。現状から調達国を2か国に増やし、海峡Xの閉鎖により予定の航路を使えなくなる輸入量の割合も減らす案はどれか。迂回や在庫は考えない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">各国からの輸入割合（仮想）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"36.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">計画</text><text x=\"112.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">A国・X経由</text><text x=\"208.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">B国・X経由</text><text x=\"304.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">C国・Y経由</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"36.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">現状</text><text x=\"112.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">100％</text><text x=\"208.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">0％</text><text x=\"304.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">0％</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"36.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">案甲</text><text x=\"112.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">50％</text><text x=\"208.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">50％</text><text x=\"304.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">0％</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"36.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">案乙</text><text x=\"112.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">50％</text><text x=\"208.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">0％</text><text x=\"304.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">50％</text></svg>",
+          "alt": "各国からの輸入割合（仮想）。列順は計画、A国・X経由、B国・X経由、C国・Y経由。現状、100％、0％、0％。案甲、50％、50％、0％。案乙、50％、0％、50％。"
+        }
+      ],
+      "answer": "案乙だけ",
+      "choices": [
+        [
+          "案甲と案乙の両方"
+        ],
+        [
+          "どちらも条件を満たさない"
+        ],
+        [
+          "案乙だけ"
+        ],
+        [
+          "案甲だけ"
+        ]
+      ],
+      "explanation": [
+        "案甲は2か国から買うが100％がXを通る。案乙はA国からの50％だけがXを通り、C国からの半分は別経路で届く。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "供給元の分散は特定国の供給停止に、輸送経路の分散は特定海峡の閉鎖に備える。ペルシア湾内の複数の港から買う場合も、ホルムズ海峡への依存が残ることがある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "港の数だけを数えると経路の重なりを見落とす。実際の途絶リスクには備蓄、パイプライン、代替航路、船の大きさも関わる。"
+      ],
+      "source": [
+        "米国エネルギー情報局（EIA）World Oil Transit Chokepoints",
+        {
+          "type": "br"
+        },
+        "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "energy",
+      "label": "地理　エネルギー資源・電源構成・輸送",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

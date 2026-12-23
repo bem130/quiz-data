@@ -1,0 +1,754 @@
+{
+  "version": 3,
+  "title": "地理　観光の流動・季節性・地域への影響",
+  "description": "人数・人泊・収入の違いを確かめ、訪問先の立地や季節性から地域の課題と対策を考える。",
+  "table": [
+    {
+      "id": "tour-leaders",
+      "conceptId": "tour-leaders",
+      "question": [
+        "2023年の外国人旅行者受入人数と国際観光収入で、それぞれ第1位の国をこの順に選べ。観光庁『令和7年版観光白書』の掲載値を使う。"
+      ],
+      "answer": "フランス → 米国",
+      "choices": [
+        [
+          "フランス → 米国"
+        ],
+        [
+          "スペイン → 米国"
+        ],
+        [
+          "フランス → スペイン"
+        ],
+        [
+          "米国 → フランス"
+        ]
+      ],
+      "explanation": [
+        "フランスは受入人数が約1億人。米国は人数で第3位だが、国際観光収入が1,891億ドルで第1位である。スペインは両方で第2位となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">受入人数と観光収入　2023年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"68.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"180.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">万人</text><text x=\"292.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">億米ドル</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"68.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">フランス</text><rect x=\"129\" y=\"59\" width=\"102\" height=\"27\" rx=\"2\" fill=\"#d3f3ec\"/><text x=\"180.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#007568\">10,000</text><text x=\"292.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">712</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"68.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">スペイン</text><text x=\"180.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">8,520</text><text x=\"292.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">920</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"68.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">米国</text><text x=\"180.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">6,650</text><rect x=\"233\" y=\"115\" width=\"118\" height=\"27\" rx=\"2\" fill=\"#d3f3ec\"/><text x=\"292.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#007568\">1,891</text></svg>",
+          "alt": "受入人数と観光収入　2023年。列順は国、万人、億米ドル。フランス、10,000、712。スペイン、8,520、920。米国、6,650、1,891。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "観光地の規模には、訪れる人の多さと現地で支払われる金額の大きさという二つの面がある。同じ対象なら消費総額は訪問回数と1回当たり消費額の積になる。宿泊日数や消費内容によって順位は入れ替わり得る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "国ごとに人数の集計方法には差があり、この収入には国際旅客運賃を含めない。表の2列を割った値を、全旅行者に共通する旅行代金とはみなせない。"
+      ],
+      "source": [
+        "観光庁『令和7年版観光白書』図表Ⅰ-3・4（2023年、白書掲載時の値）",
+        {
+          "type": "br"
+        },
+        "https://www.mlit.go.jp/kankocho/content/001889868.pdf#page=2"
+      ]
+    },
+    {
+      "id": "tour-japan",
+      "conceptId": "tour-japan",
+      "question": [
+        "訪日旅行の統計で、人数が最も多い国・地域と、消費額が最も大きい国・地域を順に選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"177\" viewBox=\"0 0 360 177\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"177\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">訪日旅行　2024年・概数</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"55.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国・地域</text><text x=\"161.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">人数（万人）</text><text x=\"286.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">消費額（億円）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"55.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">台湾</text><text x=\"161.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">604</text><text x=\"286.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">10,897</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"55.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">韓国</text><text x=\"161.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">882</text><text x=\"286.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">9,602</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"55.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">米国</text><text x=\"161.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">272</text><text x=\"286.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">9,011</text><rect x=\"8\" y=\"143\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"55.0\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">中国</text><text x=\"161.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">698</text><text x=\"286.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">17,265</text></svg>",
+          "alt": "訪日旅行　2024年・概数。列順は国・地域、人数（万人）、消費額（億円）。台湾、604、10,897。韓国、882、9,602。米国、272、9,011。中国、698、17,265。"
+        }
+      ],
+      "answer": "韓国 → 中国",
+      "choices": [
+        [
+          "韓国 → 台湾"
+        ],
+        [
+          "中国 → 台湾"
+        ],
+        [
+          "中国 → 韓国"
+        ],
+        [
+          "韓国 → 中国"
+        ]
+      ],
+      "explanation": [
+        "人数の列は韓国の882万人、消費額の列は中国の17,265億円が最大である。台湾も韓国より人数が少なく、消費額は大きい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "日本から近い韓国は短期間でも訪日しやすい。移動費用や時間が小さいと往来しやすい一方、1回の滞在日数や買物額は別の要因で変わる。人数と支出は同じ順には並ばない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "二つの調査の集計値だけで、順位差の原因を宿泊日数か買物額の一方に決めることはできない。確かめるには費目別支出や宿泊数を照合する。"
+      ],
+      "source": [
+        "観光庁『令和7年版観光白書』概要版（2024年の訪日旅行者数と旅行消費額）",
+        {
+          "type": "br"
+        },
+        "https://www.mlit.go.jp/kankocho/content/001890451.pdf#page=5"
+      ]
+    },
+    {
+      "id": "tour-flow",
+      "conceptId": "tour-flow",
+      "question": [
+        "日本に居住する旅行者がスペインを訪れ、現地のホテルに宿泊料を支払った。人の移動と旅行サービスの取引を日本から見た組合せはどれか。"
+      ],
+      "answer": "海外旅行・サービス輸入",
+      "choices": [
+        [
+          "海外旅行・サービス輸出"
+        ],
+        [
+          "訪日旅行・サービス輸出"
+        ],
+        [
+          "訪日旅行・サービス輸入"
+        ],
+        [
+          "海外旅行・サービス輸入"
+        ]
+      ],
+      "explanation": [
+        "日本の居住者が国外へ出るので海外旅行（アウトバウンド）である。日本側は外国の宿泊サービスを購入しており、サービスの輸入に当たる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">宿泊サービスの取引</text><rect x=\"8.0\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"59.33\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">日本</text><text x=\"59.33\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">旅行者</text><rect x=\"128.67\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#d6f1ee\"/><text x=\"180.0\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">代金を払う</text><text x=\"180.0\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">海外旅行</text><line x1=\"112.66999999999999\" y1=\"68\" x2=\"125.66999999999999\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><rect x=\"249.33\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"300.66\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">スペイン</text><text x=\"300.66\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">ホテル</text><line x1=\"233.33\" y1=\"68\" x2=\"246.33\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><text x=\"180\" y=\"126\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#456078\">現地のホテルが旅行者に宿泊を提供</text></svg>",
+          "alt": "宿泊サービスの取引。日本（旅行者） → 代金を払う（海外旅行） → スペイン（ホテル）。現地のホテルが旅行者に宿泊を提供"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "宿泊サービスは現地で消費される。財の輸出では商品が国境を越えるのに対し、この例では消費者が生産地へ移動する。代金を受け取るスペインにとっては観光収入となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "逆にスペイン居住者が京都の旅館に泊まる場合、日本にとって訪日旅行とサービス輸出の組合せになる。視点を置く国と支払先を固定する。"
+      ],
+      "source": [
+        "国連　International Recommendations for Tourism Statistics 2008、第2章（居住地・宿泊の有無による区分）",
+        {
+          "type": "br"
+        },
+        "https://unstats.un.org/unsd/tradeserv/tourism/08-40120%20irts%202008_web_final%20version%20_22%20february%202010.pdf",
+        {
+          "type": "br"
+        },
+        "日本銀行　国際収支関連統計「旅行」",
+        {
+          "type": "br"
+        },
+        "https://www.boj.or.jp/statistics/outline/exp/data/exbpsm6.pdf#page=14"
+      ]
+    },
+    {
+      "id": "tour-nights",
+      "conceptId": "tour-nights",
+      "question": [
+        "同じ月に各施設へ1人1回ずつチェックインした。甲は乙の何倍の延べ宿泊者数を記録するか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">二つの宿泊施設（仮想）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"41.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">施設</text><text x=\"143.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">実宿泊者数</text><text x=\"282.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">平均宿泊数</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"41.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"143.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">400人</text><text x=\"282.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">3泊</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"41.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"143.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">800人</text><text x=\"282.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">1泊</text></svg>",
+          "alt": "二つの宿泊施設（仮想）。列順は施設、実宿泊者数、平均宿泊数。甲、400人、3泊。乙、800人、1泊。"
+        }
+      ],
+      "answer": "1.5倍",
+      "choices": [
+        [
+          "0.5倍"
+        ],
+        [
+          "1.5倍"
+        ],
+        [
+          "2倍"
+        ],
+        [
+          "3倍"
+        ]
+      ],
+      "explanation": [
+        "甲は400人 × 3泊で1,200人泊、乙は800人 × 1泊で800人泊。1,200 ÷ 800 ＝ 1.5 である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "長く滞在する避暑地と、次の目的地へ向かう途中で泊まる交通の結節点では、実宿泊者数が同じでもベッドを利用する延べ日数が違う。宿泊サービスの量を表す単位が人泊である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "0.5倍は人数だけ、3倍は泊数だけの比較である。客室稼働率を求めるなら相部屋の有無や販売可能な客室数も必要になる。"
+      ],
+      "source": [
+        "観光庁「宿泊旅行統計調査」用語の解説",
+        {
+          "type": "br"
+        },
+        "https://www.mlit.go.jp/kankocho/content/001983218.pdf",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    },
+    {
+      "id": "tour-excursion",
+      "conceptId": "tour-excursion",
+      "question": [
+        "観光船の乗客600人が島に上陸し、夕方全員が島を離れた。島の飲食店は混雑したが、島内の宿泊統計に変化がない。最も適切な解釈はどれか。"
+      ],
+      "answer": "日帰り客の消費は宿泊統計に表れない",
+      "choices": [
+        [
+          "日帰り客の消費は宿泊統計に表れない"
+        ],
+        [
+          "船内で泊まれば島のホテルの稼働率が上がる"
+        ],
+        [
+          "宿泊者数が同じなら島内の観光消費額も同じ"
+        ],
+        [
+          "上陸した全員を島内の1人泊に数える"
+        ]
+      ],
+      "explanation": [
+        "この島だけを訪問先として見ると、全員が日帰り客である。飲食や交通への支出があっても、島の宿泊施設では0人泊となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "旅行全体の宿泊の有無と、各訪問地での宿泊の有無を分ける。周遊旅行では、昼間の観光客が多い地区と宿泊客が多い地区が離れることがある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "島の混雑を調べるには、船の到着時刻や上陸者数、歩行者通行量を加える。宿泊数だけではピーク時の道路や商店の負担を捉えにくい。"
+      ],
+      "source": [
+        "国連　International Recommendations for Tourism Statistics 2008、第2章（居住地・宿泊の有無による区分）",
+        {
+          "type": "br"
+        },
+        "https://unstats.un.org/unsd/tradeserv/tourism/08-40120%20irts%202008_web_final%20version%20_22%20february%202010.pdf",
+        {
+          "type": "br"
+        },
+        "観光庁「宿泊旅行統計調査」用語の解説",
+        {
+          "type": "br"
+        },
+        "https://www.mlit.go.jp/kankocho/content/001983218.pdf",
+        {
+          "type": "br"
+        },
+        "事例は架空。"
+      ]
+    },
+    {
+      "id": "tour-season",
+      "conceptId": "tour-season",
+      "question": [
+        "2024年、EUの統計地域（NUTS 2）ごとに国内客と国外客の延べ宿泊数を合計し、各月の首位を表に抜き出した。甲・乙はそれぞれどこか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">欧州の地域別統計　2024年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"41.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">地域</text><text x=\"213.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国内客・国外客合計でEU首位の月</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"41.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"213.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">7月・8月（抜粋）</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"41.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"213.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">1月・2月（抜粋）</text></svg>",
+          "alt": "欧州の地域別統計　2024年。列順は地域、国内客・国外客合計でEU首位の月。甲、7月・8月（抜粋）。乙、1月・2月（抜粋）。"
+        }
+      ],
+      "answer": "甲 クロアチアのアドリア海岸・乙 カナリア諸島",
+      "choices": [
+        [
+          "甲 バレアレス諸島・乙 カナリア諸島"
+        ],
+        [
+          "甲 クロアチアのアドリア海岸・乙 バレアレス諸島"
+        ],
+        [
+          "甲 カナリア諸島・乙 クロアチアのアドリア海岸"
+        ],
+        [
+          "甲 クロアチアのアドリア海岸・乙 カナリア諸島"
+        ]
+      ],
+      "explanation": [
+        "甲は欧州の夏の休暇期に海水浴需要が集中するアドリア海岸。乙はアフリカ北西岸沖の低緯度に位置し、欧州の冬にも温暖なスペイン領カナリア諸島である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "季節性を考えるときは、訪問先の気候と、出発地で休暇を取りやすい時期を組み合わせる。同じ海浜観光でも、避寒需要を取り込める島と夏季に集中する地域で異なる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "図が示すのは各月に欧州の比較対象の中で宿泊数が首位となった時期である。乙の夏の宿泊数がゼロという意味はない。地中海のバレアレス諸島は同じスペイン領でも、首位となるのはこの年の5月・9月である。"
+      ],
+      "source": [
+        "Eurostat regional yearbook 2026, Tourism（2024年の国内・国外居住者合計、月別上位地域）",
+        {
+          "type": "br"
+        },
+        "https://ec.europa.eu/eurostat/documents/15234730/24284275/KS-01-26-039-EN-EN.pdf/462466e1-1849-d3aa-d4be-3bfa29327644#page=171"
+      ]
+    },
+    {
+      "id": "tour-peak",
+      "conceptId": "tour-peak",
+      "question": [
+        "表の海浜地域のうち、年間の延べ宿泊数に占める7月・8月の割合が最も高いのはどこか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"177\" viewBox=\"0 0 360 177\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"177\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">仮想の海浜地域　単位は万人泊</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"42.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">地域</text><text x=\"139.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">年間</text><text x=\"277.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">うち7・8月</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"42.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"139.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">300</text><text x=\"277.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">90</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"42.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"139.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">150</text><text x=\"277.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">60</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"42.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"139.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">60</text><text x=\"277.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">36</text><rect x=\"8\" y=\"143\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"42.0\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丁</text><text x=\"139.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">200</text><text x=\"277.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">40</text></svg>",
+          "alt": "仮想の海浜地域　単位は万人泊。列順は地域、年間、うち7・8月。甲、300、90。乙、150、60。丙、60、36。丁、200、40。"
+        }
+      ],
+      "answer": "丙",
+      "choices": [
+        [
+          "丁"
+        ],
+        [
+          "乙"
+        ],
+        [
+          "甲"
+        ],
+        [
+          "丙"
+        ]
+      ],
+      "explanation": [
+        "丙は36 ÷ 60 ＝ 60％で最大。甲は30％、乙は40％、丁は20％である。夏の延べ宿泊数そのものなら甲の90万人泊が最多となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"210\" viewBox=\"0 0 360 210\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"210\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"22\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">7・8月の宿泊量と夏への集中度</text><text x=\"131.5\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#456078\">宿泊（万人泊）</text><text x=\"278.5\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#456078\">年間比（％）</text><text x=\"10\" y=\"74\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">甲</text><rect x=\"60\" y=\"60\" width=\"100\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"60\" y=\"60\" width=\"100.0\" height=\"16\" rx=\"1\" fill=\"#007568\"/><text x=\"198\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#007568\">90</text><rect x=\"207\" y=\"60\" width=\"100\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"207\" y=\"60\" width=\"50.0\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"345\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">30</text><text x=\"10\" y=\"104\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">乙</text><rect x=\"60\" y=\"90\" width=\"100\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"60\" y=\"90\" width=\"66.667\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"198\" y=\"104\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">60</text><rect x=\"207\" y=\"90\" width=\"100\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"207\" y=\"90\" width=\"66.667\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"345\" y=\"104\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">40</text><text x=\"10\" y=\"134\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">丙</text><rect x=\"60\" y=\"120\" width=\"100\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"60\" y=\"120\" width=\"40.0\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"198\" y=\"134\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">36</text><rect x=\"207\" y=\"120\" width=\"100\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"207\" y=\"120\" width=\"100.0\" height=\"16\" rx=\"1\" fill=\"#007568\"/><text x=\"345\" y=\"134\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#007568\">60</text><text x=\"10\" y=\"164\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">丁</text><rect x=\"60\" y=\"150\" width=\"100\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"60\" y=\"150\" width=\"44.444\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"198\" y=\"164\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">40</text><rect x=\"207\" y=\"150\" width=\"100\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"207\" y=\"150\" width=\"33.333\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"345\" y=\"164\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">20</text><text x=\"180\" y=\"198\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#456078\">各列で最大値を基準にした棒の長さ</text></svg>",
+          "alt": "7・8月の宿泊量と夏への集中度。宿泊（万人泊）、年間比（％）の順。甲　90、30。乙　60、40。丙　36、60。丁　40、20"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "季節への依存度は各地域の通年の規模で割って比べる。夏の旅行需要に頼る地域では、繁忙期に合わせて宿泊施設を増やすと閑散期に空室が生じやすい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "夏季の混雑を比べるには宿泊者数に加えて、客室の供給や日帰り客の集中も調べる。年内の偏りと受入能力に対する混雑は別の指標である。"
+      ],
+      "source": [
+        "Eurostat regional yearbook 2026, Tourism（2024年の国内・国外居住者合計、月別上位地域）",
+        {
+          "type": "br"
+        },
+        "https://ec.europa.eu/eurostat/documents/15234730/24284275/KS-01-26-039-EN-EN.pdf/462466e1-1849-d3aa-d4be-3bfa29327644#page=171",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    },
+    {
+      "id": "tour-crowd",
+      "conceptId": "tour-crowd",
+      "question": [
+        "歴史地区の入込客数は年間で横ばいだが、混雑する時間がある。図の状況で、訪問機会を維持しながら住民の交通への影響を直接緩和する施策はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">仮想の歴史地区　1時間の通行人数</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"52.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">時間帯</text><text x=\"158.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">通行人数</text><text x=\"286.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">混雑の目安</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"52.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">9時台</text><text x=\"158.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">200人</text><text x=\"286.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">600人</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"52.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">12時台</text><text x=\"158.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">900人</text><text x=\"286.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">600人</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"52.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">15時台</text><text x=\"158.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">400人</text><text x=\"286.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">600人</text></svg>",
+          "alt": "仮想の歴史地区　1時間の通行人数。列順は時間帯、通行人数、混雑の目安。9時台、200人、600人。12時台、900人、600人。15時台、400人、600人。"
+        }
+      ],
+      "answer": "時間帯別の予約枠を設けて空いている時間を案内する",
+      "choices": [
+        [
+          "正午に全ての周遊バスを同時に到着させる"
+        ],
+        [
+          "地区全域で深夜の宿泊料金だけを下げる"
+        ],
+        [
+          "時間帯別の予約枠を設けて空いている時間を案内する"
+        ],
+        [
+          "正午に限って団体客の割引を増やす"
+        ]
+      ],
+      "explanation": [
+        "12時台は900人で、目安の600人を300人上回る。9時台と15時台には合計600人分の余裕がある。予約や混雑情報で一部を移せば、総数を保ってピークを下げられる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "オーバーツーリズムでは、観光客の時間的・空間的な集中が地域の交通や生活環境に影響する。京都では混雑を見通せる情報の提供が行われている。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "正午の割引や同時到着は集中を強める。宿泊料金だけを変えても昼の訪問時刻は決まらない。別の時間帯や地区へ負担が移っていないかも調べる。"
+      ],
+      "source": [
+        "京都市観光協会　混雑状況の情報発信と観光快適度マップ",
+        {
+          "type": "br"
+        },
+        "https://www.kyokanko.or.jp/news/20261222",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    },
+    {
+      "id": "tour-eco",
+      "conceptId": "tour-eco",
+      "question": [
+        "自然公園で地域の案内人が少人数を引率し、植生への影響を調べて利用経路を変え、収益の一部を保全に充てる。中心となる観光の考え方はどれか。"
+      ],
+      "answer": "エコツーリズム",
+      "choices": [
+        [
+          "競技観戦を主目的とする観光"
+        ],
+        [
+          "国際会議を核とするMICE"
+        ],
+        [
+          "エコツーリズム"
+        ],
+        [
+          "農作業と農村滞在を中心にした観光"
+        ]
+      ],
+      "explanation": [
+        "自然の理解を促す案内、利用による影響の把握、保全への還元を一体化している。屋久島のように自然そのものが訪問の動機となる地域で重要な考え方である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "観光資源が損なわれれば将来の観光も成立しにくい。地域住民が利用ルールを決め、得られた収入や知識を資源管理に生かすことで利用と保全をつなぐ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "農村滞在と環境保全が重なる例もある。分類の根拠は場所の名称より活動の目的にある。ここでは農作業、会議、競技のいずれも主目的に含まれない。"
+      ],
+      "source": [
+        "環境省　屋久島エコツーリズムの体系",
+        {
+          "type": "br"
+        },
+        "https://www.env.go.jp/park/yakushima/ywhcc/ecotour/ecotour.html"
+      ]
+    },
+    {
+      "id": "tour-mice",
+      "conceptId": "tour-mice",
+      "question": [
+        "観光需要が週末に偏る都市が、平日の宿泊需要を増やすため国際学会や産業見本市を誘致した。これらをまとめて指す語はどれか。"
+      ],
+      "answer": "MICE",
+      "choices": [
+        [
+          "インバウンド"
+        ],
+        [
+          "エコツーリズム"
+        ],
+        [
+          "オーバーツーリズム"
+        ],
+        [
+          "MICE"
+        ]
+      ],
+      "explanation": [
+        "企業会議、報奨・研修旅行、国際会議、展示会などをまとめてMICEという。国際学会は会議、産業見本市は展示会に当たる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "多くの参加者が同じ日時に集合するため、広い会場、宿泊施設、空港・駅からの交通を近接して確保できる都市は有利である。開催日を平日に設定すると週末の観光需要を補える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "インバウンドは国外からの訪問という移動方向を表す。国内参加者の会議もMICEに含められる。自然保全や過度の集中は別の観点である。"
+      ],
+      "source": [
+        "観光庁　MICEとは",
+        {
+          "type": "br"
+        },
+        "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/inbound_kaifuku/mice/micetoha.html"
+      ]
+    },
+    {
+      "id": "tour-exchange",
+      "conceptId": "tour-exchange",
+      "question": [
+        "日本の旅館で1泊18,000円の部屋を米ドルに換算する。1ドル120円から150円へ変化し、円建て料金は一定とする。ドル建て料金の変化はどれか。"
+      ],
+      "answer": "20％低下",
+      "choices": [
+        [
+          "25％上昇"
+        ],
+        [
+          "20％上昇"
+        ],
+        [
+          "20％低下"
+        ],
+        [
+          "25％低下"
+        ]
+      ],
+      "explanation": [
+        "円建て料金を1ドル当たりの円で割る。18,000 ÷ 120 ＝ 150ドルから18,000 ÷ 150 ＝ 120ドルへ下がる。減少率は30 ÷ 150 ＝ 20％である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "円安が進むと、ドルを持つ旅行者が日本の同じ商品に支払うドルは少なくなる。逆に日本の居住者がドル建ての宿に泊まると、同じドル額に必要な円は増える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "25％は1ドルの円価格の上昇率である。逆数の変化率とは一致しない。実際の訪問者数には航空運賃、所得、座席数なども作用する。"
+      ],
+      "source": [
+        "料金と為替は仮想例。円建て料金と為替相場から変化率を算出した。"
+      ]
+    },
+    {
+      "id": "tour-route",
+      "conceptId": "tour-route",
+      "question": [
+        "沿岸の港から城下町へ向かう観光客が増えた。宿泊を伴う周遊が増えたことを最も直接確かめられる追加資料はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">同じ訪問地を含む二つの経路</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"34.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">経路</text><text x=\"145.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第1日</text><text x=\"291.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第2日</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"34.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"145.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">港→城下町→港</text><text x=\"291.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">—</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"34.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"145.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">港→城下町泊</text><text x=\"291.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">城下町→港</text></svg>",
+          "alt": "同じ訪問地を含む二つの経路。列順は経路、第1日、第2日。甲、港→城下町→港、—。乙、港→城下町泊、城下町→港。"
+        }
+      ],
+      "answer": "同じ旅行で訪れた地区の順序と各宿泊地の集計",
+      "choices": [
+        [
+          "港から城下町へ移動した年間の旅行者数"
+        ],
+        [
+          "同じ旅行で訪れた地区の順序と各宿泊地の集計"
+        ],
+        [
+          "港と城下町それぞれの日別観光客数"
+        ],
+        [
+          "城下町の全宿泊施設の月別延べ宿泊数"
+        ]
+      ],
+      "explanation": [
+        "港から城下町へ移動した人がどこに泊まったかを、同じ旅行の中で結び付ける。経路ごとの宿泊を伴う旅行件数を同じ期間で前年と比較すれば変化を確かめられる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "立ち寄り型と滞在型の差は、訪れた地区の数だけでは決まらない。港と城下町の両方を訪れても、その日のうちに戻る旅と現地で一泊する旅がある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "区間の移動数は甲・乙のどちらでも増える。宿泊統計には港を経由しない人も入る。地点ごとの人数を足すと同一の旅を重複計上し得る。"
+      ],
+      "source": [
+        "国連　International Recommendations for Tourism Statistics 2008、第2章（居住地・宿泊の有無による区分）",
+        {
+          "type": "br"
+        },
+        "https://unstats.un.org/unsd/tradeserv/tourism/08-40120%20irts%202008_web_final%20version%20_22%20february%202010.pdf",
+        {
+          "type": "br"
+        },
+        "経路は模式例。"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "tourism",
+      "label": "地理　観光の流動・季節性・地域への影響",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

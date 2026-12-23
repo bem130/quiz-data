@@ -1,0 +1,655 @@
+{
+  "version": 3,
+  "title": "地理　雨温図・季節風と農業用水",
+  "description": "気象庁の5地点の平年値で半球・季節性・乾季を識別し、稲の作期と灌漑、綿作の成立条件を考える。",
+  "table": [
+    {
+      "id": "clim-cape",
+      "conceptId": "clim-cape",
+      "question": [
+        "図はある都市の雨温図である。最も暖かい季節と雨の多い季節を照合し、該当する都市を選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"226\" viewBox=\"0 0 360 226\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"226\" rx=\"8\" fill=\"#ffffff\"/><text x=\"7\" y=\"19\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ac451c\">折れ線　気温（℃）</text><text x=\"353\" y=\"19\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1460a0\">棒　降水量（mm）</text><line x1=\"33\" y1=\"177\" x2=\"321\" y2=\"177\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"182\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">0</text><text x=\"326\" y=\"182\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">0</text><line x1=\"33\" y1=\"142\" x2=\"321\" y2=\"142\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"147\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">10</text><text x=\"326\" y=\"147\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">30</text><line x1=\"33\" y1=\"107\" x2=\"321\" y2=\"107\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"112\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">20</text><text x=\"326\" y=\"112\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">60</text><line x1=\"33\" y1=\"72\" x2=\"321\" y2=\"72\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"77\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">30</text><text x=\"326\" y=\"77\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">90</text><line x1=\"33\" y1=\"37\" x2=\"321\" y2=\"37\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"42\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">40</text><text x=\"326\" y=\"42\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">120</text><rect x=\"37\" y=\"165.8\" width=\"16\" height=\"11.2\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"45\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">1</text><rect x=\"61\" y=\"164.63\" width=\"16\" height=\"12.37\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"69\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">2</text><rect x=\"85\" y=\"161.72\" width=\"16\" height=\"15.28\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"93\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">3</text><rect x=\"109\" y=\"128.7\" width=\"16\" height=\"48.3\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"117\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">4</text><rect x=\"133\" y=\"103.38\" width=\"16\" height=\"73.62\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"141\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">5</text><rect x=\"157\" y=\"73.17\" width=\"16\" height=\"103.83\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"165\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">6</text><rect x=\"181\" y=\"82.27\" width=\"16\" height=\"94.73\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"189\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">7</text><rect x=\"205\" y=\"91.83\" width=\"16\" height=\"85.17\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"213\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">8</text><rect x=\"229\" y=\"125.55\" width=\"16\" height=\"51.45\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"237\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">9</text><rect x=\"253\" y=\"143.17\" width=\"16\" height=\"33.83\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"261\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">10</text><rect x=\"277\" y=\"146.2\" width=\"16\" height=\"30.8\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"285\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">11</text><rect x=\"301\" y=\"162.88\" width=\"16\" height=\"14.12\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"309\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">12</text><path d=\"M 45 101.4 L 69 101.05 L 93 106.3 L 117 115.05 L 141 123.45 L 165 131.15 L 189 133.25 L 213 131.85 L 237 126.6 L 261 118.2 L 285 112.25 L 309 104.9\" stroke=\"#ac451c\" stroke-width=\"2.6\" fill=\"none\"/><circle cx=\"45\" cy=\"101.4\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"69\" cy=\"101.05\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"93\" cy=\"106.3\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"117\" cy=\"115.05\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"141\" cy=\"123.45\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"165\" cy=\"131.15\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"189\" cy=\"133.25\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"213\" cy=\"131.85\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"237\" cy=\"126.6\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"261\" cy=\"118.2\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"285\" cy=\"112.25\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"309\" cy=\"104.9\" r=\"2.8\" fill=\"#ac451c\"/><text x=\"180\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">月別平年値　左から1月〜12月</text></svg>",
+          "alt": "月平均気温・月降水量。1月 21.6℃・9.6mm、2月 21.7℃・10.6mm、3月 20.2℃・13.1mm、4月 17.7℃・41.4mm、5月 15.3℃・63.1mm、6月 13.1℃・89mm、7月 12.5℃・81.2mm、8月 12.9℃・73mm、9月 14.4℃・44.1mm、10月 16.8℃・29mm、11月 18.5℃・26.4mm、12月 20.6℃・12.1mm"
+        }
+      ],
+      "answer": "ケープタウン",
+      "choices": [
+        [
+          "シンガポール"
+        ],
+        [
+          "バンコク"
+        ],
+        [
+          "ケープタウン"
+        ],
+        [
+          "マドリード"
+        ]
+      ],
+      "explanation": [
+        "1〜2月が約22℃と高く、7月が約13℃と低いので南半球の中緯度を考える。気温が低い6〜8月に雨が多く、夏に乾くケープタウンである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "地中海性気候は夏に乾燥し冬に雨が多いという季節関係で識別する。南半球のケープタウンでは夏が年末年始に当たるので、北半球とは雨の少ない月が半年ほどずれる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "マドリードも夏に乾くが高温なのは7月頃である。バンコクとシンガポールは最寒月でも月平均気温が25℃を上回る。降水量の棒だけを見て半球を決めない。"
+      ],
+      "source": [
+        "気象庁　月別平年値　ケープタウン",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=68816",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　マドリード（レティーロ）",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=08222",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　バンコク",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=48455",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　シンガポール",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=48698",
+        {
+          "type": "br"
+        },
+        "英国気象庁　Climate zones",
+        {
+          "type": "br"
+        },
+        "https://weather.metoffice.gov.uk/climate/climate-explained/climate-zones"
+      ]
+    },
+    {
+      "id": "clim-madrid",
+      "conceptId": "clim-madrid",
+      "question": [
+        "図の都市では夏の水不足が問題になる。気温と降水量の季節変化を正しく捉えた説明はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"226\" viewBox=\"0 0 360 226\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"226\" rx=\"8\" fill=\"#ffffff\"/><text x=\"7\" y=\"19\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ac451c\">折れ線　気温（℃）</text><text x=\"353\" y=\"19\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1460a0\">棒　降水量（mm）</text><line x1=\"33\" y1=\"177\" x2=\"321\" y2=\"177\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"182\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">0</text><text x=\"326\" y=\"182\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">0</text><line x1=\"33\" y1=\"142\" x2=\"321\" y2=\"142\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"147\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">10</text><text x=\"326\" y=\"147\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">20</text><line x1=\"33\" y1=\"107\" x2=\"321\" y2=\"107\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"112\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">20</text><text x=\"326\" y=\"112\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">40</text><line x1=\"33\" y1=\"72\" x2=\"321\" y2=\"72\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"77\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">30</text><text x=\"326\" y=\"77\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">60</text><line x1=\"33\" y1=\"37\" x2=\"321\" y2=\"37\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"42\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">40</text><text x=\"326\" y=\"42\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">80</text><rect x=\"37\" y=\"121.88\" width=\"16\" height=\"55.12\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"45\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">1</text><rect x=\"61\" y=\"118.38\" width=\"16\" height=\"58.62\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"69\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">2</text><rect x=\"85\" y=\"119.25\" width=\"16\" height=\"57.75\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"93\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">3</text><rect x=\"109\" y=\"94.4\" width=\"16\" height=\"82.6\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"117\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">4</text><rect x=\"133\" y=\"91.25\" width=\"16\" height=\"85.75\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"141\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">5</text><rect x=\"157\" y=\"139.38\" width=\"16\" height=\"37.62\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"165\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">6</text><rect x=\"181\" y=\"158.62\" width=\"16\" height=\"18.38\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"189\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">7</text><rect x=\"205\" y=\"159.32\" width=\"16\" height=\"17.68\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"213\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">8</text><rect x=\"229\" y=\"136.75\" width=\"16\" height=\"40.25\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"237\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">9</text><rect x=\"253\" y=\"69.55\" width=\"16\" height=\"107.45\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"261\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">10</text><rect x=\"277\" y=\"81.97\" width=\"16\" height=\"95.03\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"285\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">11</text><rect x=\"301\" y=\"93.35\" width=\"16\" height=\"83.65\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"309\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">12</text><path d=\"M 45 154.25 L 69 149.0 L 93 137.45 L 117 129.4 L 141 115.75 L 165 97.55 L 189 85.65 L 213 87.05 L 237 103.5 L 261 123.1 L 285 142.35 L 309 152.5\" stroke=\"#ac451c\" stroke-width=\"2.6\" fill=\"none\"/><circle cx=\"45\" cy=\"154.25\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"69\" cy=\"149.0\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"93\" cy=\"137.45\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"117\" cy=\"129.4\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"141\" cy=\"115.75\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"165\" cy=\"97.55\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"189\" cy=\"85.65\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"213\" cy=\"87.05\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"237\" cy=\"103.5\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"261\" cy=\"123.1\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"285\" cy=\"142.35\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"309\" cy=\"152.5\" r=\"2.8\" fill=\"#ac451c\"/><text x=\"180\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">月別平年値　左から1月〜12月</text></svg>",
+          "alt": "月平均気温・月降水量。1月 6.5℃・31.5mm、2月 8℃・33.5mm、3月 11.3℃・33mm、4月 13.6℃・47.2mm、5月 17.5℃・49mm、6月 22.7℃・21.5mm、7月 26.1℃・10.5mm、8月 25.7℃・10.1mm、9月 21℃・23mm、10月 15.4℃・61.4mm、11月 9.9℃・54.3mm、12月 7℃・47.8mm"
+        }
+      ],
+      "answer": "北半球で、気温の高い季節に降水が少ない",
+      "choices": [
+        [
+          "北半球で、気温の高い季節に降水が少ない"
+        ],
+        [
+          "南半球で、気温の高い季節に降水が少ない"
+        ],
+        [
+          "南半球で、年中高温多雨である"
+        ],
+        [
+          "北半球で、冬に最も乾燥する"
+        ]
+      ],
+      "explanation": [
+        "7月の気温は26.1℃、1月は6.5℃で北半球の季節変化である。7・8月の降水量は各月約10mmにすぎない。地点はスペインのマドリードである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "地中海沿岸とその周辺にみられる夏の乾燥は、夏に亜熱帯高圧帯の影響が強まることと結び付く。高温期は蒸発散も大きく、水を多く使う栽培には貯水や灌漑が重要となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "降水が多い月は秋や春にもある。最も寒い月が最多雨であることを条件にすると、夏に乾くという大きな特徴を見落とす。"
+      ],
+      "source": [
+        "気象庁　月別平年値　マドリード（レティーロ）",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=08222",
+        {
+          "type": "br"
+        },
+        "英国気象庁　Climate zones",
+        {
+          "type": "br"
+        },
+        "https://weather.metoffice.gov.uk/climate/climate-explained/climate-zones",
+        {
+          "type": "br"
+        },
+        "FAO　Crop Water Needs（作物の成長段階と必要水量）",
+        {
+          "type": "br"
+        },
+        "https://www.fao.org/4/s2022e/s2022e02.htm"
+      ]
+    },
+    {
+      "id": "clim-south",
+      "conceptId": "clim-south",
+      "question": [
+        "甲はマドリード、乙はケープタウンである。表から両地点の農業用水を考えるとき、共通する特徴として最も適切なものはどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">気象庁の平年値　降水量はmm</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"32.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">地点</text><text x=\"93.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">1月気温</text><text x=\"167.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">7月気温</text><text x=\"241.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">1月雨量</text><text x=\"315.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">7月雨量</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"32.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"93.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">6.5℃</text><text x=\"167.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">26.1℃</text><text x=\"241.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">31.5</text><text x=\"315.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">10.5</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"32.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"93.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">21.6℃</text><text x=\"167.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">12.5℃</text><text x=\"241.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">9.6</text><text x=\"315.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">81.2</text></svg>",
+          "alt": "気象庁の平年値　降水量はmm。列順は地点、1月気温、7月気温、1月雨量、7月雨量。甲、6.5℃、26.1℃、31.5、10.5。乙、21.6℃、12.5℃、9.6、81.2。"
+        }
+      ],
+      "answer": "高温な季節に雨が少なく、夏の水の確保が課題になる",
+      "choices": [
+        [
+          "両地点で1月が冬に当たる"
+        ],
+        [
+          "両地点で7月に灌漑需要が最大になると断定できる"
+        ],
+        [
+          "高温な季節に雨が少なく、夏の水の確保が課題になる"
+        ],
+        [
+          "低温の月ほど降水量が少ない"
+        ]
+      ],
+      "explanation": [
+        "甲は7月、乙は1月に高温で、両方ともその月の降水量が約10mmである。月名に従って比べると逆に見えるが、夏と冬で対応させると同じ傾向が見える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "降水の季節性から農業を考えるには、作物が水を必要とする時期と雨の時期を重ねる。乾燥する前に収穫する作期と、夏に水を補う栽培では灌漑への依存が違う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "月別の気候だけでは実際の灌漑量は決められない。作物、土壌、貯水量の資料が必要になる。南北半球で7月の季節が逆になることにも注意する。"
+      ],
+      "source": [
+        "気象庁　月別平年値　マドリード（レティーロ）",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=08222",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　ケープタウン",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=68816",
+        {
+          "type": "br"
+        },
+        "FAO　Crop Water Needs（作物の成長段階と必要水量）",
+        {
+          "type": "br"
+        },
+        "https://www.fao.org/4/s2022e/s2022e02.htm"
+      ]
+    },
+    {
+      "id": "clim-rain",
+      "conceptId": "clim-rain",
+      "question": [
+        "雨温図の都市と、最少雨月の降水量の組合せはどれか。降水量は右軸で読む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"226\" viewBox=\"0 0 360 226\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"226\" rx=\"8\" fill=\"#ffffff\"/><text x=\"7\" y=\"19\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ac451c\">折れ線　気温（℃）</text><text x=\"353\" y=\"19\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1460a0\">棒　降水量（mm）</text><line x1=\"33\" y1=\"177\" x2=\"321\" y2=\"177\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"182\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">0</text><text x=\"326\" y=\"182\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">0</text><line x1=\"33\" y1=\"142\" x2=\"321\" y2=\"142\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"147\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">10</text><text x=\"326\" y=\"147\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">100</text><line x1=\"33\" y1=\"107\" x2=\"321\" y2=\"107\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"112\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">20</text><text x=\"326\" y=\"112\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">200</text><line x1=\"33\" y1=\"72\" x2=\"321\" y2=\"72\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"77\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">30</text><text x=\"326\" y=\"77\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">300</text><line x1=\"33\" y1=\"37\" x2=\"321\" y2=\"37\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"42\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">40</text><text x=\"326\" y=\"42\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">400</text><rect x=\"37\" y=\"99.65\" width=\"16\" height=\"77.35\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"45\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">1</text><rect x=\"61\" y=\"140.28\" width=\"16\" height=\"36.72\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"69\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">2</text><rect x=\"85\" y=\"124.12\" width=\"16\" height=\"52.88\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"93\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">3</text><rect x=\"109\" y=\"119.6\" width=\"16\" height=\"57.4\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"117\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">4</text><rect x=\"133\" y=\"119.49\" width=\"16\" height=\"57.51\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"141\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">5</text><rect x=\"157\" y=\"129.23\" width=\"16\" height=\"47.77\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"165\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">6</text><rect x=\"181\" y=\"126.28\" width=\"16\" height=\"50.72\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"189\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">7</text><rect x=\"205\" y=\"124.92\" width=\"16\" height=\"52.08\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"213\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">8</text><rect x=\"229\" y=\"130.31\" width=\"16\" height=\"46.69\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"237\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">9</text><rect x=\"253\" y=\"118.73\" width=\"16\" height=\"58.27\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"261\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">10</text><rect x=\"277\" y=\"88.03\" width=\"16\" height=\"88.97\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"285\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">11</text><rect x=\"301\" y=\"60.42\" width=\"16\" height=\"116.58\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"309\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">12</text><path d=\"M 45 83.2 L 69 81.45 L 93 79.35 L 117 78.3 L 141 76.9 L 165 77.25 L 189 78.3 L 213 78.65 L 237 79.0 L 261 79.35 L 285 81.8 L 309 83.2\" stroke=\"#ac451c\" stroke-width=\"2.6\" fill=\"none\"/><circle cx=\"45\" cy=\"83.2\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"69\" cy=\"81.45\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"93\" cy=\"79.35\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"117\" cy=\"78.3\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"141\" cy=\"76.9\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"165\" cy=\"77.25\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"189\" cy=\"78.3\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"213\" cy=\"78.65\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"237\" cy=\"79.0\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"261\" cy=\"79.35\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"285\" cy=\"81.8\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"309\" cy=\"83.2\" r=\"2.8\" fill=\"#ac451c\"/><text x=\"180\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">月別平年値　左から1月〜12月</text></svg>",
+          "alt": "月平均気温・月降水量。1月 26.8℃・221mm、2月 27.3℃・104.9mm、3月 27.9℃・151.1mm、4月 28.2℃・164mm、5月 28.6℃・164.3mm、6月 28.5℃・136.5mm、7月 28.2℃・144.9mm、8月 28.1℃・148.8mm、9月 28℃・133.4mm、10月 27.9℃・166.5mm、11月 27.2℃・254.2mm、12月 26.8℃・333.1mm"
+        }
+      ],
+      "answer": "シンガポール・約105mm",
+      "choices": [
+        [
+          "シンガポール・約14mm"
+        ],
+        [
+          "バンコク・約14mm"
+        ],
+        [
+          "シンガポール・約105mm"
+        ],
+        [
+          "バンコク・約105mm"
+        ]
+      ],
+      "explanation": [
+        "最少の2月でも約105mm、月平均気温も一年を通して約27〜29℃である。赤道近くのシンガポールが当てはまる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "熱帯雨林気候（Af）は最寒月でも平均気温18℃以上、最少雨月でも降水量60mm以上となる。一年中湿潤でも雨量には季節差がある。見るべきなのは棒の高さが毎月同じかどうかより、最少雨月にどの程度の降水が残るかである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "バンコクも年中高温だが、12月の雨量は約14mmに減る。熱帯の2地点は、気温の折れ線だけを追うよりも、最も低い降水量の棒を比べる方が見分けやすい。"
+      ],
+      "source": [
+        "気象庁　月別平年値　シンガポール",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=48698",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　バンコク",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=48455",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　マドリード（レティーロ）",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=08222",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　ケープタウン",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=68816",
+        {
+          "type": "br"
+        },
+        "英国気象庁　Climate zones",
+        {
+          "type": "br"
+        },
+        "https://weather.metoffice.gov.uk/climate/climate-explained/climate-zones"
+      ]
+    },
+    {
+      "id": "clim-monsoon",
+      "conceptId": "clim-monsoon",
+      "question": [
+        "タイ中部の平野で稲作を考える。バンコクの雨温図を参考に、雨だけでは稲の生育期の用水を特に確保しにくい時期を選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"226\" viewBox=\"0 0 360 226\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"226\" rx=\"8\" fill=\"#ffffff\"/><text x=\"7\" y=\"19\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ac451c\">折れ線　気温（℃）</text><text x=\"353\" y=\"19\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1460a0\">棒　降水量（mm）</text><line x1=\"33\" y1=\"177\" x2=\"321\" y2=\"177\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"182\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">0</text><text x=\"326\" y=\"182\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">0</text><line x1=\"33\" y1=\"142\" x2=\"321\" y2=\"142\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"147\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">10</text><text x=\"326\" y=\"147\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">100</text><line x1=\"33\" y1=\"107\" x2=\"321\" y2=\"107\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"112\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">20</text><text x=\"326\" y=\"112\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">200</text><line x1=\"33\" y1=\"72\" x2=\"321\" y2=\"72\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"77\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">30</text><text x=\"326\" y=\"77\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">300</text><line x1=\"33\" y1=\"37\" x2=\"321\" y2=\"37\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"42\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">40</text><text x=\"326\" y=\"42\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">400</text><rect x=\"37\" y=\"168.53\" width=\"16\" height=\"8.47\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"45\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">1</text><rect x=\"61\" y=\"170.21\" width=\"16\" height=\"6.79\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"69\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">2</text><rect x=\"85\" y=\"158.24\" width=\"16\" height=\"18.76\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"93\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">3</text><rect x=\"109\" y=\"144.55\" width=\"16\" height=\"32.45\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"117\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">4</text><rect x=\"133\" y=\"101.61\" width=\"16\" height=\"75.39\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"141\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">5</text><rect x=\"157\" y=\"103.53\" width=\"16\" height=\"73.47\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"165\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">6</text><rect x=\"181\" y=\"112.98\" width=\"16\" height=\"64.02\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"189\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">7</text><rect x=\"205\" y=\"102.8\" width=\"16\" height=\"74.2\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"213\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">8</text><rect x=\"229\" y=\"56.74\" width=\"16\" height=\"120.26\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"237\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">9</text><rect x=\"253\" y=\"70.6\" width=\"16\" height=\"106.4\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"261\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">10</text><rect x=\"277\" y=\"160.73\" width=\"16\" height=\"16.27\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"285\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">11</text><rect x=\"301\" y=\"172.28\" width=\"16\" height=\"4.72\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"309\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">12</text><path d=\"M 45 80.4 L 69 76.55 L 93 72.7 L 117 69.2 L 141 70.25 L 165 72.7 L 189 74.45 L 213 75.15 L 237 76.55 L 261 77.25 L 285 77.6 L 309 81.1\" stroke=\"#ac451c\" stroke-width=\"2.6\" fill=\"none\"/><circle cx=\"45\" cy=\"80.4\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"69\" cy=\"76.55\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"93\" cy=\"72.7\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"117\" cy=\"69.2\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"141\" cy=\"70.25\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"165\" cy=\"72.7\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"189\" cy=\"74.45\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"213\" cy=\"75.15\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"237\" cy=\"76.55\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"261\" cy=\"77.25\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"285\" cy=\"77.6\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"309\" cy=\"81.1\" r=\"2.8\" fill=\"#ac451c\"/><text x=\"180\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">月別平年値　左から1月〜12月</text></svg>",
+          "alt": "月平均気温・月降水量。1月 27.6℃・24.2mm、2月 28.7℃・19.4mm、3月 29.8℃・53.6mm、4月 30.8℃・92.7mm、5月 30.5℃・215.4mm、6月 29.8℃・209.9mm、7月 29.3℃・182.9mm、8月 29.1℃・212mm、9月 28.7℃・343.6mm、10月 28.5℃・304mm、11月 28.4℃・46.5mm、12月 27.4℃・13.5mm"
+        }
+      ],
+      "answer": "12〜2月",
+      "choices": [
+        [
+          "8〜10月"
+        ],
+        [
+          "12〜2月"
+        ],
+        [
+          "5〜7月"
+        ],
+        [
+          "7〜9月"
+        ]
+      ],
+      "explanation": [
+        "12〜2月は3か月で約57mm。9月だけで約344mmの雨が降る時期と差が大きい。気温が高くても、乾季に稲を作るには用水の確保が課題になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "熱帯の季節風地域では、年中の高温と降水の季節性を分ける。雨季の水を貯めて乾季に利用できる地域では、雨に頼る地域よりも作期を増やしやすい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "5〜10月は月降水量がいずれも180mmを超える。これは都市の平年値であり、流域各地の用水量や個々の年の洪水・渇水は別に調べる必要がある。"
+      ],
+      "source": [
+        "気象庁　月別平年値　バンコク",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=48455",
+        {
+          "type": "br"
+        },
+        "農林水産省　タイの雨季作・乾季作と灌漑",
+        {
+          "type": "br"
+        },
+        "https://www.maff.go.jp/j/zyukyu/jki/j_rep/annual/2011/pdf/full_02.pdf#page=16"
+      ]
+    },
+    {
+      "id": "clim-double",
+      "conceptId": "clim-double",
+      "question": [
+        "各行は同じ区画を1年間追い、第1期・第2期の収穫物を記録したものである。稲の二期作を行った区画を選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"177\" viewBox=\"0 0 360 177\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"177\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">区画ごとの作付例（仮想）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"43.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">区画</text><text x=\"146.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第1期</text><text x=\"283.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第2期</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"43.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"146.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text><text x=\"283.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">小麦</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"43.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"146.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text><text x=\"283.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"43.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"146.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text><text x=\"283.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">休耕</text><rect x=\"8\" y=\"143\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"43.0\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丁</text><text x=\"146.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">休耕</text><text x=\"283.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text></svg>",
+          "alt": "区画ごとの作付例（仮想）。列順は区画、第1期、第2期。甲、稲、小麦。乙、稲、稲。丙、稲、休耕。丁、休耕、稲。"
+        }
+      ],
+      "answer": "乙",
+      "choices": [
+        [
+          "乙"
+        ],
+        [
+          "丙"
+        ],
+        [
+          "甲"
+        ],
+        [
+          "丁"
+        ]
+      ],
+      "explanation": [
+        "乙は1年に同じ水田で稲を2回収穫する。甲の稲と小麦のように、同じ耕地で1年に異なる2作物を順に作るのが二毛作である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "タイ中部のように気温の高い時期が長くても、乾季作には灌漑用水や作期を確保する必要がある。高温という条件だけで二期作が実現すると断定できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "丙と丁は稲の作期は違うが、どちらも年1回である。さらに、同じ1haで稲を2回収穫すれば、年間の延べ収穫面積は2haとなる。"
+      ],
+      "source": [
+        "農林水産省　タイの雨季作・乾季作と灌漑",
+        {
+          "type": "br"
+        },
+        "https://www.maff.go.jp/j/zyukyu/jki/j_rep/annual/2011/pdf/full_02.pdf#page=16",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    },
+    {
+      "id": "clim-inland",
+      "conceptId": "clim-inland",
+      "question": [
+        "図は中国北西部の都市の雨温図である。各月の値から読み取れる特徴と、周辺で綿作が成立する条件との組合せはどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"226\" viewBox=\"0 0 360 226\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"226\" rx=\"8\" fill=\"#ffffff\"/><text x=\"7\" y=\"19\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ac451c\">折れ線　気温（℃）</text><text x=\"353\" y=\"19\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#1460a0\">棒　降水量（mm）</text><line x1=\"33\" y1=\"177\" x2=\"321\" y2=\"177\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"182\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">-20</text><text x=\"326\" y=\"182\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">0</text><line x1=\"33\" y1=\"142\" x2=\"321\" y2=\"142\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"147\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">-5</text><text x=\"326\" y=\"147\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">15</text><line x1=\"33\" y1=\"107\" x2=\"321\" y2=\"107\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"112\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">10</text><text x=\"326\" y=\"112\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">30</text><line x1=\"33\" y1=\"72\" x2=\"321\" y2=\"72\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"77\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">25</text><text x=\"326\" y=\"77\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">45</text><line x1=\"33\" y1=\"37\" x2=\"321\" y2=\"37\" stroke=\"#dce7f1\" stroke-width=\"1\"/><text x=\"29\" y=\"42\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#ac451c\">40</text><text x=\"326\" y=\"42\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#1460a0\">60</text><rect x=\"37\" y=\"152.73\" width=\"16\" height=\"24.27\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"45\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">1</text><rect x=\"61\" y=\"145.5\" width=\"16\" height=\"31.5\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"69\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">2</text><rect x=\"85\" y=\"132.67\" width=\"16\" height=\"44.33\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"93\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">3</text><rect x=\"109\" y=\"83.43\" width=\"16\" height=\"93.57\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"117\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">4</text><rect x=\"133\" y=\"79.93\" width=\"16\" height=\"97.07\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"141\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">5</text><rect x=\"157\" y=\"112.13\" width=\"16\" height=\"64.87\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"165\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">6</text><rect x=\"181\" y=\"93.47\" width=\"16\" height=\"83.53\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"189\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">7</text><rect x=\"205\" y=\"108.4\" width=\"16\" height=\"68.6\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"213\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">8</text><rect x=\"229\" y=\"129.87\" width=\"16\" height=\"47.13\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"237\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">9</text><rect x=\"253\" y=\"124.73\" width=\"16\" height=\"52.27\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"261\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">10</text><rect x=\"277\" y=\"121.0\" width=\"16\" height=\"56.0\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"285\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">11</text><rect x=\"301\" y=\"130.33\" width=\"16\" height=\"46.67\" rx=\"1\" fill=\"#5b9acd\"/><text x=\"309\" y=\"196\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#102f4e\">12</text><path d=\"M 45 158.57 L 69 151.1 L 93 129.4 L 117 103.5 L 141 89.97 L 165 78.07 L 189 73.87 L 213 76.67 L 237 90.2 L 261 109.8 L 285 132.43 L 309 151.8\" stroke=\"#ac451c\" stroke-width=\"2.6\" fill=\"none\"/><circle cx=\"45\" cy=\"158.57\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"69\" cy=\"151.1\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"93\" cy=\"129.4\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"117\" cy=\"103.5\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"141\" cy=\"89.97\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"165\" cy=\"78.07\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"189\" cy=\"73.87\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"213\" cy=\"76.67\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"237\" cy=\"90.2\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"261\" cy=\"109.8\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"285\" cy=\"132.43\" r=\"2.8\" fill=\"#ac451c\"/><circle cx=\"309\" cy=\"151.8\" r=\"2.8\" fill=\"#ac451c\"/><text x=\"180\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">月別平年値　左から1月〜12月</text></svg>",
+          "alt": "月平均気温・月降水量。1月 -12.1℃・10.4mm、2月 -8.9℃・13.5mm、3月 0.4℃・19mm、4月 11.5℃・40.1mm、5月 17.3℃・41.6mm、6月 22.4℃・27.8mm、7月 24.2℃・35.8mm、8月 23℃・29.4mm、9月 17.2℃・20.2mm、10月 8.8℃・22.4mm、11月 -0.9℃・24mm、12月 -9.2℃・20mm"
+        }
+      ],
+      "answer": "気温の年較差が大きい・生育期に灌漑で水を補う",
+      "choices": [
+        [
+          "気温の年較差が大きい・生育期に灌漑で水を補う"
+        ],
+        [
+          "冬も高温・夏の多雨を利用して水田を広げる"
+        ],
+        [
+          "気温の年較差が小さい・年間を通じて降雨に頼る"
+        ],
+        [
+          "冬の雨が多い・夏は水を使わずに綿を育てる"
+        ]
+      ],
+      "explanation": [
+        "ウルムチの1月は−12.1℃、7月は24.2℃で、月平均気温の年較差は36.3℃となる。降水量は年間でも約304mmである。図の左軸には負の気温もある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "大陸内部では海の影響が小さく、夏と冬の気温差が大きくなりやすい。新疆では乾燥した環境でも、水を引ける場所で生育期の需要を補い、収穫期の乾燥を生かせる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "収穫時に乾燥が有利なことと、生育時に水が不要なことは別である。一つの市の観測値を新疆全域の農地にそのまま当てはめることもできない。"
+      ],
+      "source": [
+        "気象庁　月別平年値　ウルムチ",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=51463",
+        {
+          "type": "br"
+        },
+        "FAO　Crop Water Needs（作物の成長段階と必要水量）",
+        {
+          "type": "br"
+        },
+        "https://www.fao.org/4/s2022e/s2022e02.htm"
+      ]
+    },
+    {
+      "id": "clim-water",
+      "conceptId": "clim-water",
+      "question": [
+        "表は同じ作物を同じ時期に育てる二つの地域である。作期の必要水量は両方とも400mmとする。作期外の雨は蓄えられず、作期中の雨は全量使えるとき、最低限さらに必要な水量はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">降水の配分（仮想、単位mm）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"43.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">地域</text><text x=\"146.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">年間</text><text x=\"283.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">うち作期中</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"43.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"146.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">800</text><text x=\"283.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">100</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"43.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"146.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">800</text><text x=\"283.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">350</text></svg>",
+          "alt": "降水の配分（仮想、単位mm）。列順は地域、年間、うち作期中。甲、800、100。乙、800、350。"
+        }
+      ],
+      "answer": "甲300mm・乙50mm",
+      "choices": [
+        [
+          "甲400mm・乙400mm"
+        ],
+        [
+          "甲300mm・乙50mm"
+        ],
+        [
+          "甲0mm・乙0mm"
+        ],
+        [
+          "甲50mm・乙300mm"
+        ]
+      ],
+      "explanation": [
+        "甲は400 − 100 ＝ 300mm、乙は400 − 350 ＝ 50mmとなる。年間の雨量が同じでも、必要な時期に降る量が違う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "乾季と雨季のある地域で、貯水池や用水路は水の得られる時期・場所と栽培地のずれを補う。タイの乾季作はそのような水管理の実例である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "年降水量だけで差し引くと両方0mmと誤る。実際には蒸発、地表流出、土壌の貯水なども加わるので、ここでの値は問題の仮定に基づく。"
+      ],
+      "source": [
+        "FAO　Crop Water Needs（作物の成長段階と必要水量）",
+        {
+          "type": "br"
+        },
+        "https://www.fao.org/4/s2022e/s2022e02.htm",
+        {
+          "type": "br"
+        },
+        "農林水産省　タイの雨季作・乾季作と灌漑",
+        {
+          "type": "br"
+        },
+        "https://www.maff.go.jp/j/zyukyu/jki/j_rep/annual/2011/pdf/full_02.pdf#page=16",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "climate",
+      "label": "地理　雨温図・季節風と農業用水",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

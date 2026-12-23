@@ -1,16 +1,38 @@
 {
   "version": 3,
-  "title": "地理　農業・畜産の世界第1位",
-  "description": "世界の上位3か国と構成比を比較する。総務省統計局の2023年値を使用。構成比は資料の世界計から計算した概数。",
+  "title": "地理　農業・畜産の世界首位と栽培条件",
+  "description": "作物・畜産物の上位国を、気候や地形、収穫部位、経営規模、国内消費と結び付ける。統計は2023年。",
   "table": [
     {
       "id": "ag-rice",
       "conceptId": "ag-rice",
       "question": [
-        "『世界の統計2026』の2023年値で、米の生産量が世界第1位の国はどれか。"
+        "米の生産量で上位2か国はほぼ同量である。図の甲はガンジス川流域に広い水田があり、北西部では灌漑も利用する。甲はどこか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">生産量の上位3か国　2023年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"37.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">順位</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"285.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">量（千t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">甲</text><text x=\"285.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">206,727</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"37.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"285.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">206,603</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">バングラデシュ</text><text x=\"285.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">58,613</text></svg>",
+          "alt": "生産量の上位3か国　2023年。列順は順位、国、量（千t）。1、甲、206,727。2、中国、206,603。3、バングラデシュ、58,613。"
+        }
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、インドの生産量が世界第1位となるのは次の4品目のうちどれか。この統計では第2位が中国、第3位がバングラデシュである。"
+        "インドと中国がこの順で生産の上位を占める2品目がある。図の甲はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">2023年の生産統計　上位国の比較</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"39.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">品目</text><text x=\"155.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第3位</text><text x=\"296.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">1位÷2位</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"39.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"155.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">バングラデシュ</text><text x=\"296.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">約1.00</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"39.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"155.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インドネシア</text><text x=\"296.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">約3.13</text></svg>",
+          "alt": "2023年の生産統計　上位国の比較。列順は品目、第3位、1位÷2位。甲、バングラデシュ、約1.00。乙、インドネシア、約3.13。"
+        }
       ],
       "country": "インド",
       "product": "米",
@@ -30,20 +52,20 @@
       ],
       "productChoices": [
         [
-          "大豆"
-        ],
-        [
           "米"
         ],
         [
-          "とうもろこし"
+          "バナナ"
+        ],
+        [
+          "牛乳"
         ],
         [
           "小麦"
         ]
       ],
       "explanation": [
-        "インドではガンジス川下流の低地や東岸のデルタなどで稲作が盛んである。夏の季節風が運ぶ雨に加え、灌漑によって降水量の少ない地域にも水田が広がる。",
+        "複数の国が並ぶ統計では、順位に加えて値の開きを見る。この年の米は第1位と第2位が僅差なので、南・東アジアの大生産地域という共通性と、その年だけの前後関係を分けて捉える。",
         {
           "type": "br"
         },
@@ -61,7 +83,7 @@
         {
           "type": "br"
         },
-        "世界計の約25.8％をインドが占める。（206,727 ÷ 800,000 × 100）",
+        "インドではガンジス川下流の低地や東岸のデルタなどで稲作が盛んである。夏の季節風が運ぶ雨に加え、灌漑によって降水量の少ない地域にも水田が広がる。",
         {
           "type": "br"
         },
@@ -70,37 +92,28 @@
         },
         "上位2か国の差は12万4千tで、両国の生産量の0.1％にも満たない。棒がほぼ重なる場合は表示値と統計年を確かめる。タイは米の輸出で知られるが、この年の生産量は約3307万tである。"
       ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "小麦　中国",
-        {
-          "type": "br"
-        },
-        "とうもろこし　アメリカ合衆国",
-        {
-          "type": "br"
-        },
-        "大豆　ブラジル"
-      ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
         {
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "ガンジス川が流れる候補はインドとバングラデシュ。そのうちバングラデシュは図の第3位なので、甲はインドとなる。"
+      ],
+      "productReason": [
+        "インドと中国の並びだけでは米とバナナが残る。第3位がバングラデシュで、上位2か国がほぼ同量の甲が米である。バナナの乙は第3位がインドネシアである。"
       ]
     },
     {
       "id": "ag-wheat",
       "conceptId": "ag-wheat",
       "question": [
-        "『世界の統計2026』の2023年値で、小麦の生産量が世界第1位の国はどれか。"
+        "米の産地が広がる長江流域と、冬小麦を作る華北平原を国内に持つ。2023年に小麦生産が世界最大だったこの国はどこか。"
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、中国の生産量が世界第1位となるのは次の4品目のうちどれか。この統計では第2位がインド、第3位がロシアである。"
+        "2023年に中国が生産量で首位だった作物のうち、インドが第2位、ロシアが第3位となり、秋に播いて冬を越す栽培もみられるものはどれか。"
       ],
       "country": "中国",
       "product": "小麦",
@@ -120,20 +133,20 @@
       ],
       "productChoices": [
         [
-          "米"
-        ],
-        [
-          "大豆"
-        ],
-        [
-          "とうもろこし"
+          "茶葉"
         ],
         [
           "小麦"
+        ],
+        [
+          "実綿（種子付きの綿花）"
+        ],
+        [
+          "米"
         ]
       ],
       "explanation": [
-        "中国では華北平原が代表的な冬小麦の産地である。秋に播き、越冬させて初夏に収穫する。夏に降水が集中するため、春の水不足を補う灌漑も重要になる。",
+        "同じ国でも水と気温の季節変化によって、地域ごとに作物や作期が分かれる。一国を一つの農業地域とみなすと、中国の米と小麦がともに上位に入る理由を見落とす。",
         {
           "type": "br"
         },
@@ -151,7 +164,7 @@
         {
           "type": "br"
         },
-        "世界計の約17.1％を中国が占める。（136,590 ÷ 798,975 × 100）",
+        "中国では華北平原が代表的な冬小麦の産地である。秋に播き、越冬させて初夏に収穫する。夏に降水が集中するため、春の水不足を補う灌漑も重要になる。",
         {
           "type": "br"
         },
@@ -160,37 +173,39 @@
         },
         "米の栽培が盛んな長江流域と、畑作が卓越する華北を一つの国が含む。ロシアや米国のような輸出国が目立つ資料では、縦軸が輸出量か収穫量かを先に確かめる。"
       ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "米　インド",
-        {
-          "type": "br"
-        },
-        "とうもろこし　アメリカ合衆国",
-        {
-          "type": "br"
-        },
-        "大豆　ブラジル"
-      ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
         {
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "華北と長江流域をともに含むのは中国である。インドでも北西部の冬の作期に小麦を栽培するので、冬作という条件だけでは決められない。"
+      ],
+      "productReason": [
+        "中国・インドの順になる実綿や茶葉も候補になる。第3位は実綿で米国、茶葉でケニア、小麦でロシアである。米はこの年、インドの方がわずかに多い。"
       ]
     },
     {
       "id": "ag-corn",
       "conceptId": "ag-corn",
       "question": [
-        "『世界の統計2026』の2023年値で、とうもろこしの生産量が世界第1位の国はどれか。"
+        "図の甲はとうもろこしの世界最大の生産国である。中西部の広い農地で大豆との輪作が盛んな甲はどこか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">生産量の上位3か国　2023年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"37.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">順位</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"285.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">量（千t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">甲</text><text x=\"285.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">389,694</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"37.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"285.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">288,842</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ブラジル</text><text x=\"285.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">131,950</text></svg>",
+          "alt": "生産量の上位3か国　2023年。列順は順位、国、量（千t）。1、甲、389,694。2、中国、288,842。3、ブラジル、131,950。"
+        }
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、アメリカ合衆国の生産量が世界第1位となるのは次の4品目のうちどれか。"
+        "2023年の生産統計で考える。米国が首位、中国が第2位で、食用のほか飼料や燃料用エタノールの原料としても大規模に栽培される作物はどれか。"
       ],
       "country": "アメリカ合衆国",
       "product": "とうもろこし",
@@ -210,20 +225,20 @@
       ],
       "productChoices": [
         [
-          "小麦"
-        ],
-        [
-          "米"
+          "実綿（種子付きの綿花）"
         ],
         [
           "とうもろこし"
         ],
         [
           "大豆"
+        ],
+        [
+          "小麦"
         ]
       ],
       "explanation": [
-        "米国中西部のコーンベルトでは、夏の高温、適度な降水、肥沃な土壌と広い耕地が結び付く。アイオワ州やイリノイ州では大豆との輪作も盛んである。",
+        "商品作物には食卓で直接見る量よりも、畜産や工業を通じた需要が大きいものがある。とうもろこしは穀粒のでんぷん、大豆は油とたんぱく質という加工後の使い道も対比できる。",
         {
           "type": "br"
         },
@@ -241,7 +256,7 @@
         {
           "type": "br"
         },
-        "世界計の約31.4％をアメリカ合衆国が占める。（389,694 ÷ 1,241,558 × 100）",
+        "米国中西部のコーンベルトでは、夏の高温、適度な降水、肥沃な土壌と広い耕地が結び付く。アイオワ州やイリノイ州では大豆との輪作も盛んである。",
         {
           "type": "br"
         },
@@ -250,37 +265,39 @@
         },
         "飼料やエタノール原料にも使うため、人が直接食べる量だけから需要を推定すると過小評価する。アルゼンチンも有力な輸出国だが、この年の生産量は約4141万tである。"
       ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "大豆　ブラジル",
-        {
-          "type": "br"
-        },
-        "小麦　中国",
-        {
-          "type": "br"
-        },
-        "米　インド"
-      ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
         {
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "中西部のコーンベルトを持つ米国である。アルゼンチンのパンパでも機械化した穀作がみられるため、大規模経営だけで北米とは決められない。"
+      ],
+      "productReason": [
+        "大豆も米国中西部で栽培され飼料に使われるが、搾油後の大豆かすが重要で、生産首位はブラジル。小麦・実綿はこの年いずれも中国が首位である。"
       ]
     },
     {
       "id": "ag-soy",
       "conceptId": "ag-soy",
       "question": [
-        "『世界の統計2026』の2023年値で、大豆の生産量が世界第1位の国はどれか。"
+        "大豆栽培が南部から中西部のサバナ地帯にも拡大した。土壌改良と品種改良を背景に2023年の生産量が世界第1位だった国はどこか。"
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、ブラジルの生産量が世界第1位となるのは次の4品目のうちどれか。この統計では第2位がアメリカ合衆国、第3位がアルゼンチンである。"
+        "ブラジルの生産量が世界第1位で、上位3か国が南北アメリカに集中する。図の作物はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">生産量の上位3か国　2023年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"37.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">順位</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"285.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">量（千t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ブラジル</text><text x=\"285.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">152,144</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"37.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">アメリカ合衆国</text><text x=\"285.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">113,343</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">アルゼンチン</text><text x=\"285.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">25,045</text></svg>",
+          "alt": "生産量の上位3か国　2023年。列順は順位、国、量（千t）。1、ブラジル、152,144。2、アメリカ合衆国、113,343。3、アルゼンチン、25,045。"
+        }
       ],
       "country": "ブラジル",
       "product": "大豆",
@@ -300,20 +317,20 @@
       ],
       "productChoices": [
         [
-          "とうもろこし"
-        ],
-        [
-          "小麦"
-        ],
-        [
-          "大豆"
+          "コーヒー豆"
         ],
         [
           "実綿（種子付きの綿花）"
+        ],
+        [
+          "とうもろこし"
+        ],
+        [
+          "大豆"
         ]
       ],
       "explanation": [
-        "ブラジルの中西部、特にマットグロッソ州では、大型機械を導入しやすい平坦な土地に農地が広がる。セラードの酸性土壌の改良や低緯度に適した品種の開発が栽培拡大を支えた。",
+        "耕作できる範囲は気候や土壌だけでは決まらない。土壌の酸性を緩和する技術や現地の日長に合う品種が普及すれば、それまでの栽培適地の境界も動く。",
         {
           "type": "br"
         },
@@ -331,7 +348,7 @@
         {
           "type": "br"
         },
-        "世界計の約41.0％をブラジルが占める。（152,144 ÷ 371,174 × 100）",
+        "ブラジルの中西部、特にマットグロッソ州では、大型機械を導入しやすい平坦な土地に農地が広がる。セラードの酸性土壌の改良や低緯度に適した品種の開発が栽培拡大を支えた。",
         {
           "type": "br"
         },
@@ -340,37 +357,50 @@
         },
         "米国中西部も重要な産地である。中国では搾油や飼料用の需要が大きく、輸入統計でも存在感がある。大豆そのものと、加工した大豆油や搾りかすの貿易は別に集計する。"
       ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "とうもろこし　アメリカ合衆国",
-        {
-          "type": "br"
-        },
-        "実綿（種子付きの綿花）　中国",
-        {
-          "type": "br"
-        },
-        "小麦　中国"
-      ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
         {
           "type": "br"
         },
-        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Embrapa　Agricultura Tropical（ブラジルの大豆栽培の拡大）",
+        {
+          "type": "br"
+        },
+        "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/124265/4/AGRICULTURATROPICALVOL1ed012008.pdf#page=202"
+      ],
+      "countryReason": [
+        "セラードの開発で知られるブラジルである。米国中西部やアルゼンチンのパンパにも広い耕地があるが、中部の熱帯サバナでの栽培拡大が手掛かりになる。"
+      ],
+      "productReason": [
+        "大豆はブラジル・米国・アルゼンチンの順である。ブラジル首位のコーヒー豆は次位がベトナム。とうもろこしと実綿では中国が上位3か国に入る。"
       ]
     },
     {
       "id": "ag-coffee",
       "conceptId": "ag-coffee",
       "question": [
-        "『世界の統計2026』の2023年値で、コーヒー豆の生産量が世界第1位の国はどれか。"
+        "コーヒー豆の生産量が2023年に世界首位だった国はどこか。南東部の高地で栽培が盛んで、同じ国の中西部では大規模な大豆栽培が発達した。"
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、ブラジルの生産量が世界第1位となるのは次の4品目のうちどれか。この統計では第2位がベトナム、第3位がインドネシアである。"
+        "図はブラジルの二つの作物の世界順位である。甲はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">世界の上位生産国　2023年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"34.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">品目</text><text x=\"102.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第1位</text><text x=\"190.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第2位</text><text x=\"294.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第3位</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"34.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"102.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ブラジル</text><text x=\"190.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ベトナム</text><text x=\"294.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インドネシア</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"34.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"102.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ブラジル</text><text x=\"190.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米国</text><text x=\"294.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">アルゼンチン</text></svg>",
+          "alt": "世界の上位生産国　2023年。列順は品目、第1位、第2位、第3位。甲、ブラジル、ベトナム、インドネシア。乙、ブラジル、米国、アルゼンチン。"
+        }
       ],
       "country": "ブラジル",
       "product": "コーヒー豆",
@@ -390,20 +420,20 @@
       ],
       "productChoices": [
         [
-          "コーヒー豆"
-        ],
-        [
           "カカオ豆"
         ],
         [
-          "茶葉"
+          "コーヒー豆"
         ],
         [
           "天然ゴム"
+        ],
+        [
+          "大豆"
         ]
       ],
       "explanation": [
-        "ブラジル南東部では、ミナスジェライス州などの高地に産地が広がる。低緯度でも標高が高いほど気温が下がるため、緯度だけで栽培適地を絞り込むと見落としやすい。",
+        "低緯度の山地では標高の差が気温の差を生む。大陸をまたいで似た栽培環境が分布するため、同じ作物を手掛かりに熱帯の高地どうしを比較できる。",
         {
           "type": "br"
         },
@@ -421,7 +451,7 @@
         {
           "type": "br"
         },
-        "世界計の約30.8％をブラジルが占める。（3,405 ÷ 11,064 × 100）",
+        "ブラジル南東部では、ミナスジェライス州などの高地に産地が広がる。低緯度でも標高が高いほど気温が下がるため、緯度だけで栽培適地を絞り込むと見落としやすい。",
         {
           "type": "br"
         },
@@ -430,37 +460,39 @@
         },
         "第2位は東南アジアのベトナムで、中部高原が主要産地である。インドネシアとコロンビアも生産国だが、両国を合わせてもこの年のベトナムの生産量に届かない。"
       ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "カカオ豆　コートジボワール",
-        {
-          "type": "br"
-        },
-        "茶葉　中国",
-        {
-          "type": "br"
-        },
-        "天然ゴム　タイ"
-      ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
         {
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "高地栽培だけならコロンビアやベトナムにも該当する。中西部の大豆と南東部の高地を併せ持つブラジルに絞れる。"
+      ],
+      "productReason": [
+        "ベトナムが第2位の甲がコーヒー豆、米国が第2位の乙が大豆である。カカオ豆と天然ゴムの首位はそれぞれコートジボワールとタイになる。"
       ]
     },
     {
       "id": "ag-cacao",
       "conceptId": "ag-cacao",
       "question": [
-        "『世界の統計2026』の2023年値で、カカオ豆の生産量が世界第1位の国はどれか。"
+        "カカオ豆の生産量で、ギニア湾岸の隣り合う2か国が上位を占める。図のうちガーナの西隣にある第1位の国はどこか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">生産量の上位3か国　2023年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"37.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">順位</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"285.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">量（千t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">甲</text><text x=\"285.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">2,377</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"37.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ガーナ</text><text x=\"285.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">654</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インドネシア</text><text x=\"285.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">642</text></svg>",
+          "alt": "生産量の上位3か国　2023年。列順は順位、国、量（千t）。1、甲、2,377。2、ガーナ、654。3、インドネシア、642。"
+        }
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、コートジボワールの生産量が世界第1位となるのは次の4品目のうちどれか。"
+        "2023年の第1位と第2位の国が西アフリカで隣り合い、合わせて世界生産の過半を占める。コートジボワールが首位の作物はどれか。"
       ],
       "country": "コートジボワール",
       "product": "カカオ豆",
@@ -480,20 +512,20 @@
       ],
       "productChoices": [
         [
-          "天然ゴム"
-        ],
-        [
-          "バナナ"
+          "カカオ豆"
         ],
         [
           "コーヒー豆"
         ],
         [
-          "カカオ豆"
+          "天然ゴム"
+        ],
+        [
+          "茶葉"
         ]
       ],
       "explanation": [
-        "西アフリカのギニア湾に面するコートジボワールでは、高温多湿な南部にカカオの栽培地が広がる。すぐ東に隣接するガーナも主要産地で、国境を越えて栽培帯が続く。",
+        "栽培帯は国境と一致するとは限らない。2か国を一つの産地として見ると、近接した地域で天候不順が同時に生じたときの供給への影響も考えられる。",
         {
           "type": "br"
         },
@@ -511,29 +543,14 @@
         {
           "type": "br"
         },
-        "世界計の約42.4％をコートジボワールが占める。（2,377 ÷ 5,600 × 100）",
+        "西アフリカのギニア湾に面するコートジボワールでは、高温多湿な南部にカカオの栽培地が広がる。すぐ東に隣接するガーナも主要産地で、国境を越えて栽培帯が続く。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "コートジボワールとガーナの合計は303万1千tで、世界の半分を超える。インドネシアとエクアドルも低緯度にある。気候で候補を絞った後、集積する地域と規模を使って判別する。"
-      ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "コーヒー豆　ブラジル",
-        {
-          "type": "br"
-        },
-        "天然ゴム　タイ",
-        {
-          "type": "br"
-        },
-        "バナナ　インド"
+        "コートジボワールとガーナの合計は303万1千tで、世界の約54％。両国の生産量には約3.6倍の開きがあり、気候が似ていても国ごとの規模は異なる。"
       ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
@@ -541,16 +558,33 @@
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "ガーナの西隣はコートジボワールである。インドネシアやエクアドルにも栽培できる気候はあるが、隣接する二大産地という条件に合わない。"
+      ],
+      "productReason": [
+        "天然ゴムでもコートジボワールは上位に入るが、第1位と第2位はタイとインドネシアである。コーヒー豆はブラジル、茶葉は中国が首位になる。"
       ]
     },
     {
       "id": "ag-tea",
       "conceptId": "ag-tea",
       "question": [
-        "『世界の統計2026』の2023年値で、茶葉の生産量が世界第1位の国はどれか。"
+        "2023年に茶葉生産で世界のほぼ半分を占めた国はどこか。長江以南の温暖な丘陵に茶園が広がる。"
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、中国の生産量が世界第1位となるのは次の4品目のうちどれか。この統計では第2位がインド、第3位がケニアである。"
+        "図の第1位と第2位は中国とインドである。第3位の国では赤道付近の高地、インド北東部ではアッサム地方が主な産地である。どの作物か。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">生産量の上位3か国　2023年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"37.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">順位</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"285.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">量（千t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"285.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">16,000</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"37.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インド</text><text x=\"285.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">6,343</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ケニア</text><text x=\"285.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">2,578</text></svg>",
+          "alt": "生産量の上位3か国　2023年。列順は順位、国、量（千t）。1、中国、16,000。2、インド、6,343。3、ケニア、2,578。"
+        }
       ],
       "country": "中国",
       "product": "茶葉",
@@ -570,20 +604,20 @@
       ],
       "productChoices": [
         [
+          "小麦"
+        ],
+        [
           "茶葉"
         ],
         [
-          "ジュート（黄麻）"
-        ],
-        [
-          "カカオ豆"
-        ],
-        [
           "コーヒー豆"
+        ],
+        [
+          "実綿（種子付きの綿花）"
         ]
       ],
       "explanation": [
-        "中国の長江以南には、温暖で雨が多く水はけのよい丘陵地が広い。茶樹は酸性土壌に適応し、斜面の茶園も多い。緑茶・紅茶・ウーロン茶は茶葉の加工方法が異なる。",
+        "降水量が多い地域でも、根の周りに水が滞留しにくい斜面と、湛水しやすい低地で適する作物は変わる。茶園と水田を分ける地形の違いにも注目する。",
         {
           "type": "br"
         },
@@ -601,7 +635,7 @@
         {
           "type": "br"
         },
-        "世界計の約49.7％を中国が占める。（16,000 ÷ 32,183 × 100）",
+        "中国の長江以南には、温暖で雨が多く水はけのよい丘陵地が広い。茶樹は酸性土壌に適応し、斜面の茶園も多い。緑茶・紅茶・ウーロン茶は茶葉の加工方法が異なる。",
         {
           "type": "br"
         },
@@ -610,37 +644,39 @@
         },
         "インド北東部のアッサム、スリランカ中央高地、赤道付近のケニア高地も重要である。生葉を加工すると水分が減る。茶葉の重量と、製茶後の重量や輸出額を混在させない。"
       ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "コーヒー豆　ブラジル",
-        {
-          "type": "br"
-        },
-        "カカオ豆　コートジボワール",
-        {
-          "type": "br"
-        },
-        "ジュート（黄麻）　バングラデシュ"
-      ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
         {
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "長江は中国を流れる。インド、ケニア、スリランカにも茶園はあるが、この統計の中国の比率は16,000 ÷ 32,183で約50％に達する。"
+      ],
+      "productReason": [
+        "第3位がケニアで、葉を加工する茶である。中国とインドが上位の小麦や実綿は、それぞれ穀粒と種子を覆う繊維を利用する。コーヒーでは果実の中の種子を使う。"
       ]
     },
     {
       "id": "ag-banana",
       "conceptId": "ag-banana",
       "question": [
-        "『世界の統計2026』の2023年値で、バナナの生産量が世界第1位の国はどれか。"
+        "バナナ（料理用を除く）の2023年の生産量を示す。南アジアにある第1位の甲はどこか。輸出向け産地として知られる国と区別する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">生産量の上位3か国　2023年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"37.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">順位</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"285.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">量（千t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">甲</text><text x=\"285.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">36,614</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"37.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"285.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">11,703</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インドネシア</text><text x=\"285.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">9,335</text></svg>",
+          "alt": "生産量の上位3か国　2023年。列順は順位、国、量（千t）。1、甲、36,614。2、中国、11,703。3、インドネシア、9,335。"
+        }
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、インドの生産量が世界第1位となるのは次の4品目のうちどれか。この統計では第2位が中国、第3位がインドネシアである。"
+        "2023年の生産統計で考える。インドが第1位、中国が第2位の農産物のうち、首位の生産量が次位の3倍を超え、第3位がインドネシアとなる品目はどれか。"
       ],
       "country": "インド",
       "product": "バナナ",
@@ -660,20 +696,20 @@
       ],
       "productChoices": [
         [
-          "バナナ"
+          "米"
         ],
         [
           "天然ゴム"
         ],
         [
-          "コーヒー豆"
+          "牛乳"
         ],
         [
-          "カカオ豆"
+          "バナナ"
         ]
       ],
       "explanation": [
-        "この表のバナナは料理用を除く。インドでは南部や西部などの温暖な地域で、灌漑も利用してバナナを栽培する。国内の消費市場が大きいので、生産量が多くても全量が国際市場に現れるわけではない。",
+        "生産量のうち自国内で利用する分は輸出されない。大きな国内市場を持つ生産国と、国外への出荷で目立つ産地を分けると、輸入品の表示と統計の違いを説明できる。",
         {
           "type": "br"
         },
@@ -691,29 +727,14 @@
         {
           "type": "br"
         },
-        "世界計の約26.3％をインドが占める。（36,614 ÷ 139,278 × 100）",
+        "この表のバナナは料理用を除く。インドでは温暖な南部や西部などで、灌漑も利用して栽培する。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "南米のエクアドルは輸出用バナナの産地として著名だが、この表での生産量は約720万tである。輸入品の原産国表示から世界の収穫量順位を推測する際には、国内消費を考慮する。"
-      ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "コーヒー豆　ブラジル",
-        {
-          "type": "br"
-        },
-        "天然ゴム　タイ",
-        {
-          "type": "br"
-        },
-        "カカオ豆　コートジボワール"
+        "南米のエクアドルは輸出用バナナで知られるが、生産量は約720万tで、インドの約5分の1である。"
       ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
@@ -721,16 +742,22 @@
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "甲はインドである。エクアドルは南米の輸出産地であり、中国とインドネシアは図の第2位と第3位に示されている。"
+      ],
+      "productReason": [
+        "上位2か国だけでは米も残る。米はインドと中国がほぼ同量で、第3位はバングラデシュ。牛乳の第2位は米国、天然ゴムの首位はタイである。"
       ]
     },
     {
       "id": "ag-rubber",
       "conceptId": "ag-rubber",
       "question": [
-        "『世界の統計2026』の2023年値で、天然ゴムの生産量が世界第1位の国はどれか。"
+        "2023年の天然ゴムの最大生産国はどこか。インドシナ半島の大陸部から南へ細長く延び、マレー半島にも領土をもつ。"
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、タイの生産量が世界第1位となるのは次の4品目のうちどれか。"
+        "2023年の生産統計で考える。タイとインドネシアが上位を占め、樹皮を傷つけると出る乳液を集める。西アフリカにも産地をもつ品目はどれか。"
       ],
       "country": "タイ",
       "product": "天然ゴム",
@@ -750,9 +777,6 @@
       ],
       "productChoices": [
         [
-          "ジュート（黄麻）"
-        ],
-        [
           "コーヒー豆"
         ],
         [
@@ -760,10 +784,13 @@
         ],
         [
           "天然ゴム"
+        ],
+        [
+          "ジュート（黄麻）"
         ]
       ],
       "explanation": [
-        "タイではマレー半島に延びる南部が伝統的な産地である。高温で水分の豊かな環境でゴムノキを育て、樹皮に切れ込みを入れて乳液を集める。",
+        "高温多湿という条件だけなら東南アジアにも西アフリカにも適地がある。分布の中心と、どの部分を商品にするかを組み合わせると、似た環境の作物を識別できる。",
         {
           "type": "br"
         },
@@ -781,7 +808,7 @@
         {
           "type": "br"
         },
-        "世界計の約31.9％をタイが占める。（4,707 ÷ 14,757 × 100）",
+        "タイではマレー半島に延びる南部が伝統的な産地である。高温で水分の豊かな環境でゴムノキを育て、樹皮に切れ込みを入れて乳液を集める。",
         {
           "type": "br"
         },
@@ -790,37 +817,28 @@
         },
         "インドネシアとタイを合わせると世界のほぼ半分を占める。ベトナムも有力だが、この年は西アフリカのコートジボワールが上回る。この統計には安定化・濃縮した乳液や加硫した乳液も入る。石油由来の合成ゴムは除く。"
       ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "カカオ豆　コートジボワール",
-        {
-          "type": "br"
-        },
-        "コーヒー豆　ブラジル",
-        {
-          "type": "br"
-        },
-        "ジュート（黄麻）　バングラデシュ"
-      ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
         {
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "大陸部とマレー半島にまたがるタイである。インドネシアは島々からなり、ベトナムはインドシナ半島東部、コートジボワールは西アフリカに位置する。"
+      ],
+      "productReason": [
+        "乳液を利用するのが天然ゴムである。熱帯の樹木でもカカオ・コーヒーは種子が目的で、ジュートは草本の茎から繊維を取る。"
       ]
     },
     {
       "id": "ag-jute",
       "conceptId": "ag-jute",
       "question": [
-        "『世界の統計2026』の2023年値で、ジュート（黄麻）の生産量が世界第1位の国はどれか。"
+        "2023年、ジュートと類似繊維の生産第1位で、国土の多くがガンジス川・ブラマプトラ川などのつくる低地にある国はどこか。"
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、バングラデシュの生産量が世界第1位となるのは次の4品目のうちどれか。"
+        "2023年の生産統計で考える。バングラデシュとインドへの集中が特に著しい。収穫後に茎を水に浸す工程を経て、袋などに用いる繊維を得る作物はどれか。"
       ],
       "country": "バングラデシュ",
       "product": "ジュート（黄麻）",
@@ -840,6 +858,9 @@
       ],
       "productChoices": [
         [
+          "実綿（種子付きの綿花）"
+        ],
+        [
           "ジュート（黄麻）"
         ],
         [
@@ -847,13 +868,10 @@
         ],
         [
           "天然ゴム"
-        ],
-        [
-          "実綿（種子付きの綿花）"
         ]
       ],
       "explanation": [
-        "この統計はジュートに類似する繊維も含む。ガンジス川とブラマプトラ川の下流に広がるベンガルのデルタを思い浮かべる。高温多湿な環境で育ち、収穫後は茎を水に浸して繊維を取り出す。麻袋などの原料になる。",
+        "農産物の立地には生育期の環境に加えて収穫後の処理条件も関わる。ここでは水の豊富な平野という特徴が、栽培と繊維を分離する工程の両方に関係する。",
         {
           "type": "br"
         },
@@ -871,7 +889,7 @@
         {
           "type": "br"
         },
-        "世界計の約50.9％をバングラデシュが占める。（1,881,441 ÷ 3,693,760 × 100）",
+        "この統計にはジュートに類似する繊維も含む。ベンガルのデルタで栽培し、茎を水に浸して繊維を取り出しやすくする。麻袋などの原料となる。",
         {
           "type": "br"
         },
@@ -880,37 +898,28 @@
         },
         "西に隣接するインドと合わせて約95％を占める。綿花は種子を覆う繊維を使い、ジュートは茎の繊維を使う。繊維作物でも、灌漑綿作で知られる中央アジアとは中心産地が異なる。"
       ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "実綿（種子付きの綿花）　中国",
-        {
-          "type": "br"
-        },
-        "天然ゴム　タイ",
-        {
-          "type": "br"
-        },
-        "米　インド"
-      ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
         {
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "下流のデルタが国土の大部分を占めるのはバングラデシュである。インドにも同じデルタが広がるので、国境をまたぐ一つの産地と捉える。"
+      ],
+      "productReason": [
+        "茎の繊維を取るジュートである。実綿は種子の周りの繊維、天然ゴムは樹液を使う。米も低地に多いが、主な収穫目的は穀粒である。"
       ]
     },
     {
       "id": "ag-cotton",
       "conceptId": "ag-cotton",
       "question": [
-        "『世界の統計2026』の2023年値で、実綿（種子付きの綿花）の生産量が世界第1位の国はどれか。"
+        "乾燥した内陸の新疆で、灌漑を利用する綿作が発達した。2023年の実綿生産で首位の国はどこか。"
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、中国の生産量が世界第1位となるのは次の4品目のうちどれか。この統計では第2位がインド、第3位がアメリカ合衆国である。"
+        "2023年の生産統計で考える。第1位の中国では新疆の灌漑農業が重要で、第2位がインド、第3位が米国となる作物はどれか。"
       ],
       "country": "中国",
       "product": "実綿（種子付きの綿花）",
@@ -930,20 +939,20 @@
       ],
       "productChoices": [
         [
-          "大豆"
+          "茶葉"
         ],
         [
-          "とうもろこし"
-        ],
-        [
-          "ジュート（黄麻）"
+          "小麦"
         ],
         [
           "実綿（種子付きの綿花）"
+        ],
+        [
+          "ジュート（黄麻）"
         ]
       ],
       "explanation": [
-        "中国北西部の新疆ウイグル自治区は乾燥した内陸にある。生育に必要な水を灌漑で確保し、日照の多さと収穫期の乾燥を生かす。乾燥地域の作物でも生育には水を要する。",
+        "作物に必要な水と、その土地に降る雨の量は一致しなくてもよい。綿は生育期に水を要する一方、収穫期には晴天が有利になる。灌漑がこの季節差を生かす。",
         {
           "type": "br"
         },
@@ -961,7 +970,7 @@
         {
           "type": "br"
         },
-        "世界計の約24.9％を中国が占める。（18,500 ÷ 74,290 × 100）",
+        "新疆ウイグル自治区では、日照が豊富な内陸の農地へ水を引いて栽培する。耕地を広げるには、適温に加えて水源と水路が必要である。",
         {
           "type": "br"
         },
@@ -970,37 +979,39 @@
         },
         "インドや米国、ブラジルも主要生産国である。この表の実綿は種子を含む。繊維だけを取り出した繰綿や、紡績後の綿糸の統計とは重量の基準が異なる。"
       ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "ジュート（黄麻）　バングラデシュ",
-        {
-          "type": "br"
-        },
-        "大豆　ブラジル",
-        {
-          "type": "br"
-        },
-        "とうもろこし　アメリカ合衆国"
-      ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
         {
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "新疆は中国北西部である。乾燥した地域での灌漑綿作は複数の国にあるので、地名と用水確保の仕組みを対応させる。"
+      ],
+      "productReason": [
+        "乾燥地域の灌漑綿作と、第3位の米国が決め手になる。小麦も茶葉も中国・インドが上位だが、第3位はそれぞれロシア、ケニアである。ジュートの中心はベンガルの低湿地にある。"
       ]
     },
     {
       "id": "ag-milk",
       "conceptId": "ag-milk",
       "question": [
-        "『世界の統計2026』の2023年値で、牛乳の生産量が世界第1位の国はどれか。"
+        "2023年の牛乳生産で首位の甲は、南アジアで農村の多数の生産者を集乳網で結ぶ。甲はどこか。水牛乳は含めない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">生産量の上位3か国　2023年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"37.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">順位</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"285.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">量（千t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">甲</text><text x=\"285.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">127,105</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"37.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">アメリカ合衆国</text><text x=\"285.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">102,677</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"285.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">41,967</text></svg>",
+          "alt": "生産量の上位3か国　2023年。列順は順位、国、量（千t）。1、甲、127,105。2、アメリカ合衆国、102,677。3、中国、41,967。"
+        }
       ],
       "reverse": [
-        "『世界の統計2026』の2023年値で、インドの生産量が世界第1位となるのは次の4品目のうちどれか。この統計では第2位がアメリカ合衆国、第3位が中国である。"
+        "2023年の生産統計で考える。生産量がインド、米国、中国の順となる農産物はどれか。"
       ],
       "country": "インド",
       "product": "牛乳",
@@ -1020,20 +1031,20 @@
       ],
       "productChoices": [
         [
-          "牛乳"
-        ],
-        [
           "茶葉"
         ],
         [
-          "大豆"
+          "バナナ"
         ],
         [
-          "とうもろこし"
+          "米"
+        ],
+        [
+          "牛乳"
         ]
       ],
       "explanation": [
-        "南アジアのインドでは、小規模な農家でも牛を飼い、協同組合が各地の生乳を集める仕組みが発達した。都市の需要と農村の生産を結ぶ集乳網に注目する。",
+        "多数の小規模経営を集めて大きな供給量をつくる形と、個々の経営を大規模化する形がある。国別総量の表だけでは一つの経営の大きさや生産性まで判断できない。",
         {
           "type": "br"
         },
@@ -1051,29 +1062,14 @@
         {
           "type": "br"
         },
-        "世界計の約16.2％をインドが占める。（127,105 ÷ 782,902 × 100）",
+        "南アジアのインドでは、小規模な農家でも牛を飼い、協同組合が各地の生乳を集める仕組みが発達した。都市の需要と農村の生産を結ぶ集乳網に注目する。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "国全体の生産量は、乳を搾る牛の頭数と1頭当たりの平均乳量の積である。1頭当たりの乳量の順位とは一致しない。この表の牛乳と、水牛乳なども合わせた乳類の合計を区別する。"
-      ],
-      "contrast": [
-        "【他の選択肢の世界第1位】",
-        {
-          "type": "br"
-        },
-        "とうもろこし　アメリカ合衆国",
-        {
-          "type": "br"
-        },
-        "大豆　ブラジル",
-        {
-          "type": "br"
-        },
-        "茶葉　中国"
+        "1頭当たりの平均乳量と搾乳した牛の頭数の積が生産量になる。水牛乳なども含む乳類の合計と区別する。"
       ],
       "source": [
         "総務省統計局『世界の統計2026』表4-3（2023年）",
@@ -1081,6 +1077,12 @@
           "type": "br"
         },
         "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ],
+      "countryReason": [
+        "南アジアにあるインドが該当する。米国は第2位である。大規模で機械化された農場が目立つ国が、国全体でも必ず第1位になるわけではない。"
+      ],
+      "productReason": [
+        "牛乳である。インド首位の米とバナナは第2位が中国で、茶葉では中国がインドを上回る。農作物なら生産規模を収穫面積と単位面積当たり収量に分解できる。"
       ]
     }
   ],
@@ -1118,6 +1120,16 @@
             {
               "type": "key",
               "field": "country"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "countryReason"
             },
             {
               "type": "br"
@@ -1189,7 +1201,7 @@
             },
             {
               "type": "key",
-              "field": "explanation"
+              "field": "productReason"
             },
             {
               "type": "br"
@@ -1199,7 +1211,7 @@
             },
             {
               "type": "key",
-              "field": "contrast"
+              "field": "explanation"
             },
             {
               "type": "br"

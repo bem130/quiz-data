@@ -1,0 +1,532 @@
+{
+  "version": 3,
+  "title": "地理　人口転換・年齢構成・人口移動",
+  "description": "出生と死亡、世代と年齢階級、転入と転出を切り分ける。各国の年齢構成、日本の都市圏、国際送金を比較する。",
+  "table": [
+    {
+      "id": "pop-transition",
+      "conceptId": "pop-transition",
+      "question": [
+        "架空の同じ国の人口転換を時代順に示した。人口千人当たりの自然増加が最も大きい時期はどれか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"177\" viewBox=\"0 0 360 177\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"177\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">各時期の年間の率（仮想、単位‰）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"43.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">時期</text><text x=\"146.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">出生率</text><text x=\"283.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">死亡率</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"43.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"146.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">38</text><text x=\"283.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">35</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"43.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"146.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">35</text><text x=\"283.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">12</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"43.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"146.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">20</text><text x=\"283.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">8</text><rect x=\"8\" y=\"143\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"43.0\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丁</text><text x=\"146.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">8</text><text x=\"283.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">11</text></svg>",
+          "alt": "各時期の年間の率（仮想、単位‰）。列順は時期、出生率、死亡率。甲、38、35。乙、35、12。丙、20、8。丁、8、11。"
+        }
+      ],
+      "answer": "乙",
+      "choices": [
+        [
+          "丁"
+        ],
+        [
+          "甲"
+        ],
+        [
+          "乙"
+        ],
+        [
+          "丙"
+        ]
+      ],
+      "explanation": [
+        "自然増加率は出生率から死亡率を引いて求める。甲は3‰、乙は23‰、丙は12‰、丁は−3‰である。出生率だけなら甲が最大だが、死亡率も高い。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "多産多死から少産少死へ向かう途中で、衛生や栄養の改善などによって死亡率が先に下がり、出生率がまだ高ければ両者の差が広がる。乙がこの段階に当たる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "その後、出生率も下がると差が縮まる。時期や速さは国ごとに異なり、国際移動もあるので、自然増加率と総人口の増加率は必ずしも一致しない。"
+      ],
+      "source": [
+        "国連　World Population Prospects 2024, Summary of Results（人口転換）",
+        {
+          "type": "br"
+        },
+        "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    },
+    {
+      "id": "pop-ages",
+      "conceptId": "pop-ages",
+      "question": [
+        "表の3か国のうち、日本、インド、パキスタンに対応する順を選べ。南アジアの2か国ではパキスタンの方が中位年齢が低い。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">2020年　人口構成比と中位年齢</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"31.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"103.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">15歳未満</text><text x=\"202.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">65歳以上</text><text x=\"302.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">中位年齢</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"31.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"103.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">37.9％</text><text x=\"202.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">4.0％</text><text x=\"302.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">19.8歳</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"31.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"103.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">12.1％</text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">28.7％</text><text x=\"302.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">48.6歳</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"31.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"103.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">26.3％</text><text x=\"202.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">6.4％</text><text x=\"302.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">27.0歳</text></svg>",
+          "alt": "2020年　人口構成比と中位年齢。列順は国、15歳未満、65歳以上、中位年齢。甲、37.9％、4.0％、19.8歳。乙、12.1％、28.7％、48.6歳。丙、26.3％、6.4％、27.0歳。"
+        }
+      ],
+      "answer": "乙・丙・甲",
+      "choices": [
+        [
+          "甲・丙・乙"
+        ],
+        [
+          "乙・甲・丙"
+        ],
+        [
+          "丙・乙・甲"
+        ],
+        [
+          "乙・丙・甲"
+        ]
+      ],
+      "explanation": [
+        "65歳以上が15歳未満を上回る乙が日本。中位年齢が19.8歳の甲はパキスタン、27.0歳の丙がインドである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"180\" viewBox=\"0 0 360 180\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"180\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"22\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">15歳未満の人口　2020年・概数</text><text x=\"158.5\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#456078\">割合（％）</text><text x=\"287.5\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#456078\">人数（百万人）</text><text x=\"10\" y=\"74\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">日本</text><rect x=\"96\" y=\"60\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"96\" y=\"60\" width=\"26.179\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"216\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">12.1</text><rect x=\"225\" y=\"60\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"225\" y=\"60\" width=\"3.333\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"345\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">15</text><text x=\"10\" y=\"104\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">インド</text><rect x=\"96\" y=\"90\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"96\" y=\"90\" width=\"56.902\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"216\" y=\"104\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">26.3</text><rect x=\"225\" y=\"90\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"225\" y=\"90\" width=\"82.0\" height=\"16\" rx=\"1\" fill=\"#007568\"/><text x=\"345\" y=\"104\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#007568\">369</text><text x=\"10\" y=\"134\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">パキスタン</text><rect x=\"96\" y=\"120\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"96\" y=\"120\" width=\"82.0\" height=\"16\" rx=\"1\" fill=\"#007568\"/><text x=\"216\" y=\"134\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#007568\">37.9</text><rect x=\"225\" y=\"120\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"225\" y=\"120\" width=\"19.778\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"345\" y=\"134\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">89</text><text x=\"180\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#456078\">各列で最大値を基準にした棒の長さ</text></svg>",
+          "alt": "15歳未満の人口　2020年・概数。割合（％）、人数（百万人）の順。日本　12.1、15。インド　26.3、369。パキスタン　37.9、89"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "中位年齢は年齢順に並べた人口を二等分する位置の年齢である。年少人口の割合が高い甲は若い世代が厚く、乙は高齢の世代が厚い。南アジアという地域区分だけで年齢構成を一様には扱えない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "比率の高い国で人数も多いとは限らない。2020年の総人口はインドが約14億人、パキスタンが約2.35億人なので、15歳未満の人数はインドの方が多い。"
+      ],
+      "source": [
+        "総務省統計局『世界の統計2026』表2-2（2020年値）",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf"
+      ]
+    },
+    {
+      "id": "pop-depend",
+      "conceptId": "pop-depend",
+      "question": [
+        "表の2地域について、15〜64歳人口100人当たりの「15歳未満と65歳以上の合計人数」を比べるとどうなるか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">年齢別人口構成比（仮想、単位％）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"35.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">地域</text><text x=\"109.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">0〜14歳</text><text x=\"207.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">15〜64歳</text><text x=\"305.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">65歳以上</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"35.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"109.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">30</text><text x=\"207.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">60</text><text x=\"305.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">10</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"35.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"109.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">10</text><text x=\"207.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">60</text><text x=\"305.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">30</text></svg>",
+          "alt": "年齢別人口構成比（仮想、単位％）。列順は地域、0〜14歳、15〜64歳、65歳以上。甲、30、60、10。乙、10、60、30。"
+        }
+      ],
+      "answer": "ともに約67人",
+      "choices": [
+        [
+          "甲が約17人、乙が約50人"
+        ],
+        [
+          "ともに約67人"
+        ],
+        [
+          "ともに40人"
+        ],
+        [
+          "甲が約50人、乙が約17人"
+        ]
+      ],
+      "explanation": [
+        "どちらも15歳未満と65歳以上の合計は40％である。分母は15〜64歳の60なので、40 ÷ 60 × 100 ≒ 67人となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "この値を従属人口指数という。子どもが多い甲と高齢者が多い乙で指数が同じでも、保育・教育と医療・介護では整備すべき施設の構成が異なる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "約17人と約50人の組は子どもか高齢者だけを分子にした値、40人は総人口100人当たりの値である。年齢による区分なので、実際に働く人や扶養される人を一人ずつ数えた統計ではない。"
+      ],
+      "source": [
+        "総務省統計局『世界の統計2026』表2-2（2020年値）",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    },
+    {
+      "id": "pop-cohort",
+      "conceptId": "pop-cohort",
+      "question": [
+        "図の基準年に最も人口が多い年齢階級と同じ出生世代は、10年後にはどの階級に入るか。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"208\" viewBox=\"0 0 360 208\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"208\" rx=\"8\" fill=\"#ffffff\"/><text x=\"10\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">年齢階級別人口（仮想、単位は万人）</text><text x=\"92\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">基準年</text><text x=\"60\" y=\"192\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">5〜9</text><rect x=\"65\" y=\"178\" width=\"48\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"119\" y=\"192\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">6</text><text x=\"60\" y=\"167\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">10〜14</text><rect x=\"65\" y=\"153\" width=\"48\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"119\" y=\"167\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">6</text><text x=\"60\" y=\"142\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">15〜19</text><rect x=\"65\" y=\"128\" width=\"48\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"119\" y=\"142\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">6</text><text x=\"60\" y=\"117\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">20〜24</text><rect x=\"65\" y=\"103\" width=\"80\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"151\" y=\"117\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">10</text><text x=\"60\" y=\"92\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">25〜29</text><rect x=\"65\" y=\"78\" width=\"48\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"119\" y=\"92\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">6</text><text x=\"60\" y=\"67\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">30〜34</text><rect x=\"65\" y=\"53\" width=\"40\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"111\" y=\"67\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">5</text><text x=\"266\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">10年後</text><text x=\"234\" y=\"192\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">5〜9</text><rect x=\"239\" y=\"178\" width=\"40\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"285\" y=\"192\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">5</text><text x=\"234\" y=\"167\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">10〜14</text><rect x=\"239\" y=\"153\" width=\"40\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"285\" y=\"167\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">5</text><text x=\"234\" y=\"142\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">15〜19</text><rect x=\"239\" y=\"128\" width=\"48\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"293\" y=\"142\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">6</text><text x=\"234\" y=\"117\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">20〜24</text><rect x=\"239\" y=\"103\" width=\"48\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"293\" y=\"117\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">6</text><text x=\"234\" y=\"92\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">25〜29</text><rect x=\"239\" y=\"78\" width=\"48\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"293\" y=\"92\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">6</text><text x=\"234\" y=\"67\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">30〜34</text><rect x=\"239\" y=\"53\" width=\"80\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"325\" y=\"67\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">10</text></svg>",
+          "alt": "5〜9歳から30〜34歳まで5歳ごとに、万人単位で基準年は6、6、6、10、6、5。10年後は5、5、6、6、6、10。"
+        }
+      ],
+      "answer": "30〜34歳",
+      "choices": [
+        [
+          "25〜29歳"
+        ],
+        [
+          "20〜24歳"
+        ],
+        [
+          "30〜34歳"
+        ],
+        [
+          "10〜14歳"
+        ]
+      ],
+      "explanation": [
+        "最も長い棒は20〜24歳の10万人。基準年の20歳は10年後に30歳、24歳は34歳となる。したがって同じ出生時期の集団を追うには30〜34歳を見る。5歳階級なら2段分に当たる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "同じ時期に生まれた人々のまとまりを出生コーホートという。日本の人口ピラミッドでも、1947〜49年の出生の多い世代がつくる膨らみは、年を追うと高年齢側へ動く。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "20〜24歳同士の比較は、異なる世代を同じ年齢で比べる操作である。また、人数が同じでも転入と転出が相殺され得るため、全員が残ったことまでは分からない。"
+      ],
+      "source": [
+        "総務省統計局「人口推計」2024年10月1日現在",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/jinsui/2024np/pdf/2024gaiyou.pdf",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
+    },
+    {
+      "id": "pop-momentum",
+      "conceptId": "pop-momentum",
+      "question": [
+        "若年人口の多い国で、女性1人当たりの出生数が低下した後もしばらく出生数が死亡数を上回った。人口の年齢構成に着目した説明はどれか。"
+      ],
+      "answer": "出産年齢に達する世代の人数が多かった",
+      "choices": [
+        [
+          "若い世代が多いほど直ちに死亡数が出生数を上回る"
+        ],
+        [
+          "国外からの転入者を出生数に加えた"
+        ],
+        [
+          "女性1人当たりの出生数と年間出生数は常に同じ比率で変わる"
+        ],
+        [
+          "出産年齢に達する世代の人数が多かった"
+        ]
+      ],
+      "explanation": [
+        "出産する年齢の女性が多ければ、1人当たりの出生の頻度が下がっても年間の出生数は多くなり得る。過去の人口増加が年齢構成を通じてその後の増加を支える現象を人口モメンタムという。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "簡単な例で、同じ年齢層の女性が1万人から2万人になり、その層の年間出生率が千人当たり100から70に下がれば、出生数は1,000人から1,400人になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "実際の年間出生数は年齢別にこの計算を行って合計する。合計特殊出生率を全女性の人数にそのまま掛ける計算とは区別する。転入は社会増加の項目である。"
+      ],
+      "source": [
+        "国連　Global Population Growth and Sustainable Development（人口モメンタム）",
+        {
+          "type": "br"
+        },
+        "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2022_global_population_growth.pdf",
+        {
+          "type": "br"
+        },
+        "例の人数と率は仮想値。"
+      ]
+    },
+    {
+      "id": "pop-japan",
+      "conceptId": "pop-japan",
+      "question": [
+        "2023年10月から2024年9月までの日本の総人口は55万人減少し、自然増減は−89万人だった。社会増減の符号と大きさはどれか。"
+      ],
+      "answer": "＋34万人",
+      "choices": [
+        [
+          "−144万人"
+        ],
+        [
+          "−34万人"
+        ],
+        [
+          "＋144万人"
+        ],
+        [
+          "＋34万人"
+        ]
+      ],
+      "explanation": [
+        "総人口の増減 ＝ 自然増減 ＋ 社会増減である。−55 ＝ −89 ＋ 社会増減なので、社会増減は＋34万人となる。自然減少の一部を社会増加が補った。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">日本の総人口の変化　単位は万人</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"103.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">区分</text><text x=\"275.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">変化</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"103.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">自然増減</text><text x=\"275.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">−89</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"103.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">社会増減</text><text x=\"275.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">＋34</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"103.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">差し引き</text><text x=\"275.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">−55</text></svg>",
+          "alt": "日本の総人口の変化　単位は万人。列順は区分、変化。自然増減、−89。社会増減、＋34。差し引き、−55。"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "自然増減は出生と死亡の差、社会増減は移動による差である。日本全体を考える場合、国内の都道府県をまたぐ移動は転出と転入が相殺される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "人口全体が減っても転入超過は起こり得る。−34万人なら減少がさらに大きくなる。144万人は二つの減少幅の絶対値を足してしまった値である。"
+      ],
+      "source": [
+        "総務省統計局「人口推計」2024年10月1日現在",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/jinsui/2024np/pdf/2024gaiyou.pdf"
+      ]
+    },
+    {
+      "id": "pop-metro",
+      "conceptId": "pop-metro",
+      "question": [
+        "2024年、国内移動による転入超過数を3大都市圏について合計するとどうなるか。表のマイナスは転出超過を表す。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">国内移動　2024年・外国人を含む</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"85.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">都市圏</text><text x=\"257.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">転入超過数（人）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"85.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">東京圏</text><text x=\"257.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">＋135,843</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"85.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">名古屋圏</text><text x=\"257.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">−18,856</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"85.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">大阪圏</text><text x=\"257.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">＋2,679</text></svg>",
+          "alt": "国内移動　2024年・外国人を含む。列順は都市圏、転入超過数（人）。東京圏、＋135,843。名古屋圏、−18,856。大阪圏、＋2,679。"
+        }
+      ],
+      "answer": "119,666人の転入超過",
+      "choices": [
+        [
+          "119,666人の転入超過"
+        ],
+        [
+          "119,666人の転出超過"
+        ],
+        [
+          "157,378人の転入超過"
+        ],
+        [
+          "全国合計がゼロなので3圏でもゼロ"
+        ]
+      ],
+      "explanation": [
+        "135,843 − 18,856 ＋ 2,679 ＝ 119,666人で転入超過となる。名古屋圏の転出超過を加算すると157,378人という誤答になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "3圏の間で移動した人は、一方で転出、もう一方で転入として計上される。3圏をまとめると内部の移動は打ち消し合い、3圏の外との純移動だけが残る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "国内移動の全国合計はゼロだが、3圏の外では同じ人数の転出超過となる。出生と死亡や国際移動を含まないので、これだけでは総人口の増減を決められない。"
+      ],
+      "source": [
+        "総務省統計局「住民基本台帳人口移動報告」2024年結果、国内の転入超過",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/idou/2024np/jissu/youyaku/index.htm"
+      ]
+    },
+    {
+      "id": "pop-remit",
+      "conceptId": "pop-remit",
+      "question": [
+        "世界銀行の2023年推計では、低・中所得国の中で海外送金の受取総額はインドが首位、対GDP比はトンガが首位だった。両者の違いを説明するものはどれか。"
+      ],
+      "answer": "受取総額が小さくても経済規模が小さければ比率は高くなり得る",
+      "choices": [
+        [
+          "受取総額を人口で割った値が対GDP比である"
+        ],
+        [
+          "受取総額が首位なら1人当たり受取額も首位になる"
+        ],
+        [
+          "受取総額が小さくても経済規模が小さければ比率は高くなり得る"
+        ],
+        [
+          "対GDP比の首位は必ず海外移住者数も首位になる"
+        ]
+      ],
+      "explanation": [
+        "インドは受取総額が約1,200億米ドル、トンガは対GDP比で約41％を占めた。前者は送金の絶対額、後者は受取国の経済規模に対する大きさを示す。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "移住者などが出身地の世帯へ送る資金は、国境を越える人の移動と反対向きに流れることがある。小さな島国では海外とのつながりが比率に強く表れ得る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "GDPは人口でも海外移住者数でもない。送金額をGDPで割った比率は規模の比較であり、海外からの送金そのものが国内生産の41％を構成するという意味でもない。"
+      ],
+      "source": [
+        "世界銀行　Migration and Development Brief 40、図1.2（低・中所得国、2023年推計）",
+        {
+          "type": "br"
+        },
+        "https://documents1.worldbank.org/curated/en/099714008132436612/pdf/IDU1a9cf73b51fcad1425a1a0dd1cc8f2f3331ce.pdf#page=12"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "population",
+      "label": "地理　人口転換・年齢構成・人口移動",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

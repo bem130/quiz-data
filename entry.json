@@ -17,6 +17,10 @@
     "./chemistry-equilibrium-v3.json",
     "./physics-fundamentals-v3.json",
     "./english-vocabulary-v3.json",
-    "./mathematics-summation-v3.json"
+    "./mathematics-summation-v3.json",
+    "./geography-tourism-v3.json",
+    "./geography-energy-v3.json",
+    "./geography-climate-v3.json",
+    "./geography-population-v3.json"
   ]
 }

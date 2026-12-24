@@ -1,0 +1,801 @@
+{
+  "version": 3,
+  "title": "化学　製錬と無機工業の工程",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_industry_haber",
+      "conceptId": "chem_industry_haber",
+      "question": [
+        "ハーバー・ボッシュ法のアンモニア合成に鉄系触媒を用いる。温度と圧力を一定に保ったとき、触媒の役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "平衡に達するまでの時間を短くする",
+      "choices": [
+        [
+          "反応熱を大きくする"
+        ],
+        [
+          "平衡時の NH₃ の割合を増す"
+        ],
+        [
+          "平衡定数を大きくする"
+        ],
+        [
+          "平衡に達するまでの時間を短くする"
+        ]
+      ],
+      "explanation": [
+        "【触媒と化学平衡】",
+        {
+          "type": "br"
+        },
+        "N₂ は強い三重結合をもち、反応の開始には大きなエネルギー障壁がある。鉄系触媒の表面では別の反応経路を通ることができる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "触媒は正反応と逆反応の両方を速める。出発物質と生成物のエネルギー差は変えず、同じ温度での平衡定数も変えない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "N₂＋3H₂ ⇄ 2NH₃。平衡時の NH₃ の割合を増す操作としては、気体分子の数が少ない側を有利にする加圧がある。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_ostwald",
+      "conceptId": "chem_industry_ostwald",
+      "question": [
+        "オストワルト法で NH₃ と空気の混合気体を高温の白金系触媒に通す。最初の主生成物と O₂ の役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "NO と H₂O、酸化剤",
+      "choices": [
+        [
+          "NO₂ と H₂O、還元剤"
+        ],
+        [
+          "NO と H₂O、酸化剤"
+        ],
+        [
+          "HNO₃ のみ、乾燥剤"
+        ],
+        [
+          "NO と H₂O、触媒"
+        ]
+      ],
+      "explanation": [
+        "【触媒と酸化還元反応】",
+        {
+          "type": "br"
+        },
+        "この条件で NH₃ から主に NO が生じることが製法上の知識である。N が−3から＋2へ酸化され、O₂ の O は0から−2に還元される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "O₂ は電子を受け取る酸化剤で、酸素原子は生成物に入る。反応経路を変える白金が触媒である。NO₂ はその後、NO をさらに酸化して得る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H を水、N を NO に振り分けると 4NH₃＋5O₂ → 4NO＋6H₂O。次に 2NO＋O₂ → 2NO₂。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_absorb",
+      "conceptId": "chem_industry_absorb",
+      "question": [
+        "硝酸製造で NO₂ を水に吸収させる段階を、追加の O₂ なしで表す。HNO₃ とともに NO が生じるとき、窒素の酸化数はどう変わるか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "＋4から＋5と＋2に分かれる",
+      "choices": [
+        [
+          "＋4から全て＋2になる"
+        ],
+        [
+          "＋4のまま水和する"
+        ],
+        [
+          "＋4から全て＋5になる"
+        ],
+        [
+          "＋4から＋5と＋2に分かれる"
+        ]
+      ],
+      "explanation": [
+        "【不均化反応】",
+        {
+          "type": "br"
+        },
+        "NO₂ の N は＋4である。硝酸の N は＋5、NO では＋2である。NO₂ の一部は電子を渡して還元剤に、別の一部は受け取って酸化剤になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "水は H と O を供給するが、この式で H と O の酸化数は変わらない。N 二つが各1電子を渡し、N 一つが2電子を受け取れば収支が合う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "3NO₂＋H₂O → 2HNO₃＋NO。生じた NO は O₂ によって再び NO₂ に変えられる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_contact",
+      "conceptId": "chem_industry_contact",
+      "question": [
+        "接触法で SO₂ を O₂ と反応させて SO₃ にする。V₂O₅ が一時的に還元されても、工程全体で触媒と呼べる根拠はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "O₂ により再酸化されて再生する",
+      "choices": [
+        [
+          "O₂ により再酸化されて再生する"
+        ],
+        [
+          "SO₃ を中和し続ける"
+        ],
+        [
+          "生成物の水分を全て吸収する"
+        ],
+        [
+          "硫黄原子を供給して消費される"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応と触媒】",
+        {
+          "type": "br"
+        },
+        "SO₂ の S は＋4から＋6になる。単純化した模型では V₂O₅ が酸素を与え、V は＋5から＋4になる。次に O₂ が低い酸化数の V を元に戻す。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "一つの段階では V₂O₅ が酸化剤となっても、工程全体で消費される酸化剤は O₂ である。二式を加えて消える物質を確認する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "V₂O₅＋SO₂ → V₂O₄＋SO₃。2V₂O₄＋O₂ → 2V₂O₅。第一式を2倍して足すと 2SO₂＋O₂ → 2SO₃。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_oleum",
+      "conceptId": "chem_industry_oleum",
+      "question": [
+        "接触法で得た SO₃ を濃硫酸に吸収させて発煙硫酸とし、後で水を加える。水に直接吸収させない主な理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "急激な発熱で硫酸の細かい霧が生じ、回収しにくい",
+      "choices": [
+        [
+          "濃硫酸が SO₃ をさらに酸化する"
+        ],
+        [
+          "急激な発熱で硫酸の細かい霧が生じ、回収しにくい"
+        ],
+        [
+          "SO₃ が水と全く反応しない"
+        ],
+        [
+          "水が SO₃ を単体硫黄に還元する"
+        ]
+      ],
+      "explanation": [
+        "【吸収と水和】",
+        {
+          "type": "br"
+        },
+        "SO₃ は水と強く発熱して反応する酸性酸化物である。直接水と接触させると硫酸が微細な霧として分散するため、濃硫酸を吸収液として用いる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "濃硫酸には酸化作用もあるが、この工程では SO₃ と硫酸の S はいずれも＋6のままである。水を段階的に加えることで硫酸を液体として得る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "代表式は SO₃＋H₂SO₄ → H₂S₂O₇。H₂S₂O₇＋H₂O → 2H₂SO₄。合計は SO₃＋H₂O → H₂SO₄。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_solvay",
+      "conceptId": "chem_industry_solvay",
+      "question": [
+        "アンモニアソーダ法で濃い食塩水にまず NH₃ を吸収させ、その後 CO₂ を通じる。NH₃ を先に加える理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "塩基として CO₂ から HCO₃⁻ が生じるのを助ける",
+      "choices": [
+        [
+          "NaCl の結晶を乾燥させる"
+        ],
+        [
+          "塩基として CO₂ から HCO₃⁻ が生じるのを助ける"
+        ],
+        [
+          "Cl⁻ を Cl₂ に酸化する"
+        ],
+        [
+          "Na⁺ を Na に還元する"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と析出】",
+        {
+          "type": "br"
+        },
+        "CO₂ が水と反応して生じる炭酸から NH₃ が H⁺ を受け取る。こうして NH₄⁺ と HCO₃⁻ が生じ、気体の CO₂ を溶液中に取り込める。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Na⁺ が多い濃厚な食塩水では比較的溶けにくい NaHCO₃ が析出する。Na は＋1、Cl は−1のままで、どちらも単体にはならない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "NH₃＋CO₂＋H₂O ⇄ NH₄⁺＋HCO₃⁻。続いて Na⁺＋HCO₃⁻ → NaHCO₃↓。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_recover",
+      "conceptId": "chem_industry_recover",
+      "question": [
+        "アンモニアソーダ法で NH₄Cl を含む母液に Ca(OH)₂ を加えて加熱する。回収して再使用する物質はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "NH₃",
+      "choices": [
+        [
+          "NH₃"
+        ],
+        [
+          "Cl₂"
+        ],
+        [
+          "N₂"
+        ],
+        [
+          "HCl"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応・弱塩基遊離】",
+        {
+          "type": "br"
+        },
+        "Ca(OH)₂ は OH⁻ を供給する塩基である。NH₄⁺ は H⁺ を渡す酸として働き、電荷のない NH₃ に変わる。加熱は NH₃ の放出を促す。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Cl⁻ は Ca²⁺ とともに溶液中に残る。N は NH₄⁺ と NH₃ でともに−3であり、N₂ や Cl₂ を生じる酸化還元反応は必要ない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "NH₄⁺＋OH⁻ → NH₃＋H₂O。2NH₄Cl＋Ca(OH)₂ → 2NH₃＋CaCl₂＋2H₂O。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_blast",
+      "conceptId": "chem_industry_blast",
+      "question": [
+        "高炉で赤鉄鉱の Fe₂O₃ が CO によって鉄に変わる過程をまとめて考える。CO の役割と炭素の酸化数の変化はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "還元剤、＋2から＋4",
+      "choices": [
+        [
+          "触媒、＋2のまま"
+        ],
+        [
+          "還元剤、＋2から0"
+        ],
+        [
+          "酸化剤、＋2から＋4"
+        ],
+        [
+          "還元剤、＋2から＋4"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応】",
+        {
+          "type": "br"
+        },
+        "Fe₂O₃ の Fe は＋3から0へ還元される。酸化鉄から酸素を受け取った CO は CO₂ となり、C は＋2から＋4に酸化される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "相手の Fe を還元するので CO は還元剤である。CO は CO₂ となってこの工程で消費されるため、触媒とは区別する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Fe 二つが計6電子を受け取り、CO 一つが2電子を渡す。総括式は Fe₂O₃＋3CO → 2Fe＋3CO₂。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_slag",
+      "conceptId": "chem_industry_slag",
+      "question": [
+        "高炉で鉄鉱石に含まれる SiO₂ を除くため石灰石を加える。石灰石から生じる CaO の働きはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "塩基性酸化物として SiO₂ と結び付く",
+      "choices": [
+        [
+          "酸化剤として鉄を酸化する"
+        ],
+        [
+          "還元剤として Fe₂O₃ を直接還元する"
+        ],
+        [
+          "塩基性酸化物として SiO₂ と結び付く"
+        ],
+        [
+          "乾燥剤として CO を吸収する"
+        ]
+      ],
+      "explanation": [
+        "【熱分解と酸性・塩基性酸化物の反応】",
+        {
+          "type": "br"
+        },
+        "高温で石灰石 CaCO₃ が分解して CaO を生じる。塩基性酸化物 CaO と酸性酸化物 SiO₂ からケイ酸塩ができ、溶けた鉄と分離できるスラグとなる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Ca は＋2、Si は＋4のままであり、電子の授受はない。ここでは水溶液中の H⁺ の移動を想定せず、酸化物同士から塩ができる点に着目する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CaCO₃ → CaO＋CO₂。スラグ生成を簡略化した式は CaO＋SiO₂ → CaSiO₃。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_cryolite",
+      "conceptId": "chem_industry_cryolite",
+      "question": [
+        "アルミニウム製錬で酸化アルミニウムを氷晶石を主成分とする融解塩に溶かす。氷晶石の主な役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "純粋な Al₂O₃ の融点より低い温度で電解できる浴をつくる",
+      "choices": [
+        [
+          "純粋な Al₂O₃ の融点より低い温度で電解できる浴をつくる"
+        ],
+        [
+          "酸化剤として Al を Al³⁺ に戻す"
+        ],
+        [
+          "還元剤として Al³⁺ に直接電子を渡す"
+        ],
+        [
+          "水に溶かして水素発生を速める"
+        ]
+      ],
+      "explanation": [
+        "【溶融塩電解】",
+        {
+          "type": "br"
+        },
+        "Al₂O₃ 単独の融点は非常に高い。氷晶石を含む融解塩を溶媒とすれば、より低い温度でイオンが移動できる液体の電解浴が得られる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "水溶液では Al³⁺ より水の還元が優先されやすい。そこで水を使わず、外部電源につないだ陰極から電子を供給する。氷晶石は還元剤ではない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "陰極での変化を簡略化すると Al³⁺＋3e⁻ → Al。Al の酸化数は＋3から0になる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_anode",
+      "conceptId": "chem_industry_anode",
+      "question": [
+        "アルミニウムの溶融塩電解で炭素陽極が次第に消耗する。CO₂ が生じる場合の陽極反応を簡略化して表すとどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "C＋2O²⁻ → CO₂＋4e⁻",
+      "choices": [
+        [
+          "Al³⁺＋3e⁻ → Al"
+        ],
+        [
+          "2H₂O → O₂＋4H⁺＋4e⁻"
+        ],
+        [
+          "C＋2O²⁻ → CO₂＋4e⁻"
+        ],
+        [
+          "CO₂＋4e⁻ → C＋2O²⁻"
+        ]
+      ],
+      "explanation": [
+        "【電気分解と酸化還元反応】",
+        {
+          "type": "br"
+        },
+        "陽極では電子を放出する酸化反応が進む。電極の炭素が酸化物イオン由来の酸素と結び付き、C が0から＋4へ変わるため、炭素電極が減る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "逆向きの式は電子を受け取るので陽極に合わない。Al の析出は陰極で起こる。また溶融塩電解では水溶液の陽極反応をそのまま使えない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "O²⁻ 二つの電荷は計−4で、右辺に電子四つを置くと電荷と原子の両方が一致する。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_industry_membrane",
+      "conceptId": "chem_industry_membrane",
+      "question": [
+        "イオン交換膜法で濃い食塩水を電気分解する。陽イオン交換膜が主に通すイオンと、陰極室に蓄積する溶質はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Na⁺ と NaOH",
+      "choices": [
+        [
+          "OH⁻ と NaCl"
+        ],
+        [
+          "Cl⁻ と HCl"
+        ],
+        [
+          "Na⁺ と NaOH"
+        ],
+        [
+          "Na⁺ と金属 Na"
+        ]
+      ],
+      "explanation": [
+        "【電気分解とイオンの分離】",
+        {
+          "type": "br"
+        },
+        "陽極では Cl⁻ が酸化され、陰極では水が還元されて H₂ と OH⁻ が生じる。陰極室で増えた負電荷に対応して、Na⁺ が膜を通って移動する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Na⁺ は電荷を補うが、水溶液では水の方が還元されやすいので金属 Na にはならない。膜は OH⁻ の陽極側への移動を抑え、Cl₂ と NaOH の接触も防ぐ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "陽極は 2Cl⁻ → Cl₂＋2e⁻。陰極は 2H₂O＋2e⁻ → H₂＋2OH⁻。合計は 2NaCl＋2H₂O → Cl₂＋H₂＋2NaOH。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_industry",
+      "label": "化学　製錬と無機工業の工程",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【金属イオンの表】",
+            {
+              "type": "br"
+            },
+            "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+              "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+            },
+            {
+              "type": "br"
+            },
+            "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。",
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

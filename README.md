@@ -16,11 +16,35 @@ GitHub Actionsが`main`へのpushでGitHub Pagesへ自動公開する。Raw URL�
 https://raw.githubusercontent.com/bem130/quiz-data/main/entry-v3.json
 ```
 
-一覧ファイル名は`entry-v3.json`である。`entry.json`も同じ23種類を参照する互換用の入口として維持する。
+一覧ファイル名は`entry-v3.json`である。`entry.json`も同じ40種類を参照する互換用の入口として維持する。
 
 ## 収録内容と出題範囲
 
-[全23ファイルの一覧を読み込む](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json)。全433問。下のリンクは同じ一覧から対象の出題範囲を選択する。
+[全40ファイルの一覧を読み込む](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json)。全657問。下のリンクは同じ一覧から対象の出題範囲を選択する。
+
+### 化学の定性四択（17ファイル・224問）
+
+試薬の役割を比較する16問から始め、金属の分離、有機抽出、気体の発生、酸化還元へ進める。数値計算をせずに、反応条件、生成物、現象、反応式を選ぶ。解答後に、各粒子が果たす役割と他の候補を除く根拠を確認できる。
+
+| ファイル | 内容 | 問題数 | 演習 |
+|---|---|---:|---|
+| [chemistry-practice-roles-v3.json](./chemistry-practice-roles-v3.json) | 化学　試薬の役割を見分ける | 16 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-roles-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_roles%5C%22%5D%22%5D) |
+| [chemistry-practice-analysis-v3.json](./chemistry-practice-analysis-v3.json) | 化学　金属の分離と定性分析 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-analysis-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_analysis%5C%22%5D%22%5D) |
+| [chemistry-practice-extraction-v3.json](./chemistry-practice-extraction-v3.json) | 化学　弱酸遊離と有機層からの抽出 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-extraction-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_extraction%5C%22%5D%22%5D) |
+| [chemistry-practice-gases-v3.json](./chemistry-practice-gases-v3.json) | 化学　気体の発生・洗浄・乾燥・捕集 | 16 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-gases-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_gases%5C%22%5D%22%5D) |
+| [chemistry-practice-redox-v3.json](./chemistry-practice-redox-v3.json) | 化学　酸化剤と還元剤の選択 | 16 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-redox-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_redox%5C%22%5D%22%5D) |
+| [chemistry-practice-identify-v3.json](./chemistry-practice-identify-v3.json) | 化学　有機構造の推定と立体異性 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-identify-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_identify%5C%22%5D%22%5D) |
+| [chemistry-practice-acids-v3.json](./chemistry-practice-acids-v3.json) | 化学　酸と塩基の反応・気体の遊離 | 16 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-acids-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_acids%5C%22%5D%22%5D) |
+| [chemistry-practice-complex-v3.json](./chemistry-practice-complex-v3.json) | 化学　沈澱の再溶解と錯イオン | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-complex-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_complex%5C%22%5D%22%5D) |
+| [chemistry-practice-halogen-v3.json](./chemistry-practice-halogen-v3.json) | 化学　ハロゲンとヨウ素滴定 | 16 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-halogen-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_halogen%5C%22%5D%22%5D) |
+| [chemistry-practice-solution-v3.json](./chemistry-practice-solution-v3.json) | 化学　気液平衡・溶液・コロイド | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-solution-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_solution%5C%22%5D%22%5D) |
+| [chemistry-practice-equilibrium-v3.json](./chemistry-practice-equilibrium-v3.json) | 化学　平衡の移動と滴定操作 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-equilibrium-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_equilibrium%5C%22%5D%22%5D) |
+| [chemistry-practice-cells-v3.json](./chemistry-practice-cells-v3.json) | 化学　電池と電気分解の反応 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-cells-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_cells%5C%22%5D%22%5D) |
+| [chemistry-practice-organic-v3.json](./chemistry-practice-organic-v3.json) | 化学　官能基と有機反応の条件 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-organic-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_organic%5C%22%5D%22%5D) |
+| [chemistry-practice-metals-v3.json](./chemistry-practice-metals-v3.json) | 化学　金属と化合物の性質 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-metals-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_metals%5C%22%5D%22%5D) |
+| [chemistry-practice-energy-v3.json](./chemistry-practice-energy-v3.json) | 化学　反応熱・速度・物質の構造 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-energy-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_energy%5C%22%5D%22%5D) |
+| [chemistry-practice-industry-v3.json](./chemistry-practice-industry-v3.json) | 化学　製錬と無機工業の工程 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-industry-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_industry%5C%22%5D%22%5D) |
+| [chemistry-practice-polymer-v3.json](./chemistry-practice-polymer-v3.json) | 化学　高分子・油脂・タンパク質 | 12 | [開く](https://bem130.github.io/quiz/?entry=https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fentry-v3.json&scope=%5B%22%5B%5C%22pattern%5C%22%2C%5C%22%5B%5C%5C%5C%22remote%5C%5C%5C%22%2C%5C%5C%5C%22https%3A%2F%2Fbem130.github.io%2Fquiz-data%2Fchemistry-practice-polymer-v3.json%5C%5C%5C%22%5D%5C%22%2C%5C%22chem_polymer%5C%22%5D%22%5D) |
 
 ### 分野別演習（16ファイル・166問）
 
@@ -84,7 +108,7 @@ Haworth図は下側を手前とする視点に揃え、奥側の環結合を細�
 
 含有問題は、蜂蜜のGlucose／Fructoseなどを`listkey`の正答集合として表す。二糖の酵素問題は1反応をtableの1行とし、酵素から基質、基質から酵素を出題する。生成物を問うpatternは各行の`productChoices`から4択を生成する。各穴埋めは`display: "inline"`を用い、pattern直下に解答欄を1個持つ。
 
-`standalone-choice-v3.json`は通常の択一問題のサンプルとして残している。一覧には上記23種類を登録している。
+`standalone-choice-v3.json`は通常の択一問題のサンプルとして残している。一覧には上記40種類を登録している。
 
 ## 更新
 

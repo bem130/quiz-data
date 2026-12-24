@@ -1,0 +1,801 @@
+{
+  "version": 3,
+  "title": "化学　沈澱の再溶解と錯イオン",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_complex_base",
+      "conceptId": "chem_complex_base",
+      "question": [
+        "Cu²⁺ 水溶液にごく少量のアンモニア水を加え、青白い沈澱が生じた。この段階で NH₃ が主に果たす役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "水から H⁺ を受け取る塩基",
+      "choices": [
+        [
+          "水に H⁺ を渡す酸"
+        ],
+        [
+          "Cu²⁺ を還元する還元剤"
+        ],
+        [
+          "水分を除く乾燥剤"
+        ],
+        [
+          "水から H⁺ を受け取る塩基"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応から沈澱生成反応へ】",
+        {
+          "type": "br"
+        },
+        "NH₃ の窒素には非共有電子対があり、水から H⁺ を受け取れる。水が酸、NH₃ が塩基となり、残った OH⁻ が Cu²⁺ と結合する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "沈澱 Cu(OH)₂ 中でも Cu は＋2である。NH₃ を十分過剰にすれば配位による溶解が進むが、少量で見える沈澱は OH⁻ の生成から説明できる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "NH₃＋H₂O ⇄ NH₄⁺＋OH⁻。Cu²⁺＋2OH⁻ → Cu(OH)₂↓。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_complex_ligand",
+      "conceptId": "chem_complex_ligand",
+      "question": [
+        "Cu(OH)₂ の青白い沈澱に十分過剰のアンモニア水を加えると深青色の溶液になった。沈澱を溶かす NH₃ の役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Cu²⁺ に電子対を提供する配位子",
+      "choices": [
+        [
+          "Cu²⁺ に電子対を提供する配位子"
+        ],
+        [
+          "Cu²⁺ を Cu⁺ に変える還元剤"
+        ],
+        [
+          "OH⁻ を中和する強酸"
+        ],
+        [
+          "水を除いて銅塩を析出させる乾燥剤"
+        ]
+      ],
+      "explanation": [
+        "【錯イオン形成反応】",
+        {
+          "type": "br"
+        },
+        "NH₃ の非共有電子対が Cu²⁺ に向いて配位結合をつくる。遊離の Cu²⁺ が減るため、沈澱から Cu²⁺ を補う方向に溶解が進む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "NH₃ は塩基でもある。OH⁻ の増加だけなら沈澱が残る方向であり、深青色の溶液には錯イオンの生成が必要である。Cu の酸化数は＋2のままである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "高校化学の略記では Cu(OH)₂＋4NH₃ ⇄ [Cu(NH₃)₄]²⁺＋2OH⁻。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_complex_copperzinc",
+      "conceptId": "chem_complex_copperzinc",
+      "question": [
+        "Cu²⁺ と Zn²⁺ の混合水溶液に十分過剰の NaOH 水溶液を加え、ろ過した。主にろ紙上に残る物質はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Cu(OH)₂ のみ",
+      "choices": [
+        [
+          "Cu(OH)₂ のみ"
+        ],
+        [
+          "どちらも残らない"
+        ],
+        [
+          "両方の水酸化物"
+        ],
+        [
+          "Zn(OH)₂ のみ"
+        ]
+      ],
+      "explanation": [
+        "【沈澱生成反応と錯イオン形成反応】",
+        {
+          "type": "br"
+        },
+        "OH⁻ は最初、両方の金属イオンを水酸化物として沈澱させる。さらに OH⁻ を加えると、両性の Zn(OH)₂ が可溶性の錯イオンになる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "通常の定性分析条件で Cu(OH)₂ は過剰 NaOH に溶けない。過剰の NH₃ なら銅も亜鉛もアンミン錯イオンをつくるため、同じ分離はできない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Zn(OH)₂＋2OH⁻ ⇄ [Zn(OH)₄]²⁻。Cu²⁺＋2OH⁻ → Cu(OH)₂↓。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_complex_silver",
+      "conceptId": "chem_complex_silver",
+      "question": [
+        "白い AgCl に希アンモニア水を十分加えると溶けた。主に起きた変化を表す式はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "AgCl＋2NH₃ ⇄ [Ag(NH₃)₂]⁺＋Cl⁻",
+      "choices": [
+        [
+          "AgCl＋OH⁻ → AgOH＋Cl⁻"
+        ],
+        [
+          "AgCl＋H⁺ → Ag⁺＋HCl"
+        ],
+        [
+          "AgCl＋NH₃ → Ag＋NH₃＋Cl⁻"
+        ],
+        [
+          "AgCl＋2NH₃ ⇄ [Ag(NH₃)₂]⁺＋Cl⁻"
+        ]
+      ],
+      "explanation": [
+        "【錯イオン形成反応と溶解平衡】",
+        {
+          "type": "br"
+        },
+        "AgCl からは少量の Ag⁺ と Cl⁻ が水へ出ている。NH₃ は配位子として Ag⁺ を取り込み、安定なジアンミン銀(Ⅰ)イオンをつくる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "遊離の Ag⁺ が減ると、AgCl がさらに溶けて Ag⁺ を補う。Ag の酸化数は＋1のままである。金属銀なら固体が残り、無色透明に溶ける観察と合わない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "AgCl ⇄ Ag⁺＋Cl⁻ と Ag⁺＋2NH₃ ⇄ [Ag(NH₃)₂]⁺ を加え、Ag⁺ を消去する。"
+      ],
+      "source": [
+        "Chemguide · Testing for halide ions",
+        {
+          "type": "br"
+        },
+        "https://www.chemguide.co.uk/inorganic/group7/testing.html"
+      ]
+    },
+    {
+      "id": "chem_complex_return",
+      "conceptId": "chem_complex_return",
+      "question": [
+        "AgCl をアンモニア水に溶かした溶液に希硝酸を十分加えた。白色の AgCl が再び沈澱する理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "NH₃ が NH₄⁺ に変わり Ag⁺ が増える",
+      "choices": [
+        [
+          "NO₃⁻ が難溶な銀塩をつくる"
+        ],
+        [
+          "NH₃ が NH₄⁺ に変わり Ag⁺ が増える"
+        ],
+        [
+          "硝酸から Cl⁻ が供給される"
+        ],
+        [
+          "Ag⁺ が還元されて白色の金属になる"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応・錯イオンの解離・沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "硝酸が酸、NH₃ が塩基である。NH₃ が H⁺ を受け取った NH₄⁺ には、銀に提供できる窒素の非共有電子対が残らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "遊離 NH₃ が減ると錯イオンが解離する。Cl⁻ は最初に AgCl が溶けたときから液中に残っている。硝酸は Cl⁻ を含まず、AgNO₃ は水に溶けやすい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "[Ag(NH₃)₂]⁺＋2H⁺＋Cl⁻ → AgCl↓＋2NH₄⁺。銀は＋1のままである。"
+      ],
+      "source": [
+        "Chemguide · Testing for halide ions",
+        {
+          "type": "br"
+        },
+        "https://www.chemguide.co.uk/inorganic/group7/testing.html"
+      ]
+    },
+    {
+      "id": "chem_complex_halides",
+      "conceptId": "chem_complex_halides",
+      "question": [
+        "AgCl・AgBr・AgI の沈澱を別々に調べた。通常の定性分析で、希アンモニア水にはほとんど溶けず、濃アンモニア水には溶けるものはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "淡黄色の AgBr",
+      "choices": [
+        [
+          "白色の AgCl と黄色の AgI"
+        ],
+        [
+          "白色の AgCl"
+        ],
+        [
+          "黄色の AgI"
+        ],
+        [
+          "淡黄色の AgBr"
+        ]
+      ],
+      "explanation": [
+        "【溶解平衡と錯イオン形成反応】",
+        {
+          "type": "br"
+        },
+        "NH₃ は Ag⁺ と錯イオンをつくり、銀塩の溶解を促す。ところが結晶の溶けにくさは AgCl、AgBr、AgI の順に増す。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "AgCl は希アンモニア水でも溶ける。AgBr にはより多くの遊離 NH₃ が要り、AgI は濃アンモニア水でもほとんど溶けない。沈澱の色は別に覚える観察事実である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "AgBr＋2NH₃ ⇄ [Ag(NH₃)₂]⁺＋Br⁻。NH₃ が増すほど右に進みやすい。"
+      ],
+      "source": [
+        "Chemguide · Testing for halide ions",
+        {
+          "type": "br"
+        },
+        "https://www.chemguide.co.uk/inorganic/group7/testing.html"
+      ]
+    },
+    {
+      "id": "chem_complex_thiocyanate",
+      "conceptId": "chem_complex_thiocyanate",
+      "question": [
+        "酸性の試料に少量の KSCN 水溶液を加えると、透明な血赤色の溶液になった。代表的な原因はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "Fe³⁺ に SCN⁻ が配位した",
+      "choices": [
+        [
+          "K⁺ が炎色反応を示した"
+        ],
+        [
+          "Fe³⁺ に SCN⁻ が配位した"
+        ],
+        [
+          "Fe³⁺ が Fe に還元された"
+        ],
+        [
+          "Fe²⁺ が Fe(OH)₂ として沈澱した"
+        ]
+      ],
+      "explanation": [
+        "【錯イオン形成反応】",
+        {
+          "type": "br"
+        },
+        "KSCN は配位子 SCN⁻ の供給源である。Fe³⁺ と SCN⁻ が結合して血赤色の錯イオンをつくる性質を、鉄(Ⅲ)の検出に使う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "透明な溶液の呈色は固体の析出と区別できる。酸性では OH⁻ 濃度も低い。K⁺ は溶液中の対イオンであり、炎による励起も行っていない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "代表的な平衡は Fe³⁺＋SCN⁻ ⇄ [Fe(SCN)]²⁺。錯イオンの電荷は＋2だが Fe 自身は＋3である。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_complex_iron",
+      "conceptId": "chem_complex_iron",
+      "question": [
+        "Fe²⁺ と Fe³⁺ の各水溶液に別々に NaOH 水溶液を加えた。空気酸化が進む前に見える沈澱の色をこの順に選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "緑白色、赤褐色",
+      "choices": [
+        [
+          "淡緑色、黄褐色の透明な溶液"
+        ],
+        [
+          "ともに赤褐色"
+        ],
+        [
+          "緑白色、赤褐色"
+        ],
+        [
+          "赤褐色、緑白色"
+        ]
+      ],
+      "explanation": [
+        "【沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "NaOH は OH⁻ を供給し、Fe²⁺ には二つ、Fe³⁺ には三つの OH⁻ が結び付くと中性の難溶性水酸化物になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "緑白色と赤褐色は沈澱の色で、淡緑色と黄褐色は元の水溶液の代表色である。時間がたつと Fe(OH)₂ が空気で酸化されるため、直後を比較する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Fe²⁺＋2OH⁻ → Fe(OH)₂↓。Fe³⁺＋3OH⁻ → Fe(OH)₃↓。この二式では鉄の酸化数は変わらない。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_complex_aluminum",
+      "conceptId": "chem_complex_aluminum",
+      "question": [
+        "NaOH 水溶液に Al(OH)₃ を溶かした溶液へ、希塩酸を少しずつ加え、最後は十分な酸性にした。変化はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "白色沈澱が生じた後に溶ける",
+      "choices": [
+        [
+          "白色沈澱が生じた後に溶ける"
+        ],
+        [
+          "灰色の金属が析出する"
+        ],
+        [
+          "白色沈澱が生じて最後まで残る"
+        ],
+        [
+          "塩素が発生する"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と両性水酸化物】",
+        {
+          "type": "br"
+        },
+        "初めは [Al(OH)₄]⁻ がある。塩酸の H⁺ が余分な OH⁻ を中和すると、錯イオンが保たれにくくなり、白色の Al(OH)₃ が生じる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "さらに H⁺ を加えると、沈澱中の OH 基が H₂O になり Al³⁺ が溶け出す。Al は＋3のままで、Al³⁺ を金属に還元する試薬はない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "[Al(OH)₄]⁻＋H⁺ → Al(OH)₃↓＋H₂O。Al(OH)₃＋3H⁺ → Al³⁺＋3H₂O。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_complex_zincend",
+      "conceptId": "chem_complex_zincend",
+      "question": [
+        "Zn(OH)₂ の沈澱が過剰の NaOH 水溶液に完全に溶けた。さらに塩基を加え、固体が存在しない未飽和状態で正しい関係はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "［Zn²⁺］［OH⁻］² ＜ Ksp",
+      "choices": [
+        [
+          "［Zn²⁺］［OH⁻］² ＝ Ksp"
+        ],
+        [
+          "［Zn²⁺］［OH⁻］² ＞ Ksp"
+        ],
+        [
+          "［Zn²⁺］［OH⁻］² ＜ Ksp"
+        ],
+        [
+          "Ksp ＝ 0"
+        ]
+      ],
+      "explanation": [
+        "【溶解平衡と錯イオン形成反応】",
+        {
+          "type": "br"
+        },
+        "OH⁻ は高濃度で配位子として働き、亜鉛の多くを [Zn(OH)₄]²⁻ に変える。イオン積に入れるのは遊離の Zn²⁺ だけである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "固体と溶液が平衡なら濃度の積は Ksp に等しい。未飽和ではさらに固体を溶かせるため積は小さい。一定温度で Ksp 自体は変わらない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Zn(OH)₂ ⇄ Zn²⁺＋2OH⁻。固体がちょうど消える境界の飽和状態と、その後の未飽和状態を区別する。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_complex_shape",
+      "conceptId": "chem_complex_shape",
+      "question": [
+        "[Zn(NH₃)₄]²⁺ と [Cu(NH₃)₄]²⁺ で、四つの NH₃ の配置を高校化学の代表的な模型で比べる。順にどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "正四面体形、正方形",
+      "choices": [
+        [
+          "ともに正四面体形"
+        ],
+        [
+          "正方形、正四面体形"
+        ],
+        [
+          "正四面体形、正方形"
+        ],
+        [
+          "ともに正方形"
+        ]
+      ],
+      "explanation": [
+        "【錯イオンの立体構造】",
+        {
+          "type": "br"
+        },
+        "NH₃ は中性の配位子で、窒素の非共有電子対を中心金属へ与える。二つの式から分かるのは、どちらも金属が＋2で NH₃ が四つ結び付くことまでである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "配位子数だけでは立体配置は決まらない。Zn²⁺ の周囲の四つは正四面体形、Cu²⁺ の周囲の四つはほぼ同一平面上にあるという構造の違いが必要である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "水溶液中の銅錯体では軸方向の水分子も考えられる。ここで比較するのは NH₃ の窒素四つの位置である。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_complex_trans",
+      "conceptId": "chem_complex_trans",
+      "question": [
+        "八面体形の錯イオン [Co(NH₃)₄Cl₂]⁺ で、二つの Cl⁻ がトランスの関係にある配置はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "中心金属を挟んで向かい合う",
+      "choices": [
+        [
+          "八面体の一つの辺の両端にある"
+        ],
+        [
+          "中心金属を挟んで向かい合う"
+        ],
+        [
+          "二つの Cl⁻ が中心金属の同じ側で重なる"
+        ],
+        [
+          "二つの Cl⁻ が配位せず水中に離れている"
+        ]
+      ],
+      "explanation": [
+        "【錯イオンの幾何異性体】",
+        {
+          "type": "br"
+        },
+        "角括弧内の NH₃ と Cl⁻ はともに配位子である。八面体の頂点は向かい合う三組からなり、中心を通る一直線上に二つの Cl⁻ があればトランス体になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "辺で結ばれる隣接頂点ならシス体である。外側の対イオンにはこの位置関係を定義できない。錯イオンを回転しても二つの配位子のなす角は変わらない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cl–Co–Cl の角がトランスでは180°、シスでは90°。どちらでも Co は＋3、錯イオン全体は＋1である。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_complex",
+      "label": "化学　沈澱の再溶解と錯イオン",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【金属イオンの表】",
+            {
+              "type": "br"
+            },
+            "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+              "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+            },
+            {
+              "type": "br"
+            },
+            "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。",
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

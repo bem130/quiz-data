@@ -24,6 +24,23 @@
     "./geography-population-v3.json",
     "./chemistry-acid-gases-v3.json",
     "./chemistry-redox-steps-v3.json",
-    "./chemistry-metal-reactions-v3.json"
+    "./chemistry-metal-reactions-v3.json",
+    "./chemistry-practice-roles-v3.json",
+    "./chemistry-practice-analysis-v3.json",
+    "./chemistry-practice-extraction-v3.json",
+    "./chemistry-practice-gases-v3.json",
+    "./chemistry-practice-redox-v3.json",
+    "./chemistry-practice-identify-v3.json",
+    "./chemistry-practice-acids-v3.json",
+    "./chemistry-practice-complex-v3.json",
+    "./chemistry-practice-halogen-v3.json",
+    "./chemistry-practice-solution-v3.json",
+    "./chemistry-practice-equilibrium-v3.json",
+    "./chemistry-practice-cells-v3.json",
+    "./chemistry-practice-organic-v3.json",
+    "./chemistry-practice-metals-v3.json",
+    "./chemistry-practice-energy-v3.json",
+    "./chemistry-practice-industry-v3.json",
+    "./chemistry-practice-polymer-v3.json"
   ]
 }

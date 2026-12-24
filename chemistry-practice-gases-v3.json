@@ -1,0 +1,1056 @@
+{
+  "version": 3,
+  "title": "化学　気体の発生・洗浄・乾燥・捕集",
+  "description": "全16問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_gases_nhdry",
+      "conceptId": "chem_gases_nhdry",
+      "question": [
+        "NH₃ の乾燥に適する物質はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "生石灰 CaO",
+      "choices": [
+        [
+          "十酸化四リン"
+        ],
+        [
+          "生石灰 CaO"
+        ],
+        [
+          "無水塩化カルシウム"
+        ],
+        [
+          "濃硫酸"
+        ]
+      ],
+      "explanation": [
+        "【乾燥剤の選択】",
+        {
+          "type": "br"
+        },
+        "乾燥剤には水を除く性質と、目的の気体を消費しない性質が要る。塩基性酸化物 CaO は水と反応するが、塩基 NH₃ を中和しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "濃硫酸は NH₃ に H⁺ を与えてアンモニウム塩にする。酸性酸化物も不適で、無水 CaCl₂ は NH₃ を付加して捕らえる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CaO＋H₂O → Ca(OH)₂。水だけを固定できる組合せを選ぶ。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_co2dry",
+      "conceptId": "chem_gases_co2dry",
+      "question": [
+        "湿った CO₂ を乾燥させたい。目的の気体まで除くため不適当なものはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "ソーダ石灰",
+      "choices": [
+        [
+          "ソーダ石灰"
+        ],
+        [
+          "無水塩化カルシウム"
+        ],
+        [
+          "濃硫酸"
+        ],
+        [
+          "十酸化四リン"
+        ]
+      ],
+      "explanation": [
+        "【乾燥と吸収】",
+        {
+          "type": "br"
+        },
+        "CO₂ は酸性酸化物である。ソーダ石灰は強い塩基性成分を含み、水分に加えて CO₂ を炭酸塩として固定する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "乾燥だけなら CO₂ を残す必要がある。濃硫酸は水を強く吸収するが、CO₂ を塩基のように中和する組合せにはならない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CO₂＋2NaOH → Na₂CO₃＋H₂O。目的が CO₂ の除去ならソーダ石灰が役立つ。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_sulfur",
+      "conceptId": "chem_gases_sulfur",
+      "question": [
+        "湿った H₂S を濃硫酸で乾燥できない主な理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "濃硫酸が H₂S を酸化する",
+      "choices": [
+        [
+          "H₂S が硫酸を中和して Na₂SO₄ を作る"
+        ],
+        [
+          "濃硫酸が H₂S を酸化する"
+        ],
+        [
+          "濃硫酸に吸湿性がない"
+        ],
+        [
+          "H₂S が強塩基だから"
+        ]
+      ],
+      "explanation": [
+        "【乾燥と酸化還元】",
+        {
+          "type": "br"
+        },
+        "H₂S は弱酸でも、S が −2 で電子を渡しやすい還元剤である。濃硫酸は吸湿性と酸化力を併せもつ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "酸性の気体なら全て濃硫酸で乾燥できるという規則はない。H₂S の S が 0 になり、硫酸の S が＋6から＋4になる反応で目的物を失う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "代表式は H₂S＋H₂SO₄ → S＋SO₂＋2H₂O。二電子の授受が対応する。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_hcl",
+      "conceptId": "chem_gases_hcl",
+      "question": [
+        "塩化水素の捕集法と、その根拠の組合せはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "下方置換、水に溶けやすく空気より重い",
+      "choices": [
+        [
+          "上方置換、水に溶けやすく空気より軽い"
+        ],
+        [
+          "水上置換、水と反応しても気体量は保たれる"
+        ],
+        [
+          "水上置換、水に溶けにくい"
+        ],
+        [
+          "下方置換、水に溶けやすく空気より重い"
+        ]
+      ],
+      "explanation": [
+        "【捕集と酸塩基反応】",
+        {
+          "type": "br"
+        },
+        "HCl は水を塩基として H⁺ を渡す酸で、水に非常によく溶ける。水を介して集めると目的の気体が減る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "同温同圧で気体の密度はモル質量にほぼ比例する。HCl は約36.5で空気の平均約29より大きいため、下にたまる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "HCl＋H₂O → H₃O⁺＋Cl⁻。下方置換では重い気体が下側から空気を押し上げる。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_nhcollect",
+      "conceptId": "chem_gases_nhcollect",
+      "question": [
+        "アンモニアを集める方法として適切なものはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "上方置換",
+      "choices": [
+        [
+          "希塩酸上での置換"
+        ],
+        [
+          "上方置換"
+        ],
+        [
+          "下方置換"
+        ],
+        [
+          "水上置換"
+        ]
+      ],
+      "explanation": [
+        "【捕集と溶解】",
+        {
+          "type": "br"
+        },
+        "小さく極性のある NH₃ は水と水素結合を作り、一部は塩基として水から H⁺ を受け取る。水への溶解性が極めて高い。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "塩酸では NH₄⁺ として一層捕らえられる。NH₃ は空気より軽いので、水を使わず容器の上部へ集める。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "NH₃＋H₂O ⇄ NH₄⁺＋OH⁻。水に溶けた全分子が電離するわけではない。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_no",
+      "conceptId": "chem_gases_no",
+      "question": [
+        "一酸化窒素を空気に触れさせずに集めたい。水上置換が適する理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "水に溶けにくく空気中では酸化される",
+      "choices": [
+        [
+          "空気中の窒素が NO を還元する"
+        ],
+        [
+          "水と速やかに反応して硝酸になる"
+        ],
+        [
+          "水に溶けにくく空気中では酸化される"
+        ],
+        [
+          "水が NO₂ を全て NO にする"
+        ]
+      ],
+      "explanation": [
+        "【捕集と酸化還元】",
+        {
+          "type": "br"
+        },
+        "NO は水に溶けにくいため水を押しのけて集められる。空気の O₂ は酸化剤で、NO は還元剤になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "空気を置換すると一部が酸素に触れ、無色の NO が赤褐色の NO₂ へ変わる。空気に対する重さだけで選ぶとこの変化を見落とす。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2NO＋O₂ → 2NO₂。N は＋2 → ＋4、O₂ の O は 0 → −2。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_wash",
+      "conceptId": "chem_gases_wash",
+      "question": [
+        "CO₂ に少量の HCl が混ざっている。CO₂ の損失を抑えながら HCl を中和して除く洗浄液はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "飽和 NaHCO₃ 水溶液",
+      "choices": [
+        [
+          "濃い NaOH 水溶液"
+        ],
+        [
+          "希塩酸"
+        ],
+        [
+          "石灰水"
+        ],
+        [
+          "飽和 NaHCO₃ 水溶液"
+        ]
+      ],
+      "explanation": [
+        "【選択的な吸収】",
+        {
+          "type": "br"
+        },
+        "混入した強酸 HCl の H⁺ を HCO₃⁻ が受け取る。生じた炭酸は水と CO₂ になり、目的と同じ気体が出る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "NaOH や石灰水では OH⁻ が目的の CO₂ も捕らえる。希塩酸には混入した酸を中和するだけの塩基がない。洗浄と乾燥は目的が違う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "HCO₃⁻＋H⁺ → CO₂＋H₂O。Cl⁻ は水層に残る。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_water",
+      "conceptId": "chem_gases_water",
+      "question": [
+        "乾いた青色リトマス紙と湿った青色リトマス紙に乾燥 HCl が触れた。湿った紙で赤変しやすい理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "水が H⁺ を受け取って H₃O⁺ が生じる",
+      "choices": [
+        [
+          "HCl が光で酸素を出す"
+        ],
+        [
+          "水が青色色素を還元する"
+        ],
+        [
+          "水が Cl⁻ を Cl₂ に酸化する"
+        ],
+        [
+          "水が H⁺ を受け取って H₃O⁺ が生じる"
+        ]
+      ],
+      "explanation": [
+        "【指示薬と水】",
+        {
+          "type": "br"
+        },
+        "HCl は酸で、湿った紙の水は溶媒であると同時に H⁺ の受け手となる。液中で指示薬の酸型と塩基型の割合が変わる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "赤変は酸性の指標であり、色素が壊れる漂白とは異なる。塩素の酸化数は −1 のままである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "HCl＋H₂O → H₃O⁺＋Cl⁻。H₃O⁺ が指示薬の塩基型に H⁺ を渡す。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_chlorine",
+      "conceptId": "chem_gases_chlorine",
+      "question": [
+        "湿った色紙に塩素が触れると脱色した。乾いた紙との違いを説明する生成物はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "HClO",
+      "choices": [
+        [
+          "O₃"
+        ],
+        [
+          "HCl だけ"
+        ],
+        [
+          "HClO"
+        ],
+        [
+          "H₂"
+        ]
+      ],
+      "explanation": [
+        "【不均化と漂白】",
+        {
+          "type": "br"
+        },
+        "Cl₂ は水と反応し、Cl の一方は 0 → −1、他方は 0 → ＋1 となる。＋1の Cl をもつ HClO が色素から電子を受け取る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "HCl による酸性化で指示薬の色は変わり得るが、色素の発色構造を酸化して壊す働きは HClO が担う。水はこの酸化剤を生じる反応物である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cl₂＋H₂O ⇄ HCl＋HClO。HClO＋H⁺＋2e⁻ → Cl⁻＋H₂O。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_ozone",
+      "conceptId": "chem_gases_ozone",
+      "question": [
+        "酸素に適切な波長の紫外線を当てたとき生じる淡青色の気体はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "O₃",
+      "choices": [
+        [
+          "NO₂"
+        ],
+        [
+          "H₂O₂"
+        ],
+        [
+          "Cl₂"
+        ],
+        [
+          "O₃"
+        ]
+      ],
+      "explanation": [
+        "【光反応と同素体】",
+        {
+          "type": "br"
+        },
+        "光が O₂ の結合を切るエネルギーを与える。生じた O 原子と別の O₂ が結び付くと、酸素だけからなる三原子分子になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "窒素、塩素、水素を供給していない。単体から別の単体への変化なので、強い酸化剤ができても O の酸化数自体は 0 のままである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "総括式は 3O₂ → 2O₃。加熱分解や酸からの気体遊離とは区別する。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_selection",
+      "conceptId": "chem_gases_selection",
+      "question": [
+        "次のうち、反応で直接生じる主な気体が無色の組合せはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "CaF₂ と濃硫酸の加熱",
+      "choices": [
+        [
+          "Cu と濃硝酸"
+        ],
+        [
+          "MnO₂ と濃塩酸の加熱"
+        ],
+        [
+          "CaF₂ と濃硫酸の加熱"
+        ],
+        [
+          "酸素への紫外線照射で生じる同素体"
+        ]
+      ],
+      "explanation": [
+        "【発生原理と色】",
+        {
+          "type": "br"
+        },
+        "CaF₂ の F⁻ は塩基で、濃硫酸から H⁺ を受け取り無色の HF になる。硫酸は難揮発性の酸であり、F の酸化数は −1 のままである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Cu は Cu²⁺ となり濃硝酸の N は＋5から＋4の赤褐色の NO₂ になる。MnO₂ は Cl⁻ を酸化して黄緑色の Cl₂ を生じる。O₃ は淡青色である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CaF₂＋H₂SO₄ → CaSO₄＋2HF。色は経験知識で、酸化数だけから色を決めることはできない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【金属イオンの表】",
+        {
+          "type": "br"
+        },
+        "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+          "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+        },
+        {
+          "type": "br"
+        },
+        "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_cuno",
+      "conceptId": "chem_gases_cuno",
+      "question": [
+        "銅に希硝酸を作用させると無色の気体が出て、空気との境界で赤褐色になった。順序はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "NO → NO₂",
+      "choices": [
+        [
+          "H₂ → H₂O"
+        ],
+        [
+          "NO₂ → NO"
+        ],
+        [
+          "NO → NO₂"
+        ],
+        [
+          "NH₃ → N₂"
+        ]
+      ],
+      "explanation": [
+        "【二段階の酸化還元】",
+        {
+          "type": "br"
+        },
+        "希硝酸中では主に NO₃⁻ が銅から電子を受け取り、N が＋5から＋2になる。Cu は 0 から＋2に酸化される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "第2段階では NO が還元剤、空気の O₂ が酸化剤になる。濃硝酸の場合は通常初めから NO₂ が多く、色の現れる位置が異なる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "NO₃⁻＋4H⁺＋3e⁻ → NO＋2H₂O。続いて 2NO＋O₂ → 2NO₂。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【金属イオンの表】",
+        {
+          "type": "br"
+        },
+        "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+          "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+        },
+        {
+          "type": "br"
+        },
+        "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_no2",
+      "conceptId": "chem_gases_no2",
+      "question": [
+        "酸素の供給がない水に NO₂ を吸収させた。高校化学の総括式で硝酸とともに生じる気体はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "NO",
+      "choices": [
+        [
+          "NO"
+        ],
+        [
+          "N₂"
+        ],
+        [
+          "H₂"
+        ],
+        [
+          "O₂"
+        ]
+      ],
+      "explanation": [
+        "【不均化】",
+        {
+          "type": "br"
+        },
+        "水は H と O の供給源となる。NO₂ の N は＋4で、その一部が硝酸の＋5に上がると、別の N が電子を受け取れる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "NO の N は＋2なので、N 二つの各一電子の放出を一つの N が受け取る。外部の酸素が十分なら NO が再酸化される点が異なる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "3NO₂＋H₂O → 2HNO₃＋NO。N の総数と授受した電子数が合う。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_absorb",
+      "conceptId": "chem_gases_absorb",
+      "question": [
+        "CO₂ と SO₂ のどちらかを含む気体が石灰水を白濁させた。これだけで CO₂ と確定できるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "両方とも白色沈澱を作り得るため確定できない",
+      "choices": [
+        [
+          "両方とも白色沈澱を作り得るため確定できない"
+        ],
+        [
+          "SO₂ は塩基性なので確定できる"
+        ],
+        [
+          "CaCO₃ は黒いので SO₂ と確定する"
+        ],
+        [
+          "SO₂ は必ず青色沈澱を作るので確定できる"
+        ]
+      ],
+      "explanation": [
+        "【検出の選択性】",
+        {
+          "type": "br"
+        },
+        "石灰水は塩基 OH⁻ と沈澱を作る Ca²⁺ を供給する。CO₂ と SO₂ は共に酸性酸化物で、少量ずつならそれぞれ炭酸塩、亜硫酸塩を生じ得る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "どちらも白濁するため白色だけでは区別できない。SO₂ の S は＋4から＋6へ酸化され得るので、還元性を併せて調べると区別できる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "SO₂＋Ca(OH)₂ → CaSO₃↓＋H₂O。CO₂ なら CaCO₃ が生じる。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_combust",
+      "conceptId": "chem_gases_combust",
+      "question": [
+        "炭素と水素だけを含む物質の燃焼分析で、水の吸収管を CO₂ 吸収用のソーダ石灰管より先に置く理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "ソーダ石灰は水も取り込むから",
+      "choices": [
+        [
+          "ソーダ石灰が酸素だけを吸収するから"
+        ],
+        [
+          "ソーダ石灰は水も取り込むから"
+        ],
+        [
+          "CO₂ が水を酸化するから"
+        ],
+        [
+          "水の吸収管で炭素を燃焼させるから"
+        ]
+      ],
+      "explanation": [
+        "【分析試薬の選択性】",
+        {
+          "type": "br"
+        },
+        "燃焼で CO₂ と H₂O が生じる。先に水だけを無水 CaCl₂ などで除けば、次の管では主に CO₂ による質量増加を測れる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "逆順では塩基性のソーダ石灰が酸性酸化物 CO₂ と水分を共に取り込み、二つの寄与を区別できない。乾燥剤の選択性が測定値を決める。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "炭素は CO₂、水素は H₂O として追う。酸素の供給と気体の吸収は別工程である。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    },
+    {
+      "id": "chem_gases_haze",
+      "conceptId": "chem_gases_haze",
+      "question": [
+        "乾燥した塩化水素が湿った空気に触れると白く見える。NH₃ と出会った場合との違いはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "空気中の水分に溶けて塩酸の微小な液滴を生じる",
+      "choices": [
+        [
+          "空気中の水分に溶けて塩酸の微小な液滴を生じる"
+        ],
+        [
+          "塩素単体の結晶が生じる"
+        ],
+        [
+          "HCl 分子そのものが白色になる"
+        ],
+        [
+          "窒素が直ちに反応して NH₄Cl ができる"
+        ]
+      ],
+      "explanation": [
+        "【霧と煙の識別】",
+        {
+          "type": "br"
+        },
+        "HCl は無色の気体で水によく溶ける。湿った空気では水が H⁺ を受け取って微小な塩酸の液滴を作り、それが光を散乱する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "NH₃ があれば塩基として H⁺ を受け取って NH₄Cl の固体粒子になる。空気中の N₂ はこの条件で NH₃ の代わりにはならない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "水なら HCl＋H₂O → H₃O⁺＋Cl⁻。アンモニアなら HCl＋NH₃ → NH₄Cl。"
+      ],
+      "source": [
+        "高校化学アカデミア　気体の製法・乾燥剤・捕集法",
+        {
+          "type": "br"
+        },
+        "https://novelacademia.com/?p=389"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_gases",
+      "label": "化学　気体の発生・洗浄・乾燥・捕集",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

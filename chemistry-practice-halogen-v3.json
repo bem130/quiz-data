@@ -1,0 +1,1033 @@
+{
+  "version": 3,
+  "title": "化学　ハロゲンとヨウ素滴定",
+  "description": "全16問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_halogen_displace",
+      "conceptId": "chem_halogen_displace",
+      "question": [
+        "塩素水を臭化カリウム水溶液に少量加えた。臭素を含む主な酸化生成物はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Br₂",
+      "choices": [
+        [
+          "Br₂"
+        ],
+        [
+          "KBr の結晶"
+        ],
+        [
+          "HBr"
+        ],
+        [
+          "Br⁻"
+        ]
+      ],
+      "explanation": [
+        "【ハロゲンの置換】",
+        {
+          "type": "br"
+        },
+        "単体の酸化力は Cl₂＞Br₂＞I₂ の順である。Cl₂ は Br₂ より電子を受け取りやすく、Br⁻ が電子を渡せる。K⁺ は電荷を補う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Br⁻ の Br は −1 から 0 に上がり、Cl は 0 から −1 に下がる。H⁺ を与えるだけなら Br の酸化数が変わらず、臭素の色を説明できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cl₂＋2Br⁻ → 2Cl⁻＋Br₂。単体が電子を受け取り、ハロゲン化物イオンが電子を渡す。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_reverse",
+      "conceptId": "chem_halogen_reverse",
+      "question": [
+        "臭素水を塩化ナトリウム水溶液に加えた。通常の水溶液で Cl₂ がほとんど遊離しない理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Br₂ は Cl⁻ を十分に酸化できない",
+      "choices": [
+        [
+          "Cl⁻ は既に単体である"
+        ],
+        [
+          "Br₂ は常に還元剤だから"
+        ],
+        [
+          "Na⁺ が Cl⁻ を酸化する"
+        ],
+        [
+          "Br₂ は Cl⁻ を十分に酸化できない"
+        ]
+      ],
+      "explanation": [
+        "【反応の方向】",
+        {
+          "type": "br"
+        },
+        "Cl₂ の方が Br₂ より電子を受け取りやすい。逆に、電子を得た後の Cl⁻ は Br⁻ より電子を手放しにくい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Br₂ にも酸化力はあるが、相手を選ぶ。I⁻ なら酸化できる。両辺の原子と電荷が合う置換式を書けるだけでは、進行方向は決まらない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "自発的に進みやすい向きは Cl₂＋2Br⁻ → 2Cl⁻＋Br₂。設問はこの逆向きである。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_iodide",
+      "conceptId": "chem_halogen_iodide",
+      "question": [
+        "少量の臭素水を過剰の KI 水溶液に加えた。電子を渡す粒子はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "I⁻",
+      "choices": [
+        [
+          "Br₂"
+        ],
+        [
+          "K⁺"
+        ],
+        [
+          "H₂O"
+        ],
+        [
+          "I⁻"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元】",
+        {
+          "type": "br"
+        },
+        "Br₂ は I₂ より強い酸化剤なので I⁻ が還元剤になる。Br は 0 から −1 に下がり、I は −1 から 0 になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "K⁺ は安定な陽イオンで、反応の前後で同じ形を保つ。過剰の I⁻ は生成した I₂ と結び付く役割も担う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Br₂＋2I⁻ → 2Br⁻＋I₂。続いて I₂＋I⁻ ⇄ I₃⁻。後者には外部との電子授受がない。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_ki",
+      "conceptId": "chem_halogen_ki",
+      "question": [
+        "ヨウ素を水に溶かす際、KI を先に溶かしておくと多く溶ける理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "I⁻ が I₂ と結び付き I₃⁻ になる",
+      "choices": [
+        [
+          "I⁻ が I₂ と結び付き I₃⁻ になる"
+        ],
+        [
+          "KI が水を全て除く"
+        ],
+        [
+          "K⁺ が I₂ を金属にする"
+        ],
+        [
+          "I₂ が全て IO₃⁻ になる"
+        ]
+      ],
+      "explanation": [
+        "【溶解と会合平衡】",
+        {
+          "type": "br"
+        },
+        "非極性の I₂ は水に溶けにくい。KI は水中に I⁻ を供給する。I⁻ と溶けた I₂ が結合すると水和される陰イオン I₃⁻ になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "遊離の I₂ が減るため固体からさらに I₂ が溶ける。酸化剤を検出する際と違い、ここでは別の物質に電子を渡すことを要しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "I₂＋I⁻ ⇄ I₃⁻。ヨウ素原子は三つ、全体の電荷は −1 に保たれる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_starch",
+      "conceptId": "chem_halogen_starch",
+      "question": [
+        "ヨウ素滴定でデンプン溶液を用いる直接の目的はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "微量のヨウ素の存在を色で示す",
+      "choices": [
+        [
+          "水素イオンを中和する"
+        ],
+        [
+          "微量のヨウ素の存在を色で示す"
+        ],
+        [
+          "ヨウ素を蒸発させる"
+        ],
+        [
+          "ヨウ素を全て還元する"
+        ]
+      ],
+      "explanation": [
+        "【指示薬】",
+        {
+          "type": "br"
+        },
+        "アミロースのらせんの内側にポリヨウ化物が取り込まれると青色系の呈色が現れる。そのため少量のヨウ素の有無が分かる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "還元して色の原因を消す試薬はチオ硫酸イオンなどである。デンプン自体を電子の供給量を測る試薬として使うわけではない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "ヨウ素が I⁻ まで還元されると、I⁻ だけではこの青色を保てない。色は指示薬の周囲の状態を表す。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Iodometric Determination of Cu in Brass",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Analytical_Chemistry_Labs/Iodometric_Determination_of_Cu_in_Brass"
+      ]
+    },
+    {
+      "id": "chem_halogen_thio",
+      "conceptId": "chem_halogen_thio",
+      "question": [
+        "I₂ をチオ硫酸ナトリウムで滴定した。I₂ が I⁻ になるときのチオ硫酸イオンの半反応式はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "2S₂O₃²⁻ → S₄O₆²⁻＋2e⁻",
+      "choices": [
+        [
+          "I₂＋2e⁻ → 2I⁻"
+        ],
+        [
+          "2S₂O₃²⁻ → S₄O₆²⁻＋2e⁻"
+        ],
+        [
+          "2I⁻ → I₂＋2e⁻"
+        ],
+        [
+          "S₄O₆²⁻＋2e⁻ → 2S₂O₃²⁻"
+        ]
+      ],
+      "explanation": [
+        "【ヨウ素滴定】",
+        {
+          "type": "br"
+        },
+        "I₂ は酸化剤で I が 0 から −1 へ下がる。相手の S₂O₃²⁻ は還元剤として電子を放出し、二つが結合して S₄O₆²⁻ になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "生成物の種類は覚える事項である。電荷が −4 から −2 になるので右に電子二つが必要。逆向きでは双方が電子を受け取る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "I₂＋2S₂O₃²⁻ → 2I⁻＋S₄O₆²⁻。二つの末端の S はそれぞれ −1 → 0。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Iodometric Determination of Cu in Brass",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Analytical_Chemistry_Labs/Iodometric_Determination_of_Cu_in_Brass"
+      ]
+    },
+    {
+      "id": "chem_halogen_endpoint",
+      "conceptId": "chem_halogen_endpoint",
+      "question": [
+        "遊離したヨウ素をチオ硫酸ナトリウム水溶液で滴定する。終点近くでデンプンを入れた場合の終点はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "青色が消え、混ぜても戻らないとき",
+      "choices": [
+        [
+          "青色が消え、混ぜても戻らないとき"
+        ],
+        [
+          "赤色リトマス紙が青くなるとき"
+        ],
+        [
+          "初めて白色沈澱が出たとき"
+        ],
+        [
+          "初めて青色が持続したとき"
+        ]
+      ],
+      "explanation": [
+        "【滴定の向き】",
+        {
+          "type": "br"
+        },
+        "滴下する還元剤がヨウ素を I⁻ に変える。最初にフラスコにあるのがヨウ素なので、滴下するほどデンプンと呈色できるヨウ素が少なくなる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "逆にヨウ素液を還元剤へ滴下する場合は過剰になったヨウ素の青色が残る。どちらを滴下するかで観察が逆になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "I₂＋2e⁻ → 2I⁻。I は 0 → −1。デンプンは着色を示す指示薬で中和点を測っていない。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Iodometric Determination of Cu in Brass",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Analytical_Chemistry_Labs/Iodometric_Determination_of_Cu_in_Brass"
+      ]
+    },
+    {
+      "id": "chem_halogen_indirect",
+      "conceptId": "chem_halogen_indirect",
+      "question": [
+        "酸性の H₂O₂ 水溶液に過剰の KI を加え、生じたヨウ素を滴定する。最初の段階で KI の I⁻ は何として働くか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "還元剤",
+      "choices": [
+        [
+          "酸化剤"
+        ],
+        [
+          "還元剤"
+        ],
+        [
+          "酸塩基指示薬"
+        ],
+        [
+          "乾燥剤"
+        ]
+      ],
+      "explanation": [
+        "【間接滴定】",
+        {
+          "type": "br"
+        },
+        "H₂O₂ は酸化剤として O が −1 から −2 へ下がる。酸は水を作る H⁺ を補う。I⁻ は電子を渡して I₂ になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "デンプンを加えれば色を示すが、KI 自体が色の指示薬なのではない。生成するヨウ素量が、元の酸化剤が受け取った電子の量を反映する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H₂O₂＋2H⁺＋2I⁻ → I₂＋2H₂O。余った I⁻ は I₂ の溶解も助ける。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Iodometric Determination of Cu in Brass",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Analytical_Chemistry_Labs/Iodometric_Determination_of_Cu_in_Brass"
+      ]
+    },
+    {
+      "id": "chem_halogen_so2",
+      "conceptId": "chem_halogen_so2",
+      "question": [
+        "ヨウ素水に SO₂ を通じて褐色が消えた。ヨウ素の変化を説明するものはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "I₂ が電子を受け取り I⁻ になった",
+      "choices": [
+        [
+          "I⁻ が電子を受け取り I₂ になった"
+        ],
+        [
+          "ヨウ素が全てデンプンと結合した"
+        ],
+        [
+          "I₂ が H⁺ を受け取って水になった"
+        ],
+        [
+          "I₂ が電子を受け取り I⁻ になった"
+        ]
+      ],
+      "explanation": [
+        "【還元による脱色】",
+        {
+          "type": "br"
+        },
+        "着色の原因は I₂ や I₃⁻ である。SO₂ は還元剤で、S が＋4から＋6になる際に電子を二つ渡し、I₂ は酸化剤として受け取る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "水に SO₂ が溶けると酸性にもなるが、酸性にするだけで I₂ を I⁻ へ変える電子は得られない。脱色と液性変化を別々に追う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "SO₂＋2H₂O → SO₄²⁻＋4H⁺＋2e⁻。I₂＋2e⁻ → 2I⁻。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Iodometric Determination of Cu in Brass",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Analytical_Chemistry_Labs/Iodometric_Determination_of_Cu_in_Brass"
+      ]
+    },
+    {
+      "id": "chem_halogen_bleach",
+      "conceptId": "chem_halogen_bleach",
+      "question": [
+        "高度さらし粉の主成分と、酸性で Cl⁻ を酸化できるイオンの組合せはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Ca(ClO)₂ と ClO⁻",
+      "choices": [
+        [
+          "CaCl₂ と Cl⁻"
+        ],
+        [
+          "CaCO₃ と CO₃²⁻"
+        ],
+        [
+          "Ca(ClO)₂ と ClO⁻"
+        ],
+        [
+          "Ca(ClO₃)₂ と ClO₃⁻"
+        ]
+      ],
+      "explanation": [
+        "【組成と酸化作用】",
+        {
+          "type": "br"
+        },
+        "高度さらし粉の主成分が次亜塩素酸カルシウムであることは物質の知識である。Ca²⁺ 一つに ClO⁻ が二つ対応する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "次亜塩素酸イオンの Cl は＋1で、Cl⁻ の −1 と共に 0 になれる。CaCl₂ はこの酸化剤を含まず、塩素酸塩は名前も酸素数も異なる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "ClO⁻＋Cl⁻＋2H⁺ → Cl₂＋H₂O。H⁺ は水を作り、Ca²⁺ は電子を受け取らない。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_weak",
+      "conceptId": "chem_halogen_weak",
+      "question": [
+        "塩素水について誤りを含む説明はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "HClO は弱酸であり、色素には強い還元剤として働く",
+      "choices": [
+        [
+          "HClO は弱酸であり、色素には強い還元剤として働く"
+        ],
+        [
+          "HCl は水中でほぼ電離する"
+        ],
+        [
+          "Cl₂ の一部が水と反応する"
+        ],
+        [
+          "HClO は色素を酸化し得る"
+        ]
+      ],
+      "explanation": [
+        "【酸の強さと酸化力】",
+        {
+          "type": "br"
+        },
+        "HClO は H⁺ を渡しにくい弱酸である。一方、Cl が＋1から −1になる反応では電子を受け取る強い酸化剤として作用する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "酸の強弱は H⁺ の移動、酸化力は電子を受け取る傾向で決まる。弱酸という情報から還元剤とは判定できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "HClO ⇄ H⁺＋ClO⁻ と HClO＋H⁺＋2e⁻ → Cl⁻＋H₂O を比べる。前者では Cl は＋1を保つ。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_alkali",
+      "conceptId": "chem_halogen_alkali",
+      "question": [
+        "冷たい希 NaOH 水溶液に少量の Cl₂ が吸収された。生じる二つの塩はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "NaCl と NaClO",
+      "choices": [
+        [
+          "NaCl と Na₂SO₄"
+        ],
+        [
+          "NaClO と NaClO₄"
+        ],
+        [
+          "NaCl と NaClO"
+        ],
+        [
+          "NaCl と NaClO₃"
+        ]
+      ],
+      "explanation": [
+        "【不均化と中和】",
+        {
+          "type": "br"
+        },
+        "Cl₂ と水から生じる HCl と HClO は共に酸である。OH⁻ が H⁺ を受け取ると Cl⁻ と ClO⁻ が残り、Na⁺ が対イオンになる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Cl は 0 から −1 と＋1に分かれる。高温の濃いアルカリで塩素酸塩が生じる場合と、冷たい希薄な場合を区別する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cl₂＋2OH⁻ → Cl⁻＋ClO⁻＋H₂O。OH⁻ は塩基で、電子は Cl 同士で移る。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_bracid",
+      "conceptId": "chem_halogen_bracid",
+      "question": [
+        "固体の臭化物に濃硫酸が作用し、臭素の色が現れた。HBr の遊離だけでは説明できないのはなぜか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Br の酸化数が −1 から 0 に上がったから",
+      "choices": [
+        [
+          "硫酸に酸性がないから"
+        ],
+        [
+          "HBr は臭素原子を含まないから"
+        ],
+        [
+          "Br の酸化数が −1 から 0 に上がったから"
+        ],
+        [
+          "HBr の Br は＋1だから"
+        ]
+      ],
+      "explanation": [
+        "【酸の二つの働き】",
+        {
+          "type": "br"
+        },
+        "まず難揮発性の酸が Br⁻ に H⁺ を与え得る。生じた HBr には還元力があり、濃硫酸が酸化剤としても反応する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "H⁺ が移動するだけなら Br は −1 のままである。Br₂ の生成には電子の受け手が必要で、濃硫酸の S は＋6から＋4に下がる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2HBr＋H₂SO₄ → Br₂＋SO₂＋2H₂O。Cl⁻ より Br⁻ の方が電子を渡しやすい。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_light",
+      "conceptId": "chem_halogen_light",
+      "question": [
+        "AgCl の白色沈澱が光で黒ずんだ。色の変化を説明する粒子はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "微細な銀単体",
+      "choices": [
+        [
+          "白色の AgCl がさらに増えたもの"
+        ],
+        [
+          "微細な銀単体"
+        ],
+        [
+          "無色の Cl⁻"
+        ],
+        [
+          "銀のアンミン錯イオン"
+        ]
+      ],
+      "explanation": [
+        "【光分解】",
+        {
+          "type": "br"
+        },
+        "光が変化を引き起こし、Ag⁺ が電子を受け取って Ag になる。微細な銀が光を吸収するため沈澱が暗く見える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "アンモニア水を加えた場合の錯形成なら銀は＋1のまま溶ける。今回は配位子を追加しておらず、光による還元を考える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "高校化学での総括式は 2AgCl → 2Ag＋Cl₂。Ag は＋1 → 0、Cl は −1 → 0。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【金属イオンの表】",
+        {
+          "type": "br"
+        },
+        "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+          "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+        },
+        {
+          "type": "br"
+        },
+        "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_starchpaper",
+      "conceptId": "chem_halogen_starchpaper",
+      "question": [
+        "湿らせたヨウ化カリウムデンプン紙が青色になった。これだけで気体を Cl₂ と断定できるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "断定できない。O₃ でも I⁻ を酸化できる",
+      "choices": [
+        [
+          "断定できない。全ての酸が必ず青くする"
+        ],
+        [
+          "断定できる。Cl₂ 自体が青い"
+        ],
+        [
+          "断定できない。O₃ でも I⁻ を酸化できる"
+        ],
+        [
+          "断定できる。I⁻ は塩素だけと反応する"
+        ]
+      ],
+      "explanation": [
+        "【酸化剤の検出】",
+        {
+          "type": "br"
+        },
+        "KI の I⁻ は還元剤で、酸化剤に電子を渡してヨウ素を生じる。デンプンが生成したヨウ素を青色で示す。水はイオンが動く場となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "反応は酸化力の検出である。Cl₂ と O₃ はどちらも電子を受け取れるので陽性になる。H⁺ を供給するだけの酸には同じ結果を期待できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cl₂＋2I⁻ → 2Cl⁻＋I₂。O₃＋2I⁻＋H₂O → O₂＋I₂＋2OH⁻。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_halogen_fluorine",
+      "conceptId": "chem_halogen_fluorine",
+      "question": [
+        "フッ素 F₂ が水と反応して HF と O₂ が生じる。水の役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "還元剤",
+      "choices": [
+        [
+          "変化しない溶媒"
+        ],
+        [
+          "酸化剤"
+        ],
+        [
+          "触媒"
+        ],
+        [
+          "還元剤"
+        ]
+      ],
+      "explanation": [
+        "【水の酸化】",
+        {
+          "type": "br"
+        },
+        "F₂ は非常に強い酸化剤で F は 0 から −1 になる。水の O は −2 から単体の 0 に上がり、電子を渡している。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Cl₂ と水から HCl と HClO が生じる場合は塩素自身が二つの酸化数に分かれる。F は化合物中で正の酸化数をとらず、同様の不均化を想定できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2F₂＋2H₂O → 4HF＋O₂。O 二つが放出した四電子を F 四つが受け取る。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_halogen",
+      "label": "化学　ハロゲンとヨウ素滴定",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

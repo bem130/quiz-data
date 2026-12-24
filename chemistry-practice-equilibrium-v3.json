@@ -1,0 +1,870 @@
+{
+  "version": 3,
+  "title": "化学　平衡の移動と滴定操作",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_equilibrium_znrise",
+      "conceptId": "chem_equilibrium_znrise",
+      "question": [
+        "Zn(OH)₂ の固体が十分に残る飽和溶液で、温度一定のまま OH⁻ の濃度を上げた。遊離 Zn²⁺ と [Zn(OH)₄]²⁻ の濃度は順にどうなるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "減る、増える",
+      "choices": [
+        [
+          "ともに減る"
+        ],
+        [
+          "増える、減る"
+        ],
+        [
+          "減る、増える"
+        ],
+        [
+          "ともに一定"
+        ]
+      ],
+      "explanation": [
+        "【二つの平衡】",
+        {
+          "type": "br"
+        },
+        "OH⁻ は難溶性水酸化物の構成イオンであると同時に、亜鉛に配位する粒子である。固体が残るため [Zn²⁺][OH⁻]² は一定で、遊離 Zn²⁺ は減る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "一方、固体が OH⁻ をさらに二つ受け取る反応では OH⁻ の増加で錯イオンが増える。金属の全溶存量と遊離イオン濃度は区別する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Zn(OH)₂(s)＋2OH⁻ ⇄ [Zn(OH)₄]²⁻。一定温度で [錯イオン]/[OH⁻]² は固体共存中に一定。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【金属イオンの表】",
+        {
+          "type": "br"
+        },
+        "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+          "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+        },
+        {
+          "type": "br"
+        },
+        "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Equilibria of Other Reaction Classes",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/15-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_pbstep",
+      "conceptId": "chem_equilibrium_pbstep",
+      "question": [
+        "難溶性の PbI₂ があり、他の錯形成を無視する。水中に I⁻ を少量追加して平衡に達したとき、遊離 Pb²⁺ の濃度はどうなるか。体積変化は無視する。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "下がる",
+      "choices": [
+        [
+          "厳密にゼロになる"
+        ],
+        [
+          "変わらない"
+        ],
+        [
+          "上がる"
+        ],
+        [
+          "下がる"
+        ]
+      ],
+      "explanation": [
+        "【溶解平衡の移動】",
+        {
+          "type": "br"
+        },
+        "I⁻ は既に固体を構成する共通イオンである。添加直後には [Pb²⁺][I⁻]² が一定温度の溶解度積より大きくなり、固体を増やす向きへ進む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "平衡で積が元の値に戻っても各濃度が元に戻るとは限らない。I⁻ は元より多く、Pb²⁺ は少なくなる。固体と平衡にあるため完全なゼロではない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "PbI₂(s) ⇄ Pb²⁺＋2I⁻。濃厚なヨウ化物溶液で錯形成が著しい場合はこの議論の前提が変わる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【金属イオンの表】",
+        {
+          "type": "br"
+        },
+        "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+          "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+        },
+        {
+          "type": "br"
+        },
+        "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Equilibria of Other Reaction Classes",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/15-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_dissociation",
+      "conceptId": "chem_equilibrium_dissociation",
+      "question": [
+        "純粋な N₂O₄ の一部が N₂O₄ ⇄ 2NO₂ に従って解離した。NO₂ の分圧を求めるとき、全圧に掛ける量は何か。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "生成した NO₂ の物質量を平衡時の全物質量で割った値",
+      "choices": [
+        [
+          "平衡時の NO₂ と N₂O₄ の物質量の比（NO₂／N₂O₄）"
+        ],
+        [
+          "初めの N₂O₄ のうち解離した割合"
+        ],
+        [
+          "生成した NO₂ の物質量を平衡時の全物質量で割った値"
+        ],
+        [
+          "生成した NO₂ の物質量を初めの N₂O₄ の物質量で割った値"
+        ]
+      ],
+      "explanation": [
+        "【圧平衡と解離度】",
+        {
+          "type": "br"
+        },
+        "理想気体の分圧は、いま存在する気体分子のうち注目する分子が占める割合で決まる。解離度は初めの N₂O₄ を基準とする別の割合である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "N₂O₄ が一つ減るたびに NO₂ が二つ生じ、分子総数は一つ増える。従って全体の分母を初めの値に固定できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "p(NO₂)＝全圧×n(NO₂)／{n(NO₂)＋n(N₂O₄)}。右辺の物質量は両方とも平衡時の値である。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 13",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/13-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_argon",
+      "conceptId": "chem_equilibrium_argon",
+      "question": [
+        "N₂O₄(g) ⇄ 2NO₂(g) の平衡に一定温度で Ar を加える。定容と定圧の場合を比較せよ。全て理想気体とする。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "定容では移動せず、定圧では右へ",
+      "choices": [
+        [
+          "両方とも左へ"
+        ],
+        [
+          "定容では移動せず、定圧では右へ"
+        ],
+        [
+          "両方とも右へ"
+        ],
+        [
+          "定容では左へ、定圧では移動しない"
+        ]
+      ],
+      "explanation": [
+        "【不活性気体と平衡】",
+        {
+          "type": "br"
+        },
+        "Ar は反応せず、平衡定数にも入らない。定容では反応物の分圧がどちらも変わらない。定圧では体積が増え、両方の分圧が同じ比で低下する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "反応商の分子には分圧が二つ、分母には一つある。定圧で希釈すると分子の低下が大きく、反応商が平衡定数を下回るため右へ進む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Q＝p(NO₂)²／p(N₂O₄)。両分圧が元の r 倍になると Q も r 倍になる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 13",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/13-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_condense",
+      "conceptId": "chem_equilibrium_condense",
+      "question": [
+        "N₂O₄(g) ⇄ 2NO₂(g) が平衡にある。一定温度で圧縮し、純粋な液体 N₂O₄ が生じ始めた。NO₂ が凝縮も溶解もしないとき、この瞬間の全圧は N₂O₄ の飽和蒸気圧と比べてどうか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "NO₂ の分圧だけ大きい",
+      "choices": [
+        [
+          "NO₂ の分圧だけ小さい"
+        ],
+        [
+          "二つの気体の分圧の差に等しい"
+        ],
+        [
+          "ちょうど等しい"
+        ],
+        [
+          "NO₂ の分圧だけ大きい"
+        ]
+      ],
+      "explanation": [
+        "【化学平衡と凝縮】",
+        {
+          "type": "br"
+        },
+        "液体 N₂O₄ と釣り合うのは気体 N₂O₄ である。従って凝縮開始を決めるのは N₂O₄ の分圧である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "同時に解離平衡も成立する。NO₂ は気相に残り、容器の壁に衝突して圧力を及ぼす。気体を理想気体とみなすと、その寄与を加える必要がある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "全圧＝N₂O₄ の飽和蒸気圧＋p(NO₂)。このとき p(NO₂)²／p(N₂O₄)＝Kₚ。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 13",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/13-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_common",
+      "conceptId": "chem_equilibrium_common",
+      "question": [
+        "AgCl の固体とその飽和水溶液がある。温度一定で、体積変化を無視できる程度に少量の NaCl を追加した。錯形成を無視すると [Ag⁺] はどうなるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "下がる",
+      "choices": [
+        [
+          "変わらない"
+        ],
+        [
+          "上がる"
+        ],
+        [
+          "下がる"
+        ],
+        [
+          "必ずゼロになる"
+        ]
+      ],
+      "explanation": [
+        "【共通イオン効果】",
+        {
+          "type": "br"
+        },
+        "NaCl が供給する Cl⁻ は AgCl の構成イオンでもある。Na⁺ はこの平衡に直接参加しない。Cl⁻ が増えた直後のイオン積は溶解度積を超える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "AgCl がさらに沈澱し、Ag⁺ が減る。一定温度で一定に保たれるのは二つの濃度の積であり、各濃度は変化できる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "AgCl(固) ⇄ Ag⁺＋Cl⁻。固体が共存する平衡で [Ag⁺]＝Kₛₚ／[Cl⁻]。Kₛₚ が正なので残る Ag⁺ も正である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【金属イオンの表】",
+        {
+          "type": "br"
+        },
+        "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+          "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+        },
+        {
+          "type": "br"
+        },
+        "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Equilibria of Other Reaction Classes",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/15-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_acetate",
+      "conceptId": "chem_equilibrium_acetate",
+      "question": [
+        "25 ℃で酢酸水溶液を NaOH 水溶液で滴定する。通常の濃度で当量点の液性を決めるのはどの反応か。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "酢酸イオンが水から H⁺ を受け取る",
+      "choices": [
+        [
+          "酢酸イオンが水に H⁺ を渡す"
+        ],
+        [
+          "酢酸イオンが水から H⁺ を受け取る"
+        ],
+        [
+          "Na⁺ が水から H⁺ を受け取る"
+        ],
+        [
+          "過剰な NaOH が電離する"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と加水分解】",
+        {
+          "type": "br"
+        },
+        "当量点では、酸の酢酸と塩基の OH⁻ がちょうど過不足なく反応している。残った酢酸イオンは弱酸の共役塩基なので、水を酸として H⁺ を受け取る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Na⁺ の加水分解は無視できる。過剰な滴定液がなくても OH⁻ が生じるので、当量点は塩基性である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CH₃COOH＋OH⁻ → CH₃COO⁻＋H₂O。続いて CH₃COO⁻＋H₂O ⇄ CH₃COOH＋OH⁻。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 14",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/14-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_indicator",
+      "conceptId": "chem_equilibrium_indicator",
+      "question": [
+        "アンモニア水を塩酸で滴定する。滴定曲線で pH が急変する範囲はおよそ 7 から 4 である。変色域がこの範囲に収まる指示薬はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "メチルレッド（4.4〜6.2）",
+      "choices": [
+        [
+          "メチルレッド（4.4〜6.2）"
+        ],
+        [
+          "アリザリンイエローR（10.1〜12.0）"
+        ],
+        [
+          "フェノールフタレイン（8.2〜10.0）"
+        ],
+        [
+          "チモールブルーの酸性側（1.2〜2.8）"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と指示薬】",
+        {
+          "type": "br"
+        },
+        "塩酸が H⁺ を供給し、塩基 NH₃ が受け取る。当量点に残る NH₄⁺ は水に H⁺ を渡せるので液は酸性となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "指示薬は酸型と塩基型で色が異なる。わずかな滴下で変色域を通過すれば、終点の体積が当量点に近くなる。塩基性側の指示薬では早過ぎる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "NH₃＋H₃O⁺ → NH₄⁺＋H₂O。生成した NH₄⁺ の一部は逆向きに反応し、H₃O⁺ を生じる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 14",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/14-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_halfway",
+      "conceptId": "chem_equilibrium_halfway",
+      "question": [
+        "酢酸水溶液を NaOH 水溶液で滴定し、当量点までに必要な体積の半分を加えた。酸の電離による物質量の変化が小さいとき、どの関係が成り立つか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "[H⁺] は酢酸の Kₐ にほぼ等しい",
+      "choices": [
+        [
+          "[H⁺] は酢酸の Kₐ にほぼ等しい"
+        ],
+        [
+          "酢酸の分子がほぼ全て消失する"
+        ],
+        [
+          "加えた OH⁻ のほぼ全量が残る"
+        ],
+        [
+          "[H⁺] と [OH⁻] が必ず等しい"
+        ]
+      ],
+      "explanation": [
+        "【緩衝液】",
+        {
+          "type": "br"
+        },
+        "強塩基由来の OH⁻ は酸である酢酸から H⁺ を奪い、酢酸イオンをつくる。半分を中和したので、残る酢酸分子と生じた酢酸イオンはほぼ等量である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "二つは同じ溶液中にあるので、濃度の比もほぼ1になる。半分まで滴定したことは中性を意味しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Kₐ＝[H⁺][CH₃COO⁻]／[CH₃COOH]。右辺の酢酸イオンと酢酸の濃度がほぼ相殺される。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 14",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/14-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_rinse",
+      "conceptId": "chem_equilibrium_rinse",
+      "question": [
+        "濃度未知の塩酸をホールピペットで量り取り、濃度既知の NaOH 水溶液で滴定する。ピペットの内壁に純水が残り、塩酸で共洗いしなかった。求めた元の塩酸の濃度はどうなるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "実際より小さい",
+      "choices": [
+        [
+          "当量点が存在しなくなる"
+        ],
+        [
+          "必ず一致する"
+        ],
+        [
+          "実際より大きい"
+        ],
+        [
+          "実際より小さい"
+        ]
+      ],
+      "explanation": [
+        "【中和滴定と共洗い】",
+        {
+          "type": "br"
+        },
+        "ホールピペットの標線は溶液の体積を決める。標線までの液の一部が残った水なら、採取した塩酸中の H⁺ の物質量は本来より少ない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "OH⁻ は H⁺ と等しい物質量だけ消費されるため、滴定量も少なくなる。それを本来の採取体積で割ると濃度を過小評価する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H⁺＋OH⁻ → H₂O。採取し終えた後で三角フラスコに純水を足す場合は H⁺ の物質量が変わらない。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 14",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/14-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_burette",
+      "conceptId": "chem_equilibrium_burette",
+      "question": [
+        "標準 NaOH 水溶液を入れたビュレットの先端に気泡が残っていた。初めの目盛を読んだ後に気泡が抜け、終点では先端まで液が満ちた。塩酸を滴定して求めた塩酸濃度はどうなるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "実際より大きい",
+      "choices": [
+        [
+          "実際より大きい"
+        ],
+        [
+          "酸と塩基の反応比が逆転する"
+        ],
+        [
+          "気泡の体積が相殺されて一致する"
+        ],
+        [
+          "実際より小さい"
+        ]
+      ],
+      "explanation": [
+        "【滴定の測定誤差】",
+        {
+          "type": "br"
+        },
+        "NaOH 水溶液の一部は先端の空間を満たし、フラスコに届かない。その分もビュレットの目盛の差に含まれる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "目盛から読んだ液量は実際に H⁺ と反応した液量より多い。この全部が中和したと考えると、塩酸の物質量を過大評価する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H₃O⁺＋OH⁻ → 2H₂O。目盛の差＝滴下した体積＋気泡が占めていた体積。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 14",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/14-introduction"
+      ]
+    },
+    {
+      "id": "chem_equilibrium_acidchoice",
+      "conceptId": "chem_equilibrium_acidchoice",
+      "question": [
+        "Fe²⁺ を過マンガン酸カリウムで酸化還元滴定する。十分な酸性を保ちつつ副反応を避けるため、通常どの試薬を用いるか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "希硫酸",
+      "choices": [
+        [
+          "水酸化ナトリウム水溶液"
+        ],
+        [
+          "希硫酸"
+        ],
+        [
+          "濃硝酸"
+        ],
+        [
+          "濃塩酸"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応と液性】",
+        {
+          "type": "br"
+        },
+        "希硫酸は H⁺ の供給源であり、この条件で硫酸イオンは電子の授受にほぼ参加しない。酸化剤は MnO₄⁻、還元剤は Fe²⁺ である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "濃塩酸では Cl⁻ も酸化され得る。濃硝酸は Fe²⁺ を先に酸化し得る。NaOH は H⁺ を消費し、鉄の水酸化物も生じ得る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "MnO₄⁻＋8H⁺＋5e⁻ → Mn²⁺＋4H₂O。Mn は＋7から＋2に変わる。Fe²⁺ → Fe³⁺＋e⁻ を5倍すれば電子が消える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【金属イオンの表】",
+        {
+          "type": "br"
+        },
+        "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+          "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+        },
+        {
+          "type": "br"
+        },
+        "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 14",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/14-introduction"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_equilibrium",
+      "label": "化学　平衡の移動と滴定操作",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

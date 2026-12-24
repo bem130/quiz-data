@@ -1,0 +1,1033 @@
+{
+  "version": 3,
+  "title": "化学　酸化剤と還元剤の選択",
+  "description": "全16問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_redox_peroxidefe",
+      "conceptId": "chem_redox_peroxidefe",
+      "question": [
+        "酸性の Fe²⁺ 水溶液に H₂O₂ を加え、Fe³⁺ が生じた。総括反応での H₂O₂ の役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "酸化剤として水になる",
+      "choices": [
+        [
+          "塩基として鉄を沈澱させる"
+        ],
+        [
+          "還元剤として酸素になる"
+        ],
+        [
+          "酸化剤として水になる"
+        ],
+        [
+          "触媒として全量が残る"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元】",
+        {
+          "type": "br"
+        },
+        "Fe²⁺ は電子を一つ渡して Fe³⁺ になる還元剤である。相手は電子を受け取る必要があり、過酸化水素の O は −1 から水の −2 へ移る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "O₂ ができる向きは O が 0 となり電子を放出する。これでは鉄の放出した電子を受け取れない。酸は水を作る H⁺ を供給する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H₂O₂＋2H⁺＋2e⁻ → 2H₂O。Fe²⁺ → Fe³⁺＋e⁻ を二つ合わせる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_peroxidemn",
+      "conceptId": "chem_redox_peroxidemn",
+      "question": [
+        "硫酸酸性の KMnO₄ 水溶液に H₂O₂ を加えた。紫色が消える際に気泡を生じる半反応式はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "H₂O₂ → O₂＋2H⁺＋2e⁻",
+      "choices": [
+        [
+          "2H⁺＋2e⁻ → H₂"
+        ],
+        [
+          "H₂O₂ → O₂＋2H⁺＋2e⁻"
+        ],
+        [
+          "O₂＋4H⁺＋4e⁻ → 2H₂O"
+        ],
+        [
+          "H₂O₂＋2H⁺＋2e⁻ → 2H₂O"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元】",
+        {
+          "type": "br"
+        },
+        "酸性で強い酸化剤 MnO₄⁻ は Mn²⁺ となり、Mn は＋7から＋2に下がる。H₂O₂ は電子を供給する還元剤になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "H₂O₂ の O は −1。電子を渡して 0 になれば O₂ ができる。水になる向きも H₂ を生じる向きも電子を消費してしまう。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "MnO₄⁻＋8H⁺＋5e⁻ → Mn²⁺＋4H₂O。こちらを2倍、酸素発生側を5倍すると電子が消える。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_cat",
+      "conceptId": "chem_redox_cat",
+      "question": [
+        "H₂O₂ 水溶液に MnO₂ を少量加えて O₂ を得る反応で、MnO₂ が触媒である根拠はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "反応を速め、反応の前後で正味消費されない",
+      "choices": [
+        [
+          "反応を速め、反応の前後で正味消費されない"
+        ],
+        [
+          "気体が出る"
+        ],
+        [
+          "黒色である"
+        ],
+        [
+          "全て Mn²⁺ になって溶ける"
+        ]
+      ],
+      "explanation": [
+        "【触媒と不均化】",
+        {
+          "type": "br"
+        },
+        "H₂O₂ の O は −1 で、水の −2 と酸素の 0 に分かれる。H₂O₂ 同士で酸化剤と還元剤を担えるため、外部からの電子供給は要らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "MnO₂ は別の反応経路を与えて速める。濃塩酸との反応では Mn が＋4から＋2へ変わって消費されるので、同じ物質でも役割が異なる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2H₂O₂ → 2H₂O＋O₂。触媒は反応途中に関与しても総括式では相殺される。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_hcl",
+      "conceptId": "chem_redox_hcl",
+      "question": [
+        "MnO₂ に濃塩酸を加えて加熱すると Cl₂ が出る。塩酸が供給する二つの粒子の役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "H⁺ は酸性条件を作り、Cl⁻ は還元剤",
+      "choices": [
+        [
+          "H⁺ は酸性条件を作り、Cl⁻ は還元剤"
+        ],
+        [
+          "Cl⁻ は乾燥剤、H⁺ は触媒"
+        ],
+        [
+          "両方とも傍観イオン"
+        ],
+        [
+          "H⁺ は還元剤、Cl⁻ は酸化剤"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元と酸の役割】",
+        {
+          "type": "br"
+        },
+        "MnO₂ は酸化剤で Mn が＋4から＋2になる。固体中の O を水にする H⁺ と、Mn に渡す電子が必要になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Cl⁻ は −1 から 0 となって電子を出す。酸性にするだけでは塩素の供給源がない。H⁺ も水になるため正味で消費される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "MnO₂＋4H⁺＋2e⁻ → Mn²⁺＋2H₂O と 2Cl⁻ → Cl₂＋2e⁻ を加える。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_hot",
+      "conceptId": "chem_redox_hot",
+      "question": [
+        "銅を熱濃硫酸に溶かしたとき、銅から電子を受け取る元素はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "硫酸中の S",
+      "choices": [
+        [
+          "別の銅原子"
+        ],
+        [
+          "硫酸中の H"
+        ],
+        [
+          "水中の O"
+        ],
+        [
+          "硫酸中の S"
+        ]
+      ],
+      "explanation": [
+        "【酸化性の酸】",
+        {
+          "type": "br"
+        },
+        "Cu は還元剤として 0 → ＋2 となる。加熱した濃硫酸は酸化剤として働き、一部の S が＋6から SO₂ の＋4に変わる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "H⁺ だけを相手にする希硫酸では、水素よりイオン化傾向の小さい Cu は通常溶けない。濃度と温度で有効な電子の受け手が変わる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cu＋2H₂SO₄ → CuSO₄＋SO₂＋2H₂O。もう一方の S は硫酸塩に残り＋6を保つ。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_so2",
+      "conceptId": "chem_redox_so2",
+      "question": [
+        "SO₂ が H₂S と反応して S を生じる場合と、ヨウ素水を脱色する場合の SO₂ の役割を順に選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "酸化剤、還元剤",
+      "choices": [
+        [
+          "ともに酸化剤"
+        ],
+        [
+          "ともに還元剤"
+        ],
+        [
+          "酸化剤、還元剤"
+        ],
+        [
+          "還元剤、酸化剤"
+        ]
+      ],
+      "explanation": [
+        "【中間の酸化数】",
+        {
+          "type": "br"
+        },
+        "SO₂ の S は＋4で上下に変化できる。H₂S の S は −2 から 0 へ電子を出すため、SO₂ はその電子を受け取り 0 になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "一方 I₂ は電子を受け取り I⁻ になる。そこで SO₂ が電子を渡し、S が＋6になる。脱色という観察は I₂ の消費に対応する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "SO₂＋2H₂S → 3S＋2H₂O。SO₂＋I₂＋2H₂O → SO₄²⁻＋2I⁻＋4H⁺。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_oxalate",
+      "conceptId": "chem_redox_oxalate",
+      "question": [
+        "酸性でシュウ酸が過マンガン酸イオンと反応し CO₂ になった。H₂ が同時に発生するという予想の問題点はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "炭素が放出した電子は MnO₄⁻ の還元に使われる",
+      "choices": [
+        [
+          "シュウ酸には H がない"
+        ],
+        [
+          "炭素が放出した電子は MnO₄⁻ の還元に使われる"
+        ],
+        [
+          "CO₂ の炭素が還元されている"
+        ],
+        [
+          "MnO₄⁻ は電子を渡す"
+        ]
+      ],
+      "explanation": [
+        "【半反応式の構成】",
+        {
+          "type": "br"
+        },
+        "シュウ酸は還元剤で、C は＋3から＋4になる。二つの C が電子を一つずつ渡す。酸性条件では残った H を H⁺ として書く。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "H₂ まで生じる式では H⁺ がその二電子を使ってしまい、酸化剤 MnO₄⁻ を還元する電子が残らない。原子数が合うだけでは足りない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H₂C₂O₄ → 2CO₂＋2H⁺＋2e⁻。右辺の正負の電荷が打ち消し合う。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_ratio",
+      "conceptId": "chem_redox_ratio",
+      "question": [
+        "酸性で MnO₄⁻ は一つ当たり電子を五つ受け取り、シュウ酸は一分子当たり二つ渡す。総括式で係数をそろえる基準はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "放出電子数と受取電子数を等しくする",
+      "choices": [
+        [
+          "放出電子数と受取電子数を等しくする"
+        ],
+        [
+          "二つの反応物を同じ係数にする"
+        ],
+        [
+          "酸素を全て O₂ として除く"
+        ],
+        [
+          "電荷を両辺とも必ずゼロにする"
+        ]
+      ],
+      "explanation": [
+        "【電子の保存】",
+        {
+          "type": "br"
+        },
+        "酸化剤 MnO₄⁻ で Mn は＋7から＋2に下がり、還元剤シュウ酸で C は＋3から＋4に上がる。電子は一方から他方へ移る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "同じ数の粒子を組にすると授受が合わない。イオン反応式では両辺の電荷は等しければよく、ゼロでなくてもよい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2MnO₄⁻＋5H₂C₂O₄＋6H⁺ → 2Mn²⁺＋10CO₂＋8H₂O。両辺の電荷は＋4。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_acidchoice",
+      "conceptId": "chem_redox_acidchoice",
+      "question": [
+        "過マンガン酸カリウム滴定で、酸性にするために通常は希硫酸を選び塩酸を避ける理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Cl⁻ も酸化されて滴定液を消費し得る",
+      "choices": [
+        [
+          "硫酸イオンが強い還元剤だから"
+        ],
+        [
+          "塩酸は H⁺ を供給できないから"
+        ],
+        [
+          "Cl⁻ も酸化されて滴定液を消費し得る"
+        ],
+        [
+          "塩酸が弱酸だから"
+        ]
+      ],
+      "explanation": [
+        "【滴定の選択性】",
+        {
+          "type": "br"
+        },
+        "酸性で MnO₄⁻ が Mn²⁺ になるには H⁺ が必要である。希硫酸は酸としてそれを補い、硫酸イオンの S は既に＋6でさらに酸化されにくい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "塩酸でも H⁺ は供給できるが、Cl⁻ が還元剤として働く副反応が起こり得る。目的物以外にも滴定液が使われると過大評価につながる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "副反応の酸化側は 2Cl⁻ → Cl₂＋2e⁻。Cl の −1 → 0 が余分な電子源になる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_neutral",
+      "conceptId": "chem_redox_neutral",
+      "question": [
+        "中性付近で MnO₄⁻ を還元したとき褐色の固体が現れた。酸性の場合との違いを表す式はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "MnO₄⁻＋2H₂O＋3e⁻ → MnO₂＋4OH⁻",
+      "choices": [
+        [
+          "Mn²⁺＋2e⁻ → Mn"
+        ],
+        [
+          "MnO₄⁻＋8H⁺＋5e⁻ → Mn²⁺＋4H₂O"
+        ],
+        [
+          "MnO₄⁻＋e⁻ → MnO₄²⁻"
+        ],
+        [
+          "MnO₄⁻＋2H₂O＋3e⁻ → MnO₂＋4OH⁻"
+        ]
+      ],
+      "explanation": [
+        "【液性と還元生成物】",
+        {
+          "type": "br"
+        },
+        "MnO₄⁻ は酸化剤で電子を受け取る。中性付近で得やすい褐色固体が MnO₂ であることを手掛かりにする。Mn は＋7から＋4になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "十分な酸性で生じる Mn²⁺ は溶液中に残る。強塩基性での一電子還元による MnO₄²⁻ は緑色のイオンで、固体という観察に合わない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "三電子を左に加え、水と OH⁻ で O と H を合わせる。左の電荷は −1−3、右は −4。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_cr",
+      "conceptId": "chem_redox_cr",
+      "question": [
+        "黄色の CrO₄²⁻ が酸性化で橙色になり、次に還元剤で Cr³⁺ になった。電子移動を伴う段階はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "後半のみ",
+      "choices": [
+        [
+          "後半のみ"
+        ],
+        [
+          "前半のみ"
+        ],
+        [
+          "どちらも伴わない"
+        ],
+        [
+          "両方"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基平衡と還元】",
+        {
+          "type": "br"
+        },
+        "前半は酸の H⁺ をクロム酸イオンが受け取り、脱水を伴って二クロム酸イオンになる。Cr は両方とも＋6である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "後半では Cr が＋6から＋3になり、Cr が二つあるので六電子を受け取る。色が変わる現象だけでは電子移動を判定できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2CrO₄²⁻＋2H⁺ ⇄ Cr₂O₇²⁻＋H₂O。Cr₂O₇²⁻＋14H⁺＋6e⁻ → 2Cr³⁺＋7H₂O。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_ethanol",
+      "conceptId": "chem_redox_ethanol",
+      "question": [
+        "硫酸酸性の二クロム酸カリウムでエタノールを酢酸まで酸化した。硫酸の主な役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Cr₂O₇²⁻ の還元に必要な H⁺ を補う",
+      "choices": [
+        [
+          "硫酸の S が全て SO₂ になる"
+        ],
+        [
+          "エタノールに電子を渡す"
+        ],
+        [
+          "Cr₂O₇²⁻ の還元に必要な H⁺ を補う"
+        ],
+        [
+          "酢酸を中和する"
+        ]
+      ],
+      "explanation": [
+        "【酸性条件と酸化剤】",
+        {
+          "type": "br"
+        },
+        "酸化剤は Cr₂O₇²⁻ で Cr は＋6から＋3になる。還元剤はエタノールで、OH の付いた C は −1から＋3になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "エタノールの酸化でも H⁺ は出るが、Cr₂O₇²⁻ が Cr³⁺ に還元され、その O が水になるときに必要な量を満たさない。希硫酸はこの差を補い、S は＋6にとどまる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "C₂H₅OH＋H₂O → CH₃COOH＋4H⁺＋4e⁻。Cr₂O₇²⁻ の還元では六電子と H⁺ 十四個を消費する。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_oxygen",
+      "conceptId": "chem_redox_oxygen",
+      "question": [
+        "湿った空気中で緑白色の Fe(OH)₂ が赤褐色に変わるとき、酸素の働きはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "電子を受け取る酸化剤",
+      "choices": [
+        [
+          "H⁺ を放出する酸"
+        ],
+        [
+          "電子を受け取る酸化剤"
+        ],
+        [
+          "電子を渡す還元剤"
+        ],
+        [
+          "Fe²⁺ を沈澱させるだけの陰イオン"
+        ]
+      ],
+      "explanation": [
+        "【空気酸化】",
+        {
+          "type": "br"
+        },
+        "最初の OH⁻ は Fe²⁺ と結び付いて水酸化物を作る。放置後は空気の O₂ が電子を受け取り、鉄が＋2から＋3になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "OH⁻ を結び付けるだけでは鉄の価数を上げられない。水と酸素を含む系で O₂ の O は 0 から −2 に下がる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "高校化学での代表式は 4Fe(OH)₂＋O₂＋2H₂O → 4Fe(OH)₃。鉄四つが計四電子を渡す。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_nitrate",
+      "conceptId": "chem_redox_nitrate",
+      "question": [
+        "銅と濃硝酸の反応で Cu(NO₃)₂ と NO₂ ができた。硝酸イオンについて正しい記述はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "一部は還元され、一部は銅イオンの対イオンとして残る",
+      "choices": [
+        [
+          "全てが NO₂ になる"
+        ],
+        [
+          "全てが電子を渡す"
+        ],
+        [
+          "全てが触媒として回収される"
+        ],
+        [
+          "一部は還元され、一部は銅イオンの対イオンとして残る"
+        ]
+      ],
+      "explanation": [
+        "【反応する粒子と傍観イオン】",
+        {
+          "type": "br"
+        },
+        "銅は電子を二つ放出する。NO₃⁻ の N は＋5で、NO₂ の＋4になるとき一つずつ受け取る。H⁺ は水ができる際に使われる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "残った Cu²⁺ の正電荷を補う NO₃⁻ も必要である。その N は＋5のままであり、同じ試薬に由来する全粒子が同じ反応をするわけではない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cu＋4HNO₃ → Cu(NO₃)₂＋2NO₂＋2H₂O。硝酸イオンのうち二つずつが異なる役割を担う。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_gascheck",
+      "conceptId": "chem_redox_gascheck",
+      "question": [
+        "H₂O₂ から O₂ が出た。これだけで「相手の試薬が酸化剤として消費された」といえるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "いえない。H₂O₂ 同士の不均化でも発生する",
+      "choices": [
+        [
+          "いえる。H₂O₂ は常に酸化剤だ"
+        ],
+        [
+          "いえない。H₂O₂ 同士の不均化でも発生する"
+        ],
+        [
+          "いえる。O₂ の発生には必ず他の酸化剤が要る"
+        ],
+        [
+          "いえない。O₂ は必ず空気から来る"
+        ]
+      ],
+      "explanation": [
+        "【観察から言える範囲】",
+        {
+          "type": "br"
+        },
+        "過酸化物の O が −1 から 0 になる側では電子を渡す。同じ溶液の別の H₂O₂ がその電子を受け取り水になる経路がある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "酸性の MnO₄⁻ の紫色が消えれば相手の還元も判断できるが、MnO₂ 触媒の分解でも O₂ は出る。発泡だけでは電子の行き先を決められない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "酸化側 H₂O₂ → O₂＋2H⁺＋2e⁻ と還元側 H₂O₂＋2H⁺＋2e⁻ → 2H₂O を加える。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    },
+    {
+      "id": "chem_redox_iodineferrous",
+      "conceptId": "chem_redox_iodineferrous",
+      "question": [
+        "Fe³⁺ と I⁻ の混合でヨウ素が遊離した。電子を受け取った粒子と生成物はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Fe³⁺ が Fe²⁺ になる",
+      "choices": [
+        [
+          "I₂ が I⁻ になる"
+        ],
+        [
+          "I⁻ が I₂ になる"
+        ],
+        [
+          "Fe³⁺ が Fe のまま残る"
+        ],
+        [
+          "Fe³⁺ が Fe²⁺ になる"
+        ]
+      ],
+      "explanation": [
+        "【電子の行き先】",
+        {
+          "type": "br"
+        },
+        "I⁻ が I₂ になった事実から I は −1 から 0 に上がる。I⁻ は電子を放出した還元剤である。水中の Fe³⁺ がこれを受け取れる酸化剤となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ヨウ素が生じたことは I⁻ が酸化された証拠であり、I⁻ が酸化剤という意味ではない。Fe²⁺ を金属鉄にまで還元するほどの還元力は I⁻ にはない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2I⁻ → I₂＋2e⁻ と 2Fe³⁺＋2e⁻ → 2Fe²⁺ を組み合わせる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_redox",
+      "label": "化学　酸化剤と還元剤の選択",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【金属イオンの表】",
+            {
+              "type": "br"
+            },
+            "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+              "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+            },
+            {
+              "type": "br"
+            },
+            "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。",
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

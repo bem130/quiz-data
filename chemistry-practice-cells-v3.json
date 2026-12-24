@@ -1,0 +1,801 @@
+{
+  "version": 3,
+  "title": "化学　電池と電気分解の反応",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_cells_daniel",
+      "conceptId": "chem_cells_daniel",
+      "question": [
+        "ダニエル電池 Zn／ZnSO₄ 水溶液と CuSO₄ 水溶液／Cu を放電させる。外部導線内の電子の移動と銅板の質量変化を選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "Zn から Cu へ移り、銅板は重くなる",
+      "choices": [
+        [
+          "Zn から Cu へ移り、銅板は軽くなる"
+        ],
+        [
+          "Zn から Cu へ移り、銅板は重くなる"
+        ],
+        [
+          "Cu から Zn へ移り、銅板は軽くなる"
+        ],
+        [
+          "Cu から Zn へ移り、銅板は重くなる"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応と電池】",
+        {
+          "type": "br"
+        },
+        "Zn は Cu より電子を放出しやすい。負極の Zn は還元剤、正極側の Cu²⁺ は酸化剤となる。Cu 板は電子を供給し、Cu が析出する場所となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "外部へ出た電子は導線を通って銅板に届く。電子を受け取るのは溶液中の Cu²⁺ なので、銅板は溶けず表面に銅が増える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Zn → Zn²⁺＋2e⁻、Cu²⁺＋2e⁻ → Cu。Zn は 0 → ＋2、Cu は＋2 → 0 と変化する。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_bridge",
+      "conceptId": "chem_cells_bridge",
+      "question": [
+        "ダニエル電池を KNO₃ の塩橋でつなぎ放電する。塩橋から各槽へ電荷を補うイオンの組合せはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "Zn 側へ NO₃⁻、Cu 側へ K⁺",
+      "choices": [
+        [
+          "Zn 側へ NO₃⁻、Cu 側へ K⁺"
+        ],
+        [
+          "両方のイオンが Zn 側へだけ移る"
+        ],
+        [
+          "Zn 側へ K⁺、Cu 側へ NO₃⁻"
+        ],
+        [
+          "電子が塩橋内を移り、イオンは動かない"
+        ]
+      ],
+      "explanation": [
+        "【塩橋の役割】",
+        {
+          "type": "br"
+        },
+        "Zn 側では Zn が電子を放出して Zn²⁺ となり、溶液側の正電荷が増えようとする。Cu 側では Cu²⁺ が電子を受け取って固体になり、正電荷が減ろうとする。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Zn 側には陰イオン、Cu 側には陽イオンを補う必要がある。KNO₃ はこの条件で電極反応を妨げにくい電解質であり、塩橋内で電荷を運ぶのはイオンである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Zn → Zn²⁺＋2e⁻、Cu²⁺＋2e⁻ → Cu。電子が移動する外部導線と、イオンが移動する塩橋を分けて考える。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_leadplates",
+      "conceptId": "chem_cells_leadplates",
+      "question": [
+        "鉛蓄電池の放電で両極に PbSO₄ が生じる。Pb の酸化数の変化として正しいものはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "負極で 0 → ＋2、正極で＋4 → ＋2",
+      "choices": [
+        [
+          "負極で 0 → ＋4、正極で＋4 → 0"
+        ],
+        [
+          "両極とも 0 → ＋2"
+        ],
+        [
+          "負極で 0 → ＋2、正極で＋4 → ＋2"
+        ],
+        [
+          "両極とも＋2 → 0"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応と沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "負極の Pb は還元剤で電子を渡す。正極の PbO₂ は O が−2なので Pb は＋4であり、酸化剤として電子を受け取る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "出発時の Pb の酸化数が異なるため、逆向きの電子授受でともに＋2へ移る。電解液の SO₄²⁻ がどちらでも難溶性の PbSO₄ をつくる。S は＋6のままである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "負極は Pb＋SO₄²⁻ → PbSO₄＋2e⁻。正極は PbO₂＋4H⁺＋SO₄²⁻＋2e⁻ → PbSO₄＋2H₂O。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_leadmass",
+      "conceptId": "chem_cells_leadmass",
+      "question": [
+        "鉛蓄電池を放電させた。蒸発や気体発生を無視すると、電解液中の水の質量と電解液全体の質量はどう変わるか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "水は増え、電解液は減る",
+      "choices": [
+        [
+          "水は増え、電解液は変わらない"
+        ],
+        [
+          "水も電解液も減る"
+        ],
+        [
+          "水も電解液も増える"
+        ],
+        [
+          "水は増え、電解液は減る"
+        ]
+      ],
+      "explanation": [
+        "【鉛蓄電池と質量保存】",
+        {
+          "type": "br"
+        },
+        "硫酸は H⁺ と SO₄²⁻ の供給源である。SO₄²⁻ は両極で PbSO₄ に取り込まれ、H⁺ は正極の PbO₂ に由来する酸素とともに水になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "消費する硫酸と生成する水の物質量は同じだが、硫酸の方が重い。電池全体の質量は一定でも、電極と電解液の間で質量が移る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Pb＋PbO₂＋2H₂SO₄ → 2PbSO₄＋2H₂O。硫酸の質量分率を求める分母も放電で小さくなる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_charge",
+      "conceptId": "chem_cells_charge",
+      "question": [
+        "鉛蓄電池を通常の範囲で充電する。外部電源の負端子につないだ極で PbSO₄ はどう変化するか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "電子を受け取って Pb になる",
+      "choices": [
+        [
+          "電子を放出して Pb になる"
+        ],
+        [
+          "電子を放出して PbO₂ になる"
+        ],
+        [
+          "電子を受け取って Pb になる"
+        ],
+        [
+          "電子を受け取って PbO₂ になる"
+        ]
+      ],
+      "explanation": [
+        "【充電時の還元】",
+        {
+          "type": "br"
+        },
+        "外部電源の負端子から電子が供給されるため、この電極では還元が起こる。PbSO₄ 中の Pb は＋2であり、電子を受け取れば 0 の金属 Pb に戻る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "PbO₂ の Pb は＋4である。これを得るには電子を奪う酸化が必要で、外部電源の正端子側で起こる。充電では放電の反応式を逆向きに読む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "PbSO₄＋2e⁻ → Pb＋SO₄²⁻。Pb が電極に残り、硫酸イオンが溶液に戻る。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_coating",
+      "conceptId": "chem_cells_coating",
+      "question": [
+        "中性の水滴と空気に触れる鉄板のめっきに傷がついた。亜鉛めっきとスズめっきを比較し、他の条件が同じならどちらで露出した鉄が先に酸化されやすいか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "スズめっき。Fe が Sn より電子を放出しやすい",
+      "choices": [
+        [
+          "両方ともめっき金属だけが溶ける"
+        ],
+        [
+          "亜鉛めっき。Fe が Zn より電子を放出しやすい"
+        ],
+        [
+          "両方とも酸性でないので鉄の酸化は起こらない"
+        ],
+        [
+          "スズめっき。Fe が Sn より電子を放出しやすい"
+        ]
+      ],
+      "explanation": [
+        "【異種金属の接触と腐食】",
+        {
+          "type": "br"
+        },
+        "この条件のイオン化傾向は Zn、Fe、Sn の順に小さくなる。Zn と接した鉄は Zn が先に酸化されるため保護される。Sn と接すると Fe が電子の供給側となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "中性でも水に溶けた酸素が酸化剤として電子を受け取れる。傷のないときの被覆による保護と、傷がついた後の金属同士の働きを区別する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Fe → Fe²⁺＋2e⁻。酸素の還元は O₂＋2H₂O＋4e⁻ → 4OH⁻。Fe は 0 → ＋2、O₂ の O は 0 → −2。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_inert",
+      "conceptId": "chem_cells_inert",
+      "question": [
+        "CuSO₄ 水溶液を白金電極で電気分解する。Cu²⁺ が十分残っている間、陽極の気体と水溶液の変化はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "O₂ が発生し、酸性が強くなる",
+      "choices": [
+        [
+          "O₂ が発生し、酸性が強くなる"
+        ],
+        [
+          "SO₂ が発生し、液性は変わらない"
+        ],
+        [
+          "O₂ が発生し、塩基性が強くなる"
+        ],
+        [
+          "H₂ が発生し、酸性が強くなる"
+        ]
+      ],
+      "explanation": [
+        "【不活性電極での電気分解】",
+        {
+          "type": "br"
+        },
+        "陽極では電子を放出する酸化が起こる。白金は通常溶けにくく、硫酸イオンもこの条件で酸化されにくいため、水が電子を渡して O₂ になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "SO₂ なら S が＋6から＋4となり還元に相当する。陰極では Cu²⁺ が Cu となり、陽極で生じる H⁺ を消費しないため酸性が強まる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "陽極は 2H₂O → O₂＋4H⁺＋4e⁻。陰極は Cu²⁺＋2e⁻ → Cu。水の O は−2 → 0、Cu は＋2 → 0。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_active",
+      "conceptId": "chem_cells_active",
+      "question": [
+        "CuSO₄ 水溶液の両電極を純銅板にして電気分解した。両極で銅の反応だけが起こるとき、陽極の質量と溶液中の Cu²⁺ の総量はどうなるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "陽極は軽くなり、Cu²⁺ の総量は一定",
+      "choices": [
+        [
+          "陽極は重くなり、Cu²⁺ の総量は減る"
+        ],
+        [
+          "陽極は軽くなり、Cu²⁺ の総量は一定"
+        ],
+        [
+          "陽極は軽くなり、Cu²⁺ の総量は増える"
+        ],
+        [
+          "陽極の質量は一定で、Cu²⁺ の総量は減る"
+        ]
+      ],
+      "explanation": [
+        "【電極材料と電極反応】",
+        {
+          "type": "br"
+        },
+        "純銅の陽極では水の酸化に先立って Cu 自身が電子を放出し、Cu²⁺ として溶ける。白金を用いた場合と違い、電極が反応物を兼ねる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "陰極では Cu²⁺ が電子を受け取って析出する。両極を通る電気量は等しく、いずれの反応も Cu 一つにつき電子二つなので増減が相殺される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "陽極は Cu → Cu²⁺＋2e⁻。陰極は Cu²⁺＋2e⁻ → Cu。硫酸イオンは電荷を運ぶが、これらの反応では消費されない。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_chloralkali",
+      "conceptId": "chem_cells_chloralkali",
+      "question": [
+        "濃い食塩水のイオン交換膜法で、陽極室と陰極室を陽イオン交換膜で隔てる。Na⁺ を陰極室に通す理由は何か。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "陰極で生じた OH⁻ とともに電気的中性を保つため",
+      "choices": [
+        [
+          "陰極室の OH⁻ を全て中和するため"
+        ],
+        [
+          "Na⁺ を還元して金属 Na を回収するため"
+        ],
+        [
+          "Na⁺ を酸化して Cl₂ をつくるため"
+        ],
+        [
+          "陰極で生じた OH⁻ とともに電気的中性を保つため"
+        ]
+      ],
+      "explanation": [
+        "【電気分解と隔膜】",
+        {
+          "type": "br"
+        },
+        "陰極では Na⁺ より水が還元されやすい。水の H が＋1から 0 になって H₂ として出ていくと、溶液に OH⁻ が残る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "膜を通った Na⁺ は OH⁻ と共存し、NaOH 水溶液が得られる。陽極で発生する Cl₂ と OH⁻ が混ざって反応するのを抑えることも隔膜の役割である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "陰極は 2H₂O＋2e⁻ → H₂＋2OH⁻。陽極は 2Cl⁻ → Cl₂＋2e⁻。Na は終始＋1のままである。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_efficiency",
+      "conceptId": "chem_cells_efficiency",
+      "question": [
+        "酸性の ZnSO₄ 水溶液を電気分解すると、陽極で O₂ だけが生じ、陰極では Zn の析出と H₂ の発生が競合した。横軸を O₂、縦軸を Zn の物質量とする。H₂ 発生に使われる電流の割合を大きくすると、直線の傾きはどうなるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "小さくなる",
+      "choices": [
+        [
+          "大きくなる"
+        ],
+        [
+          "必ず負になる"
+        ],
+        [
+          "小さくなる"
+        ],
+        [
+          "同じまま"
+        ]
+      ],
+      "explanation": [
+        "【電流効率】",
+        {
+          "type": "br"
+        },
+        "一定量の O₂ が生じるまでに通った電気量は決まっている。陰極の Zn²⁺ と H⁺ はともに電子の受取先で、同じ電気量を分け合う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "H⁺ に使う電子の割合が増えれば Zn²⁺ に届く分は減る。同じ横軸の値に対して縦軸の値が小さくなるため傾きが減る。Zn が溶ける反応は仮定していない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2H₂O → O₂＋4H⁺＋4e⁻。陰極では Zn²⁺＋2e⁻ → Zn と 2H⁺＋2e⁻ → H₂ が並行して起こる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_alkaline",
+      "conceptId": "chem_cells_alkaline",
+      "question": [
+        "アルカリ性の水素・酸素燃料電池で放電中、正極の半反応式はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "O₂＋2H₂O＋4e⁻ → 4OH⁻",
+      "choices": [
+        [
+          "O₂＋2H₂O＋4e⁻ → 4OH⁻"
+        ],
+        [
+          "2H₂O＋2e⁻ → H₂＋2OH⁻"
+        ],
+        [
+          "H₂＋2OH⁻ → 2H₂O＋2e⁻"
+        ],
+        [
+          "4OH⁻ → O₂＋2H₂O＋4e⁻"
+        ]
+      ],
+      "explanation": [
+        "【燃料電池の電極反応】",
+        {
+          "type": "br"
+        },
+        "燃料の H₂ は還元剤として負極で電子を渡す。正極で電子を受け取る酸化剤は O₂ であり、O は 0 から−2となる。アルカリ性なので H₂O と OH⁻ を用いる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "O₂ の O 二つが合計四つの電子を受け取る。左辺の負電荷を右辺の 4OH⁻ に対応させると、H を補うため左辺に 2H₂O が要る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "負極の H₂＋2OH⁻ → 2H₂O＋2e⁻ を2倍して足すと、電子と OH⁻ が消え、全体で 2H₂＋O₂ → 2H₂O となる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    },
+    {
+      "id": "chem_cells_refining",
+      "conceptId": "chem_cells_refining",
+      "question": [
+        "Ag と Zn を少量含む粗銅を陽極とし、酸性の CuSO₄ 水溶液で通常の電解精錬を行う。Ag と Zn の主な行き先はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "Ag は陽極泥、Zn は溶液中の Zn²⁺",
+      "choices": [
+        [
+          "Ag は溶液中の Ag⁺、Zn は陽極泥"
+        ],
+        [
+          "Ag は陽極泥、Zn は溶液中の Zn²⁺"
+        ],
+        [
+          "両方とも気体として発生"
+        ],
+        [
+          "両方とも陰極に金属として析出"
+        ]
+      ],
+      "explanation": [
+        "【電解精錬】",
+        {
+          "type": "br"
+        },
+        "イオン化傾向は Zn、Cu、Ag の順に小さい。陽極で Cu が酸化される条件では、Zn も電子を放出して溶ける。一方、Ag は酸化されにくく、固体のまま脱落する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "溶液に Zn²⁺ があっても、陰極では Cu²⁺ の方が電子を受け取りやすい。Cu²⁺ を十分保ち、適切な電圧で電解するため Zn の共析を抑えられる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "陽極で Zn → Zn²⁺＋2e⁻、Cu → Cu²⁺＋2e⁻。陰極では主に Cu²⁺＋2e⁻ → Cu が起こる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 17",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/17-introduction"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_cells",
+      "label": "化学　電池と電気分解の反応",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【金属イオンの表】",
+            {
+              "type": "br"
+            },
+            "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+              "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+            },
+            {
+              "type": "br"
+            },
+            "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。",
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,778 @@
+{
+  "version": 3,
+  "title": "化学　弱酸遊離と有機層からの抽出",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_extraction_benzoate",
+      "conceptId": "chem_extraction_benzoate",
+      "question": [
+        "安息香酸・フェノール・ニトロベンゼンを含むジエチルエーテル層を、十分な NaHCO₃ 水溶液と振り混ぜた。主に塩として水層へ移るものはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "安息香酸のみ",
+      "choices": [
+        [
+          "安息香酸のみ"
+        ],
+        [
+          "フェノールのみ"
+        ],
+        [
+          "安息香酸とフェノール"
+        ],
+        [
+          "ニトロベンゼンのみ"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と抽出】",
+        {
+          "type": "br"
+        },
+        "安息香酸のカルボキシ基が酸、HCO₃⁻ が塩基である。H⁺ を渡して陰イオンになると、水分子が電荷を取り囲んで安定化する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "酸の強さは安息香酸＞炭酸（溶存 CO₂ を含む）＞フェノール。HCO₃⁻ はフェノールからはほとんど H⁺ を奪えず、ニトロ基にも渡せる H⁺ がない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "C₆H₅COOH＋HCO₃⁻ → C₆H₅COO⁻＋CO₂↑＋H₂O。泡の C は HCO₃⁻ に由来する。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_phenolate",
+      "conceptId": "chem_extraction_phenolate",
+      "question": [
+        "安息香酸を除いたエーテル層にフェノールとニトロベンゼンが残った。十分な NaOH 水溶液で抽出した水層の主な有機イオンはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "C₆H₅O⁻",
+      "choices": [
+        [
+          "C₆H₅O⁻"
+        ],
+        [
+          "C₆H₅⁻"
+        ],
+        [
+          "C₆H₅COO⁻"
+        ],
+        [
+          "C₆H₅NH₃⁺"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と抽出】",
+        {
+          "type": "br"
+        },
+        "OH⁻ が塩基として、酸であるフェノールの O–H から H⁺ を受け取る。生じた陰イオンでは負電荷が芳香環にも分散する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "OH⁻ は HCO₃⁻ より強い塩基であり、フェノールも塩にできる。ニトロ基をアミノ基に変える還元剤はなく、芳香環の C–H もこの条件でほぼ解離しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "C₆H₅OH＋OH⁻ → C₆H₅O⁻＋H₂O。残る中性のニトロベンゼンは主にエーテル層にある。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_recover",
+      "conceptId": "chem_extraction_recover",
+      "question": [
+        "安息香酸ナトリウムの濃い水溶液から、冷却して安息香酸の結晶を取り出したい。先に行う操作はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "希塩酸で十分に酸性にする",
+      "choices": [
+        [
+          "NaOH 水溶液で強塩基性にする"
+        ],
+        [
+          "NaHCO₃ 水溶液を加える"
+        ],
+        [
+          "純水で大幅に希釈する"
+        ],
+        [
+          "希塩酸で十分に酸性にする"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と析出】",
+        {
+          "type": "br"
+        },
+        "塩酸由来の H₃O⁺ が酸、安息香酸イオンが塩基である。H⁺ を受け取ると、電荷を失って水に溶けにくい安息香酸になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "冷却すると溶解度を超えた分が析出する。塩基性では陰イオンの形が保たれ、大幅な希釈も結晶の析出を妨げる。Na⁺ と Cl⁻ は水中に残る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "C₆H₅COO⁻＋H₃O⁺ → C₆H₅COOH＋H₂O。ベンゼン環や炭素数に変化はない。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_aniline",
+      "conceptId": "chem_extraction_aniline",
+      "question": [
+        "アニリンとニトロベンゼンのエーテル溶液に希塩酸を十分に加えた。主に水層へ移る有機物の形はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "C₆H₅NH₃⁺",
+      "choices": [
+        [
+          "C₆H₅NO₂"
+        ],
+        [
+          "C₆H₅OH"
+        ],
+        [
+          "C₆H₅NH₃⁺"
+        ],
+        [
+          "C₆H₅NH⁻"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と抽出】",
+        {
+          "type": "br"
+        },
+        "アニリンの N は非共有電子対で H⁺ を受け取る塩基であり、酸は塩酸由来の H₃O⁺ である。生じた陽イオンは水和される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ニトロベンゼンのニトロ基の N は形式電荷が正で、アミノ基のように使える非共有電子対がない。希塩酸単独ではニトロ基を還元する電子も供給されない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "C₆H₅NH₂＋H₃O⁺ → C₆H₅NH₃⁺＋H₂O。Cl⁻ は対イオンである。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_freeamine",
+      "conceptId": "chem_extraction_freeamine",
+      "question": [
+        "アニリン塩酸塩の水溶液に過剰の NaOH 水溶液を加えてからエーテルで抽出した。エーテル層に移りやすくなる物質はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "アニリン",
+      "choices": [
+        [
+          "フェノール"
+        ],
+        [
+          "ニトロベンゼン"
+        ],
+        [
+          "アニリン塩酸塩"
+        ],
+        [
+          "アニリン"
+        ]
+      ],
+      "explanation": [
+        "【弱塩基の遊離】",
+        {
+          "type": "br"
+        },
+        "アニリニウムイオン C₆H₅NH₃⁺ が酸、OH⁻ が塩基である。H⁺ が水に取り込まれるため、アニリンは正電荷を失う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "中性の分子は芳香環が大きく、イオンに比べてエーテルに移りやすい。N と芳香環の結合は残る。OH⁻ はこの条件でアミノ基をニトロ基へ酸化しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "C₆H₅NH₃⁺＋OH⁻ → C₆H₅NH₂＋H₂O。H⁺ を一つ外すと N の非共有電子対が戻る。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_sequence",
+      "conceptId": "chem_extraction_sequence",
+      "question": [
+        "安息香酸とフェノールのエーテル溶液を分離する。最初から十分な過剰の NaOH 水溶液を使うと選択性を失う理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "両方が陰イオンになる",
+      "choices": [
+        [
+          "フェノールだけが陰イオンになる"
+        ],
+        [
+          "どちらも中性分子のまま残る"
+        ],
+        [
+          "両方が陽イオンになる"
+        ],
+        [
+          "両方が陰イオンになる"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と抽出】",
+        {
+          "type": "br"
+        },
+        "安息香酸とフェノールはともに H⁺ を渡す酸である。強塩基 OH⁻ を十分に加えると、弱い方のフェノールも脱プロトン化される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "両方の塩が水層へ移ると一度の分液で分けられない。最初に弱い塩基 HCO₃⁻ を使えば、強い方の安息香酸を選択的に塩にできる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "RCOOH＋OH⁻ → RCOO⁻＋H₂O。C₆H₅OH＋OH⁻ → C₆H₅O⁻＋H₂O。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_layer",
+      "conceptId": "chem_extraction_layer",
+      "question": [
+        "ジエチルエーテルと薄い食塩水を分液漏斗で静置した。エーテルの密度は水より小さい。下の層と、そこに主に存在する溶質の組合せはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "水層と NaCl",
+      "choices": [
+        [
+          "エーテル層と水和した Na⁺"
+        ],
+        [
+          "水層と NaCl"
+        ],
+        [
+          "エーテル層と NaCl"
+        ],
+        [
+          "水層とジエチルエーテルだけ"
+        ]
+      ],
+      "explanation": [
+        "【分液と溶解性】",
+        {
+          "type": "br"
+        },
+        "密度は層の上下を決める。エーテルと水は完全には混じらず、密度の大きい食塩水が下にくる。水は溶媒としてイオンを水和する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "溶質の分配を決めるのは各溶媒との相互作用である。Na⁺ と Cl⁻ は水中で安定化され、エーテルには移りにくい。有機層が常に上という規則はない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "下層に少量の水滴が合流することでも水層を識別できる。層の上下と物質の電荷は別々に判定する。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_carbonic",
+      "conceptId": "chem_extraction_carbonic",
+      "question": [
+        "ナトリウムフェノキシド水溶液に CO₂ を十分通じた。主に遊離する有機物はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "フェノール",
+      "choices": [
+        [
+          "ベンゼン"
+        ],
+        [
+          "フェノール"
+        ],
+        [
+          "アニリン"
+        ],
+        [
+          "安息香酸"
+        ]
+      ],
+      "explanation": [
+        "【弱酸の遊離】",
+        {
+          "type": "br"
+        },
+        "CO₂ が水と平衡をつくり、炭酸が酸としてフェノキシドイオンに H⁺ を渡す。後者は負電荷をもつ O で H⁺ を受け取る塩基である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "炭酸はフェノールより強い酸なので、弱い酸であるフェノール側に平衡が偏る。水溶液中の常温の操作では芳香環に新たなカルボキシ基は入らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "C₆H₅O⁻＋CO₂＋H₂O → C₆H₅OH＋HCO₃⁻。CO₂ の C は HCO₃⁻ に残る。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_kolbe",
+      "conceptId": "chem_extraction_kolbe",
+      "question": [
+        "乾燥したナトリウムフェノキシドに高温・加圧下で CO₂ を作用させ、反応後に酸性にした。主生成物はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "サリチル酸",
+      "choices": [
+        [
+          "安息香酸"
+        ],
+        [
+          "サリチル酸"
+        ],
+        [
+          "アセチルサリチル酸"
+        ],
+        [
+          "ピクリン酸"
+        ]
+      ],
+      "explanation": [
+        "【芳香環のカルボキシ化と酸塩基反応】",
+        {
+          "type": "br"
+        },
+        "乾燥条件では CO₂ がカルボキシ基の炭素源になる。電子が豊富な芳香環が CO₂ の電子不足の C と結合する。ナトリウム塩では主にオルト位に入る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "水がないため、炭酸による H⁺ の供給は起こりにくい。最後に酸を加えてカルボキシ基を遊離させる。アセチル基を供給する試薬はない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "C₆H₅ONa＋CO₂ → o-HOC₆H₄COONa。続いて o-HOC₆H₄COO⁻＋H⁺ → o-HOC₆H₄COOH。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_salicylate",
+      "conceptId": "chem_extraction_salicylate",
+      "question": [
+        "サリチル酸に NaHCO₃ 水溶液を加えると泡が出た。主にどの部分がどう変化するか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "–COOH が –COO⁻ になる",
+      "choices": [
+        [
+          "フェノール性 –OH だけが –O⁻ になる"
+        ],
+        [
+          "芳香環が酸化されて CO₂ になる"
+        ],
+        [
+          "–COOH が –COO⁻ になる"
+        ],
+        [
+          "両方の –OH が完全に電離する"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と気体発生】",
+        {
+          "type": "br"
+        },
+        "同じ分子内でもカルボキシ基の方がフェノール性ヒドロキシ基より強い酸である。カルボキシ基から H⁺ を受け取る塩基は HCO₃⁻ である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "カルボキシラートでは負電荷が二つの O に分散する。HCO₃⁻ はフェノール性の H⁺ まで十分に奪うほど強い塩基ではない。CO₂ の C は無機塩由来である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "HOC₆H₄COOH＋HCO₃⁻ → HOC₆H₄COO⁻＋H₂O＋CO₂↑。無機炭素の酸化数は＋4のまま。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_wash",
+      "conceptId": "chem_extraction_wash",
+      "question": [
+        "酢酸エチルを含む有機層から少量の未反応の酢酸を除く。強い NaOH 水溶液との長時間の接触を避け、NaHCO₃ 水溶液で洗う利点はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "酢酸を塩にし、エステルの加水分解を抑える",
+      "choices": [
+        [
+          "酢酸だけを還元する"
+        ],
+        [
+          "エステルを全てけん化する"
+        ],
+        [
+          "酢酸を塩にし、エステルの加水分解を抑える"
+        ],
+        [
+          "酢酸エチルを乾燥させる"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と洗浄】",
+        {
+          "type": "br"
+        },
+        "酢酸は酸、HCO₃⁻ は塩基である。酢酸イオンになると水層へ移り、CO₂ が逃げることで中和も進みやすい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "強塩基 OH⁻ はエステルのカルボニル炭素にも作用し、目的物のけん化を進める。弱塩基を使ってその副反応を抑える。水溶液で洗う段階は乾燥操作とは異なる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CH₃COOH＋HCO₃⁻ → CH₃COO⁻＋H₂O＋CO₂↑。この段階で除くのは遊離の酸である。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    },
+    {
+      "id": "chem_extraction_drying",
+      "conceptId": "chem_extraction_drying",
+      "question": [
+        "水洗後のエーテル層を分離し、無水硫酸ナトリウムを加えた。目的はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "有機層中の微量の水を除く",
+      "choices": [
+        [
+          "有機層中の微量の水を除く"
+        ],
+        [
+          "水層の有機酸を遊離させる"
+        ],
+        [
+          "エーテルを強酸で分解する"
+        ],
+        [
+          "エーテルを酸化する"
+        ]
+      ],
+      "explanation": [
+        "【乾燥と水和】",
+        {
+          "type": "br"
+        },
+        "無水硫酸ナトリウムは乾燥剤である。分液で目に見える水層を除いても、有機層には水がわずかに溶け込んでいる。それを水和物として固体に取り込む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Na₂SO₄ には硫酸のように渡せる H⁺ がない。通常の乾燥条件では硫酸イオンの S の酸化数も変化しない。乾燥後は固体をろ別する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Na₂SO₄＋nH₂O → Na₂SO₄·nH₂O。水分子が結晶に入る。分液と乾燥では除ける水の状態が違う。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 20",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/20-introduction"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_extraction",
+      "label": "化学　弱酸遊離と有機層からの抽出",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,778 @@
+{
+  "version": 3,
+  "title": "化学　気液平衡・溶液・コロイド",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_solution_lastdrop",
+      "conceptId": "chem_solution_lastdrop",
+      "question": [
+        "密閉容器に液体の水とその飽和蒸気がある。温度一定でゆっくり膨張させると、最後の液滴も消えた。水蒸気の圧力はどう変わるか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "液滴が残る間は一定で、その後下がる",
+      "choices": [
+        [
+          "液滴が残る間は一定で、その後下がる"
+        ],
+        [
+          "液滴が残る間は下がり、その後一定"
+        ],
+        [
+          "初めから終わりまで一定"
+        ],
+        [
+          "初めから終わりまで上がる"
+        ]
+      ],
+      "explanation": [
+        "【気液平衡】",
+        {
+          "type": "br"
+        },
+        "温度一定なら飽和蒸気圧は一定である。液体は、気相が広がるたびに蒸発して水分子を補給する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "最後の液滴が消えた瞬間はまだ飽和している。さらに膨張させても蒸発する液体が残っていないため、一定数の水分子が広い空間に分散する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "水蒸気を理想気体とみなすと p＝nRT/V。液体が残る間は n が V に比例し、消失後は n が一定になる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Phase Transitions",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+      ]
+    },
+    {
+      "id": "chem_solution_helium",
+      "conceptId": "chem_solution_helium",
+      "question": [
+        "He と液体の水と水蒸気が平衡にある。水に He は溶けない。液体が残る範囲で等温膨張させると、各分圧はどうなるか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "He は下がり、水蒸気は一定",
+      "choices": [
+        [
+          "両方とも一定"
+        ],
+        [
+          "He は下がり、水蒸気は一定"
+        ],
+        [
+          "両方とも下がる"
+        ],
+        [
+          "He は一定、水蒸気は下がる"
+        ]
+      ],
+      "explanation": [
+        "【分圧と相平衡】",
+        {
+          "type": "br"
+        },
+        "理想気体の混合物では各成分が気相全体を占める。He は反応せず、膨張しても気相中の He の物質量は変わらない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "水には液相からの補給があるため、水蒸気の分圧は飽和蒸気圧まで回復する。一定なのは水の分圧だけで、全圧は He の分圧が下がった分だけ低下する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "全圧＝n(He)RT/V＋水の飽和蒸気圧。V は気相の体積である。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Phase Transitions",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+      ]
+    },
+    {
+      "id": "chem_solution_firstdrop",
+      "conceptId": "chem_solution_firstdrop",
+      "question": [
+        "N₂ と水蒸気だけを含む未飽和の気体を室温でゆっくり等温圧縮する。最初の水滴が生じ始める条件はどれか。理想気体とみなす。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "水蒸気の分圧が飽和蒸気圧に達する",
+      "choices": [
+        [
+          "全圧が水の飽和蒸気圧に達する"
+        ],
+        [
+          "二つの分圧が等しくなる"
+        ],
+        [
+          "水蒸気の分圧が飽和蒸気圧に達する"
+        ],
+        [
+          "N₂ の分圧が水の飽和蒸気圧に達する"
+        ]
+      ],
+      "explanation": [
+        "【凝縮開始】",
+        {
+          "type": "br"
+        },
+        "水滴を構成できるのは水分子である。単位体積当たりの水分子が増えるほど、液相へ戻る傾向が強くなる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "N₂ は圧力に寄与するが、水分子の代わりに水滴にはなれない。従って全圧が飽和蒸気圧を超えていても水蒸気が未飽和のことがある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "水の分圧＝全圧×気相中の水のモル分率。この分圧を同温度での水の飽和蒸気圧と比べる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Phase Transitions",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+      ]
+    },
+    {
+      "id": "chem_solution_twocups",
+      "conceptId": "chem_solution_twocups",
+      "question": [
+        "同じ密閉容器内に薄いスクロース水溶液 A と、それより濃いスクロース水溶液 B を置く。温度は同じ。気相を介して正味で何が移動するか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "水が A から B へ",
+      "choices": [
+        [
+          "水が B から A へ"
+        ],
+        [
+          "膜がないので移動しない"
+        ],
+        [
+          "水が A から B へ"
+        ],
+        [
+          "スクロースが B から A へ"
+        ]
+      ],
+      "explanation": [
+        "【蒸気圧降下】",
+        {
+          "type": "br"
+        },
+        "スクロースは不揮発性なので、気相を通って移動できるのは水である。希薄な理想溶液では水のモル分率が大きい A の方が平衡蒸気圧が高い。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "共通の水蒸気圧が両者の平衡蒸気圧の間にあると、A で蒸発、B で凝縮が優勢になる。移動には気相があればよく、半透膜は要らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "水の蒸気圧＝水のモル分率×純水の蒸気圧。水を失った A は濃くなり、水を得た B は薄くなる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 11",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+      ]
+    },
+    {
+      "id": "chem_solution_watermass",
+      "conceptId": "chem_solution_watermass",
+      "question": [
+        "同温度の二つのビーカーに同量の水を入れ、A より B に多くのスクロースを溶かした。同じ密閉容器に置き、両方に液が残って平衡に達した。希薄な理想溶液として最終状態を選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "水のモル分率は同じで、水は B の方が多い",
+      "choices": [
+        [
+          "水のモル分率は同じで、水は A の方が多い"
+        ],
+        [
+          "水のモル分率は B が低く、水の質量は同じ"
+        ],
+        [
+          "水のモル分率も水の質量も同じ"
+        ],
+        [
+          "水のモル分率は同じで、水は B の方が多い"
+        ]
+      ],
+      "explanation": [
+        "【平衡条件】",
+        {
+          "type": "br"
+        },
+        "二つの液面が接する水蒸気は共通である。両方で蒸発と凝縮が釣り合うには、それぞれの溶液の平衡蒸気圧が等しくなる必要がある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "同温度なので純水の蒸気圧も共通である。水のモル分率を等しくするには、溶質の多い B により多くの水が必要となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "水のモル分率＝水の物質量÷（水と溶質の物質量の和）。等しくなるのは比である。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 11",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+      ]
+    },
+    {
+      "id": "chem_solution_salt",
+      "conceptId": "chem_solution_salt",
+      "question": [
+        "等しい質量モル濃度の希薄な NaCl 水溶液とグルコース水溶液を比較する。NaCl は完全電離し、溶液は理想的とする。NaCl 水溶液の特徴はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "沸点が高く、凝固点が低い",
+      "choices": [
+        [
+          "沸点が高く、凝固点が低い"
+        ],
+        [
+          "沸点も凝固点も低い"
+        ],
+        [
+          "沸点も凝固点も高い"
+        ],
+        [
+          "沸点が低く、凝固点が高い"
+        ]
+      ],
+      "explanation": [
+        "【希薄溶液の性質】",
+        {
+          "type": "br"
+        },
+        "NaCl は Na⁺ と Cl⁻ に分かれる。グルコースは分子のままである。同量の水に同じ物質量を溶かすと、溶質粒子数は NaCl の方が多い。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "粒子が多いほど水の蒸気圧が下がり、外圧に達するまで高い温度を要する。一方、純粋な氷と溶液が平衡になる温度は下がる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "等しい外圧で比較する。沸点上昇と凝固点降下はともに溶質粒子の質量モル濃度に比例する。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 11",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+      ]
+    },
+    {
+      "id": "chem_solution_osmosis",
+      "conceptId": "chem_solution_osmosis",
+      "question": [
+        "初めに膜の両側で圧力が等しい純水とスクロース水溶液を、水だけを通す半透膜で隔てる。両液面は大気に開放されている。初めに何が起こるか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "水が正味で水溶液側へ移る",
+      "choices": [
+        [
+          "水が正味で純水側へ移る"
+        ],
+        [
+          "スクロースが純水側へ移る"
+        ],
+        [
+          "両側の圧力が等しいため移動しない"
+        ],
+        [
+          "水が正味で水溶液側へ移る"
+        ]
+      ],
+      "explanation": [
+        "【浸透】",
+        {
+          "type": "br"
+        },
+        "膜を通過できる水に注目する。膜の位置の圧力差を無視できる初期には、水は溶質を含む側に移る方が混合が進む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "スクロースは膜を通れない。水溶液側の液面が上昇すると、その水圧が浸透を妨げる。この圧力差が浸透圧に達すると正味の移動が止まる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "純水側から水溶液側への流れと、その逆の流れが平衡時には等しくなる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 11",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+      ]
+    },
+    {
+      "id": "chem_solution_recrystallize",
+      "conceptId": "chem_solution_recrystallize",
+      "question": [
+        "熱水に多く溶け、冷水に少ししか溶けない物質 X を再結晶で精製する。少量の不純物 Y は冷水にもよく溶ける。析出した X の表面に母液が付着した。洗浄に適する液はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "少量の冷水",
+      "choices": [
+        [
+          "大量の熱水"
+        ],
+        [
+          "Y の濃い水溶液"
+        ],
+        [
+          "ろ過して得た母液"
+        ],
+        [
+          "少量の冷水"
+        ]
+      ],
+      "explanation": [
+        "【再結晶】",
+        {
+          "type": "br"
+        },
+        "洗浄液には Y を溶かし、X を極力溶かさない性質が必要となる。ここでは X の溶解度は高温ほど大きいとする。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "熱水は Y とともに X も溶かして回収量を減らす。母液や Y の濃い水溶液では結晶表面に再び Y が残る。少量の冷水なら X の損失を抑えられる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "ろ過は固体と溶液を分ける操作であり、結晶の表面に残った溶液は洗浄で除く。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 11",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+      ]
+    },
+    {
+      "id": "chem_solution_saltout",
+      "conceptId": "chem_solution_saltout",
+      "question": [
+        "ゼラチンのような親水コロイドに多量の硫酸アンモニウムを加えたところ、粒子が集まって沈澱した。主な原因はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "塩のイオンが水和し、コロイド粒子の水和が弱まる",
+      "choices": [
+        [
+          "電気分解により水が気体になる"
+        ],
+        [
+          "塩がペプチド結合をすべて加水分解する"
+        ],
+        [
+          "塩のイオンが水和し、コロイド粒子の水和が弱まる"
+        ],
+        [
+          "塩がタンパク質を金属に還元する"
+        ]
+      ],
+      "explanation": [
+        "【塩析】",
+        {
+          "type": "br"
+        },
+        "親水コロイドは周囲に水分子を保持して分散する。多量の電解質のイオンが水分子と強く相互作用すると、粒子の水和による安定化が弱まる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "疎水コロイドでは少量の電解質でも粒子間の電気的な反発が弱まり、凝析が起こる。今回の手掛かりは親水性と多量の塩である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "塩析では主鎖を切る必要がない。変性がなければ、塩を取り除くと再び分散できる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 11",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+      ]
+    },
+    {
+      "id": "chem_solution_scatter",
+      "conceptId": "chem_solution_scatter",
+      "question": [
+        "暗い場所でデンプンのコロイド溶液に細い光を当てた。横から光の通り道が見える現象の原因は何か。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "分散粒子による光の散乱",
+      "choices": [
+        [
+          "粒子の電極への移動"
+        ],
+        [
+          "分散粒子による光の散乱"
+        ],
+        [
+          "小さなイオンの膜透過"
+        ],
+        [
+          "粒子の不規則な運動そのもの"
+        ]
+      ],
+      "explanation": [
+        "【チンダル現象】",
+        {
+          "type": "br"
+        },
+        "横から見えるためには、進行方向から外れた光が目に入る必要がある。分散粒子に当たった光の一部が横方向にも散乱される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "電気泳動には電場、透析には膜が必要である。ブラウン運動は粒子の動きを指す。光路が横から見えることを直接説明するのは散乱である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "同じ条件で十分に清浄な希薄食塩水と比べると、通常はコロイド溶液で光路が明瞭になる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 11",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+      ]
+    },
+    {
+      "id": "chem_solution_henry",
+      "conceptId": "chem_solution_henry",
+      "question": [
+        "温度一定で、水と酸素が平衡にある剛体容器に窒素を加える。気相の体積は一定で各気体を理想気体とし、気体同士の溶解への影響を無視する。水に溶ける酸素の量はどうなるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "変わらない",
+      "choices": [
+        [
+          "変わらない"
+        ],
+        [
+          "全圧の増加に比例して増える"
+        ],
+        [
+          "溶けていた酸素が全て出る"
+        ],
+        [
+          "酸素のモル分率の低下に比例して減る"
+        ]
+      ],
+      "explanation": [
+        "【ヘンリーの法則】",
+        {
+          "type": "br"
+        },
+        "窒素を追加しても、酸素の物質量も酸素が動ける体積も変わらない。気相中の酸素分子が液面に衝突する頻度も変わらない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "全圧は上昇し酸素のモル分率は下がるが、その積である酸素分圧は一定である。ヘンリーの法則で使うのは溶かしたい気体の分圧である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "p(O₂)＝n(O₂)RT/V。ここで n(O₂) は気相中の酸素の物質量である。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 11",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+      ]
+    },
+    {
+      "id": "chem_solution_coolcurve",
+      "conceptId": "chem_solution_coolcurve",
+      "question": [
+        "水に少量の不揮発性溶質を溶かした。過冷却を解消した後、純粋な氷だけが徐々に析出している間も液温が緩やかに下がるのはなぜか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "残った溶液が濃くなり、凝固点が下がる",
+      "choices": [
+        [
+          "氷が生じると溶質分子が分解する"
+        ],
+        [
+          "残った溶液が濃くなり、凝固点が下がる"
+        ],
+        [
+          "凝固すると熱を吸収し続ける"
+        ],
+        [
+          "溶質が優先して凍り、残った溶液が薄くなる"
+        ]
+      ],
+      "explanation": [
+        "【冷却曲線】",
+        {
+          "type": "br"
+        },
+        "氷の結晶には水だけが取り込まれる。溶質の物質量は変わらず、液体として残る水の質量が小さくなるため、質量モル濃度が上がる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "凝固では熱が放出されるが、溶液は組成自体が変わる。純水の凝固中のように同じ温度で氷と液体が共存し続けるとは限らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "溶質が析出し始める前を考える。凝固点降下の大きさは希薄溶液では質量モル濃度に比例する。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 11",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/11-introduction"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_solution",
+      "label": "化学　気液平衡・溶液・コロイド",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

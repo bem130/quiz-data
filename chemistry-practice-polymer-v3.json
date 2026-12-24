@@ -1,0 +1,801 @@
+{
+  "version": 3,
+  "title": "化学　高分子・油脂・タンパク質",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_polymer_hardwater",
+      "conceptId": "chem_polymer_hardwater",
+      "question": [
+        "硬水に脂肪酸ナトリウム RCOONa を加えると泡立ちにくくなる。主な原因はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "Ca²⁺ などが脂肪酸イオンと難溶性の塩をつくる",
+      "choices": [
+        [
+          "炭化水素鎖が加水分解される"
+        ],
+        [
+          "Ca²⁺ が脂肪酸イオンを酸化する"
+        ],
+        [
+          "Na⁺ が水素を発生させる"
+        ],
+        [
+          "Ca²⁺ などが脂肪酸イオンと難溶性の塩をつくる"
+        ]
+      ],
+      "explanation": [
+        "【沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "石けんは長い炭化水素鎖と水になじむ –COO⁻ をもつ。硬水中の Ca²⁺ は二つの脂肪酸イオンと電荷を打ち消し合い、水に溶けにくい塩をつくる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "水中で界面に集まれる脂肪酸イオンが減り、洗浄力も低下する。Ca は ＋2 のままで電子の授受はない。Na⁺ は既にイオンなので金属 Na と水の反応も起こらない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Ca²⁺＋2RCOO⁻ → (RCOO)₂Ca↓。Mg²⁺ でも同様に難溶性塩が生じる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【金属イオンの表】",
+        {
+          "type": "br"
+        },
+        "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+          "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+        },
+        {
+          "type": "br"
+        },
+        "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · Lipids",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/27-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_fat",
+      "conceptId": "chem_polymer_fat",
+      "question": [
+        "不飽和油脂に Ni 触媒を用いて水素を十分に付加する。主にどの結合が変化するか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "脂肪酸鎖の C＝C が C–C になる",
+      "choices": [
+        [
+          "C–C が C≡C になる"
+        ],
+        [
+          "グリセリンにペプチド結合ができる"
+        ],
+        [
+          "エステル結合が全て切れる"
+        ],
+        [
+          "脂肪酸鎖の C＝C が C–C になる"
+        ]
+      ],
+      "explanation": [
+        "【水素の付加と還元】",
+        {
+          "type": "br"
+        },
+        "Ni は表面で水素と二重結合の反応を促進する触媒、H₂ は水素の供給源であり還元剤である。両側の C に H が一つずつ結合する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "H は 0 → ＋1、各 C の酸化数は一つずつ下がる。通常の油脂の硬化では長い鎖の二重結合が標的であり、けん化に必要な強塩基は加えていない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "–CH＝CH–＋H₂ → –CH₂–CH₂–。シス二重結合による折れ曲がりが減ると鎖が並びやすく、融点が上がる傾向がある。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · Lipids",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/27-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_soap",
+      "conceptId": "chem_polymer_soap",
+      "question": [
+        "油脂を十分な NaOH 水溶液と加熱し、けん化を完了した。主な有機生成物はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "グリセリンと高級脂肪酸のナトリウム塩",
+      "choices": [
+        [
+          "グリセリンと水素"
+        ],
+        [
+          "エタノールと酢酸"
+        ],
+        [
+          "グリセリンと高級脂肪酸のナトリウム塩"
+        ],
+        [
+          "グリセリンと遊離の高級脂肪酸"
+        ]
+      ],
+      "explanation": [
+        "【塩基性加水分解と酸塩基反応】",
+        {
+          "type": "br"
+        },
+        "油脂はグリセリンと高級脂肪酸のエステルである。OH⁻ はカルボニル炭素に結合して加水分解を進め、最終的に酸部分はカルボキシラートとなる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "塩基性では遊離の脂肪酸は H⁺ を失う。Na⁺ は対イオンであり還元剤ではない。脂肪酸を遊離させるには、けん化後にさらに酸を加える必要がある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "一つの結合について RCOOR′＋OH⁻ → RCOO⁻＋R′OH。油脂の三つのエステル結合が切れるとグリセリンの OH が三つ戻る。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · Lipids",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/27-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_vinyl",
+      "conceptId": "chem_polymer_vinyl",
+      "question": [
+        "繰返し単位が –CH₂–CH(C₆H₅)– の付加重合体を与える単量体はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "CH₂＝CHC₆H₅",
+      "choices": [
+        [
+          "CH₂＝CHC₆H₅"
+        ],
+        [
+          "CH₃CH₂C₆H₅"
+        ],
+        [
+          "C₆H₅OH"
+        ],
+        [
+          "CH₂＝CHCH₂C₆H₅"
+        ]
+      ],
+      "explanation": [
+        "【付加重合】",
+        {
+          "type": "br"
+        },
+        "付加重合ではビニル基の C＝C の一方の結合が開いて隣の単量体につながる。逆に、主鎖の二つの C の間に二重結合を戻すと単量体を復元できる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "フェニル基 C₆H₅ は側鎖として残す。エチルベンゼンには必要な側鎖の二重結合がなく、CH₂ が余分な候補ではフェニル基が主鎖に直結しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "n CH₂＝CHC₆H₅ → [–CH₂–CH(C₆H₅)–]ₙ。スチレンからポリスチレンになるとき、水は脱離しない。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 31",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/31-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_polyamide",
+      "conceptId": "chem_polymer_polyamide",
+      "question": [
+        "主鎖に –NH–(CH₂)₆–NH–CO–(CH₂)₄–CO– を繰り返す高分子を、二種類の単量体から縮合重合する。組合せはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "ジアミンとジカルボン酸",
+      "choices": [
+        [
+          "ジオールとジカルボン酸"
+        ],
+        [
+          "アルケンとアルキン"
+        ],
+        [
+          "ジアミンとジオール"
+        ],
+        [
+          "ジアミンとジカルボン酸"
+        ]
+      ],
+      "explanation": [
+        "【縮合重合】",
+        {
+          "type": "br"
+        },
+        "主鎖の –NH–CO– がアミド結合である。C–N の位置で切り、N 側に H、カルボニル炭素側に OH を戻すとアミノ基とカルボキシ基を復元できる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "分子の両端で反応を続けるため、両方の官能基がそれぞれ二つ必要になる。ジオールとジカルボン酸では –O–CO– が生じ、主鎖に N が入らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H₂N(CH₂)₆NH₂ と HOOC(CH₂)₄COOH が単量体。アミド結合一つの形成につき H₂O 一分子が脱離する。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 31",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/31-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_network",
+      "conceptId": "chem_polymer_network",
+      "question": [
+        "硬化後のフェノール樹脂が加熱してもポリエチレンのようには流動しない主な理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "共有結合による三次元網目構造がある",
+      "choices": [
+        [
+          "全ての炭素が二重結合している"
+        ],
+        [
+          "共有結合による三次元網目構造がある"
+        ],
+        [
+          "分子間力が全く存在しない"
+        ],
+        [
+          "金属イオンのみからできている"
+        ]
+      ],
+      "explanation": [
+        "【高分子の架橋と熱硬化性】",
+        {
+          "type": "br"
+        },
+        "フェノールの OH は芳香環のオルト位とパラ位で反応を促す。ホルムアルデヒドは複数の環をつなぐメチレン橋などの炭素源となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "各環が複数方向につながると、鎖同士が滑るには共有結合を切る必要がある。鎖間の分子間力が弱まれば流動できる直鎖状の熱可塑性樹脂とここが違う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "代表的な橋は 芳香環–CH₂–芳香環。強く加熱すると軟化して再成形できる前に分解が進む。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 31",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/31-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_cellulose",
+      "conceptId": "chem_polymer_cellulose",
+      "question": [
+        "セルロースを無水酢酸でアセチル化したとき、主に変化する部分はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "–OH が –OCOCH₃ になる",
+      "choices": [
+        [
+          "–OH が –OCOCH₃ になる"
+        ],
+        [
+          "全てのグリコシド結合がアミドに変わる"
+        ],
+        [
+          "–OH が –NHCOCH₃ になる"
+        ],
+        [
+          "各糖残基がアミノ酸になる"
+        ]
+      ],
+      "explanation": [
+        "【エステル化】",
+        {
+          "type": "br"
+        },
+        "セルロースの各糖残基にある OH の O が無水酢酸のカルボニル炭素と反応する。無水酢酸はアセチル基 CH₃CO– の供与体である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "主な反応では糖残基をつなぐ骨格を保ち、OH の H をアセチル基で置換する。反応物に N がないため、アミドやアミノ酸は原子の保存に反する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cell–OH＋(CH₃CO)₂O → Cell–OCOCH₃＋CH₃COOH。Cell はセルロースの残りの部分を表す。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · 31",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/31-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_albumin",
+      "conceptId": "chem_polymer_albumin",
+      "question": [
+        "卵白アルブミンが水に溶ける一方で、毛髪のケラチンが水に溶けにくいことを最もよく説明するものはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "表面の親水性や分子間の架橋が異なる",
+      "choices": [
+        [
+          "高分子は全て水に溶けない"
+        ],
+        [
+          "ペプチド結合があれば必ず水に溶ける"
+        ],
+        [
+          "表面の親水性や分子間の架橋が異なる"
+        ],
+        [
+          "アルブミンにはアミノ酸がない"
+        ]
+      ],
+      "explanation": [
+        "【タンパク質の構造と溶解性】",
+        {
+          "type": "br"
+        },
+        "水は極性や電荷をもつ基の周りで水和する。卵白アルブミンでは水になじむ基が表面に現れ、水中に分散しやすい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "毛髪のケラチンでは繊維状の集合構造やジスルフィド結合などが分子を強く結び付ける。どちらもアミノ酸由来の高分子であり、分子量やペプチド結合の有無だけでは決まらない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "水と表面の相互作用、分子同士を引き離す難しさの両方を比較する。溶解のたびに主鎖を加水分解する必要はない。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · Amino Acids, Peptides, and Proteins",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/26-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_saltout",
+      "conceptId": "chem_polymer_saltout",
+      "question": [
+        "タンパク質水溶液に多量の硫酸アンモニウムを加えると沈澱し、塩を除くと元の活性を保って再び溶けた。主な現象はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "塩析",
+      "choices": [
+        [
+          "ペプチド結合の完全加水分解"
+        ],
+        [
+          "塩析"
+        ],
+        [
+          "不可逆的な熱変性"
+        ],
+        [
+          "アミノ酸の縮合重合"
+        ]
+      ],
+      "explanation": [
+        "【塩析と水和】",
+        {
+          "type": "br"
+        },
+        "硫酸アンモニウムは水中でイオンになり、強く水和する。高い塩濃度ではタンパク質が水中に分散している状態が不利になり、分子同士が集まりやすくなる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "塩を除くと溶解性も活性も戻ったことから、主鎖の切断や不可逆的な変性を仮定する必要はない。ここで塩は主に溶解性を調節している。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "透析膜を通れる小さなイオンを外へ移し、膜内に残るタンパク質が再溶解するかを調べられる。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · Amino Acids, Peptides, and Proteins",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/26-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_enzyme",
+      "conceptId": "chem_polymer_enzyme",
+      "question": [
+        "酵素 E が基質 S から生成物 P を作る単純な反応で、酵素が活性を保つときの代表的な過程はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "E＋S ⇄ ES → E＋P",
+      "choices": [
+        [
+          "E＋S → ES のまま止まる"
+        ],
+        [
+          "E＋S → 2E となる"
+        ],
+        [
+          "E＋S ⇄ ES → E＋P"
+        ],
+        [
+          "E＋S → P となり E は全て消える"
+        ]
+      ],
+      "explanation": [
+        "【酵素触媒】",
+        {
+          "type": "br"
+        },
+        "酵素は活性部位で基質に結合し、一時的な酵素–基質複合体 ES をつくる。反応に適した配置や相互作用によって活性化エネルギーを下げる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "生成物を放出すると E が再び利用できる。複合体は途中の状態であり、酵素が生成物の一部として毎回消費されるなら触媒として繰り返し働けない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "過程の両辺から E を消すと、正味は S → P。酵素が変えるのは反応速度であり、一定温度での平衡定数は変わらない。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · Amino Acids, Peptides, and Proteins",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/26-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_denature",
+      "conceptId": "chem_polymer_denature",
+      "question": [
+        "酵素を加熱した後、元の温度に戻しても活性が回復しなかった。ペプチド結合はほとんど切れていない。この観察と整合する説明はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "活性部位の立体構造が崩れて戻らなかった",
+      "choices": [
+        [
+          "活性部位の立体構造が崩れて戻らなかった"
+        ],
+        [
+          "冷却すると必ず基質が消滅する"
+        ],
+        [
+          "全てのアミノ酸が遊離した"
+        ],
+        [
+          "一次構造を保てば必ず活性は戻る"
+        ]
+      ],
+      "explanation": [
+        "【熱変性と基質特異性】",
+        {
+          "type": "br"
+        },
+        "加熱により、立体構造を保つ水素結合などの相互作用が乱れ得る。活性部位には離れた位置のアミノ酸側鎖が集まり、基質の結合や反応に適した配置をとる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "主鎖の配列を保っても、側鎖の配置が戻らなければ活性は戻らない。加熱後に分子同士が凝集する場合もある。全ての変性が不可逆とは限らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "一次構造はアミノ酸の配列である。今回の観察から主鎖の完全加水分解は除外できる。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · Amino Acids, Peptides, and Proteins",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/26-introduction"
+      ]
+    },
+    {
+      "id": "chem_polymer_charge",
+      "conceptId": "chem_polymer_charge",
+      "question": [
+        "pH 5.0 の緩衝液中で、アスパラギン酸（等電点 2.8）とアラニン（等電点 6.0）を電気泳動した。陽極へ移るのはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "アスパラギン酸のみ",
+      "choices": [
+        [
+          "どちらも移動しない"
+        ],
+        [
+          "アスパラギン酸のみ"
+        ],
+        [
+          "アラニンのみ"
+        ],
+        [
+          "両方"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基平衡と電気泳動】",
+        {
+          "type": "br"
+        },
+        "等電点は平均の正味電荷が 0 になる pH である。緩衝液は H⁺ の授受で pH を保つ。等電点より高い pH ではアミノ酸が H⁺ を手放した形の割合が増える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "アスパラギン酸では 5.0＞2.8 なので平均電荷が負になり、正の陽極へ引かれる。アラニンでは 5.0＜6.0 なので平均電荷が正となり、陰極へ移る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "–COOH ⇄ –COO⁻＋H⁺、–NH₃⁺ ⇄ –NH₂＋H⁺。どちらも H⁺ を一つ手放すたび正味電荷が一つ下がる。"
+      ],
+      "source": [
+        "OpenStax · Organic Chemistry · Amino Acids, Peptides, and Proteins",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/organic-chemistry/pages/26-introduction"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_polymer",
+      "label": "化学　高分子・油脂・タンパク質",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

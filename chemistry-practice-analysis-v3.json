@@ -1,0 +1,801 @@
+{
+  "version": 3,
+  "title": "化学　金属の分離と定性分析",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_analysis_residue",
+      "conceptId": "chem_analysis_residue",
+      "question": [
+        "Cu・Zn・Al の混合物に十分な希塩酸を加え、反応が完了してからろ過した。溶存酸素の影響を無視すると、ろ紙上に残る単体はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Cu のみ",
+      "choices": [
+        [
+          "Zn と Al"
+        ],
+        [
+          "Cu のみ"
+        ],
+        [
+          "Al のみ"
+        ],
+        [
+          "Cu と Zn"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応とろ過】",
+        {
+          "type": "br"
+        },
+        "希塩酸の H⁺ が酸化剤として電子を受け取る。Zn と Al は水素よりイオン化傾向が大きく、電子を渡して陽イオンになる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Cu は水素よりイオン化傾向が小さい。ここには硝酸のように Cu を酸化する別の試薬もない。Al の酸化皮膜は酸に溶けるので、金属 Al も最終的には溶ける。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Zn＋2H⁺ → Zn²⁺＋H₂。2Al＋6H⁺ → 2Al³⁺＋3H₂。固体の Cu だけがろ紙上に残る。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_missing",
+      "conceptId": "chem_analysis_missing",
+      "question": [
+        "Cu・Zn・Al の混合物を十分な希塩酸と反応させ、固体の Cu を全てろ別した。酸性のろ液に H₂S を通じても CuS が生じない決定的な理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "ろ液に Cu²⁺ の供給源がない",
+      "choices": [
+        [
+          "Cu²⁺ はろ紙の孔を通過できない"
+        ],
+        [
+          "CuS は希塩酸に容易に溶ける"
+        ],
+        [
+          "ろ液に Cu²⁺ の供給源がない"
+        ],
+        [
+          "酸性では S²⁻ が完全にゼロになる"
+        ]
+      ],
+      "explanation": [
+        "【物質の分離と沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "希塩酸で Zn と Al が溶け、Cu は固体のまま除かれた。H₂S は硫黄を供給する試薬であり、銅を供給できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "もし Cu²⁺ が溶けていれば、ろ紙を通過し、通常の希塩酸酸性でも難溶な黒色の CuS が生じ得る。酸性という条件だけで CuS を除外するのは誤りである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cu²⁺＋H₂S → CuS↓＋2H⁺。左辺の Cu²⁺ がないため、この式は今回のろ液には適用できない。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_select",
+      "conceptId": "chem_analysis_select",
+      "question": [
+        "Cu²⁺ と Zn²⁺ を含む希塩酸酸性の水溶液に H₂S を通じる。通常の陽イオン定性分析で沈澱するものはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "黒色の CuS のみ",
+      "choices": [
+        [
+          "黒色の CuS のみ"
+        ],
+        [
+          "白色の ZnS のみ"
+        ],
+        [
+          "CuS と ZnS の両方"
+        ],
+        [
+          "どちらも沈澱しない"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基平衡と沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "H₂S は弱酸であり、S²⁻ の供給源でもある。酸性では H⁺ が多く、H₂S が電離して S²⁻ を生じる割合が小さい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "同じ S²⁻ 濃度でも CuS は ZnS よりはるかに難溶である。ここでは CuS のイオン積だけが溶解度積を超える。金属の酸化数はともに＋2のままである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H₂S ⇄ 2H⁺＋S²⁻ は二段階の電離の合計。Cu²⁺＋S²⁻ → CuS↓。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_zincsulfide",
+      "conceptId": "chem_analysis_zincsulfide",
+      "question": [
+        "CuS をろ別した後の Zn²⁺ を含む酸性ろ液に、硫化物を十分に含むようにして液性を弱塩基性へ変えた。白色 ZnS が現れる理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "S²⁻ 濃度が高くなる",
+      "choices": [
+        [
+          "S²⁻ 濃度が高くなる"
+        ],
+        [
+          "S の酸化数が−2から0になる"
+        ],
+        [
+          "Zn²⁺ が金属 Zn に還元される"
+        ],
+        [
+          "ZnS の溶解度積がゼロになる"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基平衡と沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "塩基が H⁺ を受け取る。弱酸 H₂S の電離で生じた H⁺ が取り除かれると、電離が進んで S²⁻ が増える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "一定温度で溶解度積は変わらない。変わるのはイオン積である。ZnS 中の Zn は＋2、S は−2のままで、金属 Zn や単体 S は生じていない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "HS⁻＋OH⁻ ⇄ S²⁻＋H₂O。［Zn²⁺］［S²⁻］が溶解度積を上回ると Zn²⁺＋S²⁻ → ZnS↓。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_fes",
+      "conceptId": "chem_analysis_fes",
+      "question": [
+        "硫化鉄(Ⅱ)に希塩酸を作用させたときの正味の反応式はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "FeS＋2H⁺ → Fe²⁺＋H₂S",
+      "choices": [
+        [
+          "FeS＋2H⁺ → Fe²⁺＋S＋H₂"
+        ],
+        [
+          "FeS＋2H⁺ → Fe＋S＋2H⁺"
+        ],
+        [
+          "FeS＋H₂O → FeO＋H₂S"
+        ],
+        [
+          "FeS＋2H⁺ → Fe²⁺＋H₂S"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応・弱酸遊離】",
+        {
+          "type": "br"
+        },
+        "硫化物中の S²⁻ は H⁺ を受け取る塩基である。塩酸から H⁺ を二つ受け取ると弱酸 H₂S になり、気体として系外に出る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "FeS 中の Fe は初めから＋2である。金属鉄が H⁺ を還元して H₂ を出す反応とは出発物質が異なる。通常の希塩酸は硫化物を単体 S に酸化しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "FeS＋2HCl → FeCl₂＋H₂S↑。Cl⁻ は Fe²⁺ の対イオンで、S は−2のままである。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_ferric",
+      "conceptId": "chem_analysis_ferric",
+      "question": [
+        "Fe³⁺ を含む酸性水溶液に H₂S を通じると Fe²⁺ と単体の硫黄が生じた。H₂S の役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "還元剤",
+      "choices": [
+        [
+          "触媒"
+        ],
+        [
+          "乾燥剤"
+        ],
+        [
+          "酸化剤"
+        ],
+        [
+          "還元剤"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応】",
+        {
+          "type": "br"
+        },
+        "Fe³⁺ が Fe²⁺ になるには電子が必要である。H₂S 中の S は−2から0へ変化して電子を放出する。従って Fe³⁺ が酸化剤、H₂S が還元剤である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "H₂S は弱酸でもあるが、H⁺ の移動だけでは Fe の酸化数が下がらない。生じる固体が硫化鉄なら Fe を含むが、ここでは単体 S である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H₂S → S＋2H⁺＋2e⁻。Fe³⁺＋e⁻ → Fe²⁺ を2倍して加えると、2Fe³⁺＋H₂S → 2Fe²⁺＋S↓＋2H⁺。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_sulfate",
+      "conceptId": "chem_analysis_sulfate",
+      "question": [
+        "硫酸イオンと炭酸イオンを区別するため、試料に希塩酸を十分加え、気泡が止まってから BaCl₂ 水溶液を加える。希塩酸を先に加える目的はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "炭酸イオンを CO₂ として除く",
+      "choices": [
+        [
+          "硫酸イオンを SO₂ に還元する"
+        ],
+        [
+          "Ba²⁺ の供給源にする"
+        ],
+        [
+          "炭酸イオンを CO₂ として除く"
+        ],
+        [
+          "BaSO₄ を塩酸に溶かす"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "Ba²⁺ は SO₄²⁻ とも CO₃²⁻ とも白色沈澱をつくる。塩酸は酸として CO₃²⁻ に H⁺ を与え、炭酸由来の妨害を先に除く。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "BaSO₄ は希塩酸に極めて溶けにくい。Ba²⁺ は後から加えた BaCl₂ に由来する。希硫酸を酸として選ぶと、検出したい SO₄²⁻ を持ち込んでしまう。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CO₃²⁻＋2H⁺ → CO₂↑＋H₂O。次いで Ba²⁺＋SO₄²⁻ → BaSO₄↓。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_chloride",
+      "conceptId": "chem_analysis_chloride",
+      "question": [
+        "炭酸イオンが混在する試料で、Cl⁻ を AgNO₃ 水溶液により検出する。あらかじめ希硝酸を選んで酸性にする理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Cl⁻ を持ち込まず炭酸イオンを除ける",
+      "choices": [
+        [
+          "Cl⁻ を塩素に変えて沈澱させる"
+        ],
+        [
+          "Cl⁻ を持ち込まず炭酸イオンを除ける"
+        ],
+        [
+          "Ag⁺ を金属銀へ還元できる"
+        ],
+        [
+          "すべての銀塩を水に溶かせる"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "希硝酸が与える H⁺ によって CO₃²⁻ を CO₂ に変え、Ag₂CO₃ の生成を防ぐ。残る NO₃⁻ は Ag⁺ と難溶性塩をつくらない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "希塩酸でも炭酸イオンを除けるが、試薬に由来する Cl⁻ でも白色の AgCl が生じてしまう。ここで銀の酸化数は＋1のままである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CO₃²⁻＋2H⁺ → CO₂↑＋H₂O。Ag⁺＋Cl⁻ → AgCl↓。試薬由来の Cl⁻ と試料由来の Cl⁻ は区別できない。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_lead",
+      "conceptId": "chem_analysis_lead",
+      "question": [
+        "Pb²⁺ を含む水溶液に少量の KI 水溶液を加えた。黄色の沈澱を生じる正味の反応式はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Pb²⁺＋2I⁻ → PbI₂",
+      "choices": [
+        [
+          "2I⁻ → I₂＋2e⁻"
+        ],
+        [
+          "Pb²⁺＋2I⁻ → PbI₂"
+        ],
+        [
+          "Pb²⁺＋I⁻ → PbI⁺"
+        ],
+        [
+          "Pb²⁺＋2I⁻ → Pb＋I₂"
+        ]
+      ],
+      "explanation": [
+        "【沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "KI は水中で K⁺ と I⁻ に分かれる。Pb²⁺ と I⁻ が難溶な黄色のヨウ化鉛(Ⅱ)をつくる性質を用いる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "電荷が＋2の Pb²⁺ に対し、−1の I⁻ が二つで中性になる。この条件では Pb²⁺ に I⁻ を I₂ に酸化するだけの酸化力はない。K⁺ は水溶液に残る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Pb(NO₃)₂＋2KI → PbI₂↓＋2KNO₃。Pb は＋2、I は−1のままである。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_chromate",
+      "conceptId": "chem_analysis_chromate",
+      "question": [
+        "中性付近で AgNO₃ と Pb(NO₃)₂ の各水溶液に、別々に K₂CrO₄ 水溶液を加えた。生じる沈澱の色を銀塩、鉛塩の順に選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "赤褐色、黄色",
+      "choices": [
+        [
+          "白色、黄色"
+        ],
+        [
+          "赤褐色、黒色"
+        ],
+        [
+          "黄色、赤褐色"
+        ],
+        [
+          "赤褐色、黄色"
+        ]
+      ],
+      "explanation": [
+        "【沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "K₂CrO₄ は CrO₄²⁻ を供給する。赤褐色の Ag₂CrO₄、黄色の PbCrO₄ という固体の色は実験事実として押さえる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "試薬の溶液が黄色でも沈澱が同色とは限らない。Ag⁺ と Pb²⁺ の電荷の違いから組成は決められる。Cr は両方で＋6のままであり、色の差は還元の証拠にはならない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2Ag⁺＋CrO₄²⁻ → Ag₂CrO₄↓。Pb²⁺＋CrO₄²⁻ → PbCrO₄↓。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_dilution",
+      "conceptId": "chem_analysis_dilution",
+      "question": [
+        "AgNO₃ 水溶液と BaCl₂ 水溶液を混合する。AgCl が沈澱し始めるかを判断するため、溶解度積と比較する量はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "混合後、沈澱生成前の［Ag⁺］［Cl⁻］",
+      "choices": [
+        [
+          "混合後、沈澱生成前の［Ag⁺］［Cl⁻］"
+        ],
+        [
+          "混合前の両原液の濃度の積"
+        ],
+        [
+          "混合直後の［Ba²⁺］［Cl⁻］²"
+        ],
+        [
+          "混合直後の［Ag⁺］［Cl⁻］²"
+        ]
+      ],
+      "explanation": [
+        "【溶解平衡と沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "AgNO₃ は Ag⁺、BaCl₂ は式単位あたり二つの Cl⁻ を供給する。両方のイオンが同じ液量に広がった時点の濃度が必要である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "BaCl₂ の下付きの2は Cl⁻ の供給量に関係する。イオン積の指数は、沈澱する AgCl の溶解反応の係数から決まる。Ba²⁺ は結晶に入らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "AgCl ⇄ Ag⁺＋Cl⁻。混合直後のイオン積が Ksp を超えると沈澱が生じ、等しければちょうど飽和である。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    },
+    {
+      "id": "chem_analysis_flame",
+      "conceptId": "chem_analysis_flame",
+      "question": [
+        "Na⁺ と K⁺ を含む試料の炎色をコバルトガラス越しに見る。ガラスの主な役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "Na の強い黄色光を弱めて K の赤紫色を見やすくする",
+      "choices": [
+        [
+          "K の赤紫色の光だけを吸収して消す"
+        ],
+        [
+          "Na⁺ を沈澱させて炎から除く"
+        ],
+        [
+          "Na の強い黄色光を弱めて K の赤紫色を見やすくする"
+        ],
+        [
+          "K⁺ と錯イオンをつくり発光させる"
+        ]
+      ],
+      "explanation": [
+        "【炎色反応と光の選択吸収】",
+        {
+          "type": "br"
+        },
+        "炎の熱で励起された原子などが低いエネルギー状態へ戻るとき、元素ごとに特徴的な光を放つ。Na の黄色は強く、K の炎色を見えにくくする。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "コバルトガラスを置くのは炎と目の間で、試料に混ぜない。したがって沈澱や配位による分離は起こらない。透過する光の波長を選ぶ操作である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Na の黄色光を弱めた後にも K に由来する光が通る。試料中の Na の量はこの操作で変わらない。"
+      ],
+      "source": [
+        "Chemistry LibreTexts · Qualitative Cation Analysis",
+        {
+          "type": "br"
+        },
+        "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_General_Chemistry_%28Petrucci_et_al.%29/18%3A_Solubility_and_Complex-Ion_Equilibria/18.9%3A_Qualitative_Cation_Analysis"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_analysis",
+      "label": "化学　金属の分離と定性分析",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【金属イオンの表】",
+            {
+              "type": "br"
+            },
+            "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+              "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+            },
+            {
+              "type": "br"
+            },
+            "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。",
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

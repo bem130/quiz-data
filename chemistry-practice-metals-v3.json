@@ -1,0 +1,801 @@
+{
+  "version": 3,
+  "title": "化学　金属と化合物の性質",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_metals_passive",
+      "conceptId": "chem_metals_passive",
+      "question": [
+        "常温で鉄に濃硝酸を作用させると溶解がすぐ止まった。希硝酸には溶ける鉄がこの挙動を示す理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "緻密な酸化被膜が表面を覆う",
+      "choices": [
+        [
+          "濃硝酸には酸化力がない"
+        ],
+        [
+          "硝酸鉄が水に全く溶けない"
+        ],
+        [
+          "緻密な酸化被膜が表面を覆う"
+        ],
+        [
+          "鉄が水素よりイオン化しにくくなる"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応と不動態】",
+        {
+          "type": "br"
+        },
+        "濃硝酸は強い酸化剤であり、鉄の表面を急速に酸化する。生じた緻密な被膜が内部の鉄と溶液の接触を妨げる。この状態を不動態という。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "溶解の停止は酸化作用が弱いことを意味しない。鉄の表面が変わるため、鉄の単体としてのイオン化傾向だけでは反応の持続を予測できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "常温の濃硝酸で同様に不動態をつくる代表例は Al、Fe、Ni である。酸の濃度を条件として確認する。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_oxide",
+      "conceptId": "chem_metals_oxide",
+      "question": [
+        "Al₂O₃ の両性を示す事実はどれか。反応に必要な加熱などは行うものとする。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "酸にも強塩基にも反応する",
+      "choices": [
+        [
+          "酸にも強塩基にも反応する"
+        ],
+        [
+          "強塩基とだけ反応する"
+        ],
+        [
+          "酸とだけ反応する"
+        ],
+        [
+          "純水によく溶けて必ず中性になる"
+        ]
+      ],
+      "explanation": [
+        "【両性酸化物】",
+        {
+          "type": "br"
+        },
+        "酸性では酸化物中の酸素が H⁺ を受け取り水になり、Al³⁺ が溶け出す。強塩基性では OH⁻ が Al に配位して可溶性の錯イオンをつくる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "両性とは相手によって酸・塩基の両方と反応できる性質である。水中ではこうした強い酸性・塩基性の条件がなく、Al₂O₃ は水に溶けにくい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Al₂O₃＋6H⁺ → 2Al³⁺＋3H₂O。Al₂O₃＋2OH⁻＋3H₂O → 2[Al(OH)₄]⁻。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_zincmetal",
+      "conceptId": "chem_metals_zincmetal",
+      "question": [
+        "金属 Zn が NaOH 水溶液中で溶けて H₂ が生じるとき、Zn が出した電子を受け取り水素になる物質はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "H₂O",
+      "choices": [
+        [
+          "Zn²⁺"
+        ],
+        [
+          "H₂O"
+        ],
+        [
+          "O₂"
+        ],
+        [
+          "Na⁺"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応と錯イオン形成反応】",
+        {
+          "type": "br"
+        },
+        "Zn は 0 から＋2になる還元剤である。塩基性水溶液では水が電子を受け取り、水素が＋1から0になる。OH⁻ は酸化された Zn に配位して溶解を助ける。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "Na⁺ は水より還元されにくく、金属 Na は析出しない。O₂ の還元なら OH⁻ が生じても H₂ の生成を説明できない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2H₂O＋2e⁻ → H₂＋2OH⁻。Zn＋4OH⁻ → [Zn(OH)₄]²⁻＋2e⁻。加えると Zn＋2OH⁻＋2H₂O → [Zn(OH)₄]²⁻＋H₂。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_zinccompare",
+      "conceptId": "chem_metals_zinccompare",
+      "question": [
+        "Zn と ZnO を別々に十分な NaOH 水溶液と反応させる。両方が溶けても H₂ を発生するのはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Zn だけ",
+      "choices": [
+        [
+          "ZnO だけ"
+        ],
+        [
+          "両方"
+        ],
+        [
+          "どちらも発生しない"
+        ],
+        [
+          "Zn だけ"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応と両性酸化物】",
+        {
+          "type": "br"
+        },
+        "生成する [Zn(OH)₄]²⁻ では Zn は＋2である。金属 Zn は 0 から＋2に酸化され、放出した電子で水が還元されて H₂ が生じる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ZnO では既に Zn は＋2である。OH⁻ と水を取り込めば錯イオンになり、電子の供給がない。溶解そのものが水素発生を意味するわけではない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "ZnO＋2OH⁻＋H₂O → [Zn(OH)₄]²⁻。Zn＋2OH⁻＋2H₂O → [Zn(OH)₄]²⁻＋H₂。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_alumetal",
+      "conceptId": "chem_metals_alumetal",
+      "question": [
+        "金属 Al に十分な NaOH 水溶液を作用させた。表面の酸化被膜が溶けた後、主に生じるアルミニウムの化学種と気体はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "[Al(OH)₄]⁻ と H₂",
+      "choices": [
+        [
+          "Al(OH)₃ の沈澱と O₂"
+        ],
+        [
+          "Al³⁺ と O₂"
+        ],
+        [
+          "[Al(OH)₄]⁻ と Cl₂"
+        ],
+        [
+          "[Al(OH)₄]⁻ と H₂"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応と錯イオン形成反応】",
+        {
+          "type": "br"
+        },
+        "OH⁻ は両性の酸化被膜を溶かし、Al が酸化されると配位子として働く。Al は 0 から＋3となり、電子を受け取る水から H₂ が生じる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "過剰の塩基があると Al(OH)₃ は錯イオンになって溶ける。O₂ が水から出るには水の酸化が必要であり、Al から出た電子の行き先にはならない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Al＋4OH⁻ → [Al(OH)₄]⁻＋3e⁻。2H₂O＋2e⁻ → H₂＋2OH⁻。電子を六つにそろえると 2Al＋2OH⁻＋6H₂O → 2[Al(OH)₄]⁻＋3H₂。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_displace",
+      "conceptId": "chem_metals_displace",
+      "question": [
+        "鉄片を硫酸銅(Ⅱ)水溶液に入れ、赤色の金属が付着した。空気の影響を無視すると主な反応はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "Fe＋Cu²⁺ → Fe²⁺＋Cu",
+      "choices": [
+        [
+          "Fe²⁺＋Cu²⁺ → Fe＋Cu"
+        ],
+        [
+          "Fe＋SO₄²⁻ → FeSO₄＋2e⁻ のみ"
+        ],
+        [
+          "Cu＋Fe²⁺ → Cu²⁺＋Fe"
+        ],
+        [
+          "Fe＋Cu²⁺ → Fe²⁺＋Cu"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応】",
+        {
+          "type": "br"
+        },
+        "Fe は Cu よりイオン化傾向が大きく、金属 Fe が電子を放出する還元剤となる。溶液中の Cu²⁺ が電子を受け取る酸化剤で、赤色の Cu になる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "SO₄²⁻ は溶液中に残る。初めにあるのは Fe と Cu²⁺ なので、逆向きの反応に必要な Fe²⁺ と Cu の組合せは出発物質と一致しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Fe → Fe²⁺＋2e⁻。Cu²⁺＋2e⁻ → Cu。二式を加えると電子が相殺される。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_silverbranch",
+      "conceptId": "chem_metals_silverbranch",
+      "question": [
+        "銅線を硝酸銀水溶液に浸すと銀が析出し、溶液は青くなった。このとき酸化剤として働く粒子はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Ag⁺",
+      "choices": [
+        [
+          "Cu²⁺"
+        ],
+        [
+          "NO₃⁻"
+        ],
+        [
+          "Ag⁺"
+        ],
+        [
+          "Cu"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応】",
+        {
+          "type": "br"
+        },
+        "青色は Cu²⁺ の生成、銀の析出は Ag⁺ が金属 Ag になった証拠である。酸化剤は相手から電子を受け取るので、＋1から0になった Ag⁺ である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "硝酸銀水溶液に濃硝酸を加えた条件ではない。NO₃⁻ はこの反応では対イオンである。Cu は電子を放出する還元剤で、Cu²⁺ はその生成物である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Cu → Cu²⁺＋2e⁻。Ag⁺＋e⁻ → Ag を2倍すると、Cu＋2Ag⁺ → Cu²⁺＋2Ag。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_sodium",
+      "conceptId": "chem_metals_sodium",
+      "question": [
+        "金属 Na が常温の水と反応した後、水溶液が塩基性となる理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "水が電子を受け取り OH⁻ を生じる",
+      "choices": [
+        [
+          "Na⁺ が酸化されて OH⁻ を生じる"
+        ],
+        [
+          "H₂ が水中で電離して OH⁻ を出す"
+        ],
+        [
+          "水が電子を受け取り OH⁻ を生じる"
+        ],
+        [
+          "Na が水から酸素だけを奪って O₂ を出す"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応】",
+        {
+          "type": "br"
+        },
+        "Na は電子を放しやすく、0 から＋1になる還元剤である。水が酸化剤として電子を受け取ると、水素の一部が＋1から0になり H₂ となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "水の還元では水素と同時に OH⁻ が残る。Na⁺ 自体の酸化や H₂ の電離を仮定する必要はない。O は−2のままで O₂ にはならない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "2Na → 2Na⁺＋2e⁻。2H₂O＋2e⁻ → H₂＋2OH⁻。合わせて 2Na＋2H₂O → 2NaOH＋H₂。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_steam",
+      "conceptId": "chem_metals_steam",
+      "question": [
+        "高温の鉄に水蒸気を作用させ、黒色の Fe₃O₄ と水素が生じた。水蒸気の役割はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "鉄から電子を受け取る酸化剤",
+      "choices": [
+        [
+          "鉄から電子を受け取る酸化剤"
+        ],
+        [
+          "反応前後で量が変わらない触媒"
+        ],
+        [
+          "鉄に配位するだけの配位子"
+        ],
+        [
+          "鉄に電子を渡す還元剤"
+        ]
+      ],
+      "explanation": [
+        "【酸化還元反応】",
+        {
+          "type": "br"
+        },
+        "Fe は単体の0から酸化物中の＋2または＋3へ酸化される。水蒸気の H は＋1から0に還元されるので、水蒸気は電子の受取側である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "常温の水に鉄片を入れただけでは同様の水素発生は容易に進まない。高温は反応を進みやすくする条件であり、水は酸素と水素の供給源として消費される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Fe₃O₄ 中の O が四つなので H₂O が四つ必要となる。3Fe＋4H₂O → Fe₃O₄＋4H₂。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_carbonates",
+      "conceptId": "chem_metals_carbonates",
+      "question": [
+        "同じ濃度の希薄な NaOH 水溶液と石灰水に、別々に少量の CO₂ を通じた。白く濁るのはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "石灰水だけ",
+      "choices": [
+        [
+          "両方"
+        ],
+        [
+          "石灰水だけ"
+        ],
+        [
+          "どちらも濁らない"
+        ],
+        [
+          "NaOH 水溶液だけ"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基反応と沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "CO₂ は酸性酸化物で、塩基の OH⁻ と反応して CO₃²⁻ を生じる。両方に CO₃²⁻ が生じても、組み合わさる陽イオンが違う。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "CaCO₃ は水に難溶で、Na₂CO₃ は水に溶けやすい。NaOH 水溶液で白濁しないことは、CO₂ と反応しなかったことを意味しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CO₂＋2OH⁻ → CO₃²⁻＋H₂O。石灰水ではさらに Ca²⁺＋CO₃²⁻ → CaCO₃↓。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_lime",
+      "conceptId": "chem_metals_lime",
+      "question": [
+        "石灰水に CO₂ を通じてできた白い沈澱に、さらに十分な CO₂ を通じると透明になった。溶解を説明する式はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "CaCO₃＋CO₂＋H₂O → Ca²⁺＋2HCO₃⁻",
+      "choices": [
+        [
+          "Ca²⁺＋CO₃²⁻ → CaCO₃"
+        ],
+        [
+          "CaCO₃＋CO₂＋H₂O → Ca²⁺＋2HCO₃⁻"
+        ],
+        [
+          "CaCO₃ → CaO＋CO₂"
+        ],
+        [
+          "CaCO₃＋H₂O → Ca＋H₂CO₃＋O"
+        ]
+      ],
+      "explanation": [
+        "【酸塩基平衡と沈澱の溶解】",
+        {
+          "type": "br"
+        },
+        "過剰の CO₂ が水に溶けて生じる炭酸は酸である。沈澱から溶け出す CO₃²⁻ が塩基として H⁺ を受け取り、HCO₃⁻ に変わる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "遊離 CO₃²⁻ が減ると CaCO₃ がさらに溶ける。加熱による分解なら高温が必要であり、CO₂ を加えた水中で透明になる理由にならない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H₂CO₃＋CO₃²⁻ ⇄ 2HCO₃⁻。Ca は＋2、炭素はどれも＋4であり、電子移動はない。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    },
+    {
+      "id": "chem_metals_hardness",
+      "conceptId": "chem_metals_hardness",
+      "question": [
+        "Ca²⁺ と HCO₃⁻ を多く含む一時硬水を煮沸すると白い固体が生じる。ろ過後に水の硬度が下がる理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "CaCO₃ が析出して Ca²⁺ が減る",
+      "choices": [
+        [
+          "CaCO₃ が析出して Ca²⁺ が減る"
+        ],
+        [
+          "Ca が単体となって析出する"
+        ],
+        [
+          "水だけが蒸発して Ca²⁺ が薄まる"
+        ],
+        [
+          "Ca²⁺ が蒸気とともに蒸発する"
+        ]
+      ],
+      "explanation": [
+        "【気体の放出と沈澱生成反応】",
+        {
+          "type": "br"
+        },
+        "加熱すると水に溶けた CO₂ が逃げやすい。HCO₃⁻ から CO₂ と CO₃²⁻ が生じ、Ca²⁺ は難溶の CaCO₃ として水中から取り除かれる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "水だけの蒸発ではむしろ濃度が上がる。Ca²⁺ は気化しにくく、電子を供給する還元剤もない。硫酸塩による硬度には同じ除去法が使えない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Ca²⁺＋2HCO₃⁻ → CaCO₃↓＋CO₂↑＋H₂O。過剰の CO₂ で石灰石が溶ける反応の逆向きである。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 18",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/18-introduction"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_metals",
+      "label": "化学　金属と化合物の性質",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【金属イオンの表】",
+            {
+              "type": "br"
+            },
+            "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+              "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+            },
+            {
+              "type": "br"
+            },
+            "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。",
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

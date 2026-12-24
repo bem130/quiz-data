@@ -1,0 +1,801 @@
+{
+  "version": 3,
+  "title": "化学　反応熱・速度・物質の構造",
+  "description": "全12問。紙とペンを使わず、条件と観察から判断する四択。解答後に根拠と他の候補との違いを確認できる。",
+  "table": [
+    {
+      "id": "chem_energy_waterstate",
+      "conceptId": "chem_energy_waterstate",
+      "question": [
+        "同温度で、H₂ と O₂ から水蒸気を生じる反応の ΔH が分かっている。同量の液体の水を生成物とする場合、ΔH をどう直すか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "水の蒸発に必要な熱量を引く",
+      "choices": [
+        [
+          "水の状態に関係なく同じ値を使う"
+        ],
+        [
+          "元の ΔH の符号だけを逆にする"
+        ],
+        [
+          "水の蒸発に必要な熱量を足す"
+        ],
+        [
+          "水の蒸発に必要な熱量を引く"
+        ]
+      ],
+      "explanation": [
+        "【生成エンタルピーと相変化】",
+        {
+          "type": "br"
+        },
+        "初めに気体の水をつくり、それを液体にする経路を考える。凝縮すると分子間の引力によって低いエネルギー状態へ移るので、熱を放出する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "与えられた蒸発熱は液体から気体への値である。今回は逆向きに進むため符号が反転する。H₂ と O₂ から水をつくる反応の向きはそのままでよい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "H₂O(気) → H₂O(液) の ΔH は負。液体の生成エンタルピーは気体の値より小さく、より負になる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Thermochemistry",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/5-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_hess",
+      "conceptId": "chem_energy_hess",
+      "question": [
+        "黒鉛と CO の燃焼エンタルピーを使い、黒鉛から CO が生成する反応の ΔH を求めたい。各燃焼は CO₂ を同量生じるとする。どう組み合わせるか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "黒鉛の燃焼から CO の燃焼を引く",
+      "choices": [
+        [
+          "CO の燃焼から黒鉛の燃焼を引く"
+        ],
+        [
+          "二つの燃焼をそのまま加える"
+        ],
+        [
+          "黒鉛の燃焼から CO の燃焼を引く"
+        ],
+        [
+          "二つの燃焼の向きをともに逆にして加える"
+        ]
+      ],
+      "explanation": [
+        "【ヘスの法則】",
+        {
+          "type": "br"
+        },
+        "目的の式で黒鉛は左辺、CO は右辺にある。黒鉛の燃焼はそのまま使い、CO を左辺に含む燃焼式だけを逆にするとよい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "二つとも順方向に足すと、目的の生成物である CO が消費されてしまう。一方を逆にするからこそ、両経路に共通する CO₂ が消える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "C＋O₂ → CO₂ と CO₂ → CO＋½O₂ を加えると C＋½O₂ → CO。第2式の ΔH は CO の燃焼の逆符号である。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Thermochemistry",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/5-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_bonds",
+      "conceptId": "chem_energy_bonds",
+      "question": [
+        "気相で H₂＋Cl₂ → 2HCl が発熱反応となる理由を、結合の切断と形成から選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "結合の形成時に放出される熱量が、切断に必要な熱量より大きい",
+      "choices": [
+        [
+          "結合の形成も切断も吸熱である"
+        ],
+        [
+          "結合の形成時に放出される熱量が、切断に必要な熱量より大きい"
+        ],
+        [
+          "分子の総数が等しいので反応熱はゼロである"
+        ],
+        [
+          "結合を切るときだけ熱を放出する"
+        ]
+      ],
+      "explanation": [
+        "【結合エネルギー】",
+        {
+          "type": "br"
+        },
+        "結合した二原子を引き離すにはエネルギーが必要である。反対に、離れた原子が結合して安定な状態に移るとエネルギーを放出する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "H–H と Cl–Cl はそれぞれ一つ切れ、H–Cl は二つできる。分子総数が同じでも結合の種類と強さは違うため、熱の収支はゼロとは限らない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "結合を切るエネルギーを D とすると、ΔH ≈ D(H–H)＋D(Cl–Cl)−2D(H–Cl)。発熱なので負になる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Thermochemistry",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/5-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_path",
+      "conceptId": "chem_energy_path",
+      "question": [
+        "一段階の反応経路図で、生成物が反応物より低い位置にあり、途中に山が一つある。正逆の活性化エネルギーの関係はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "逆反応の方が大きい",
+      "choices": [
+        [
+          "正逆で等しい"
+        ],
+        [
+          "正反応の方が大きい"
+        ],
+        [
+          "逆反応の方が大きい"
+        ],
+        [
+          "正反応の活性化エネルギーは負になる"
+        ]
+      ],
+      "explanation": [
+        "【活性化エネルギー】",
+        {
+          "type": "br"
+        },
+        "活性化エネルギーは各方向の出発点から山頂までの高さである。正反応では反応物から、逆反応では生成物から同じ山頂に向かう。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "生成物の方が低い位置にあるので、逆向きに戻るにはより高く登る必要がある。正反応が発熱でも、途中の山を越えるエネルギーは必要である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "逆反応の障壁から正反応の障壁を引いた値が、反応物から生成物までのエネルギーの低下分に等しい。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 12",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/12-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_catalyst",
+      "conceptId": "chem_energy_catalyst",
+      "question": [
+        "一定温度で平衡に達した可逆反応に、正逆両方を促進する触媒を加えた。濃度変化を無視できるとき、添加後に起こることはどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "正逆の速度がともに増し、平衡組成は変わらない",
+      "choices": [
+        [
+          "正反応だけ速くなり、生成物が増える"
+        ],
+        [
+          "平衡にあるので正逆の反応がともに止まる"
+        ],
+        [
+          "反応熱が変わり、平衡定数が増える"
+        ],
+        [
+          "正逆の速度がともに増し、平衡組成は変わらない"
+        ]
+      ],
+      "explanation": [
+        "【触媒と動的平衡】",
+        {
+          "type": "br"
+        },
+        "触媒は反応途中に関与し、活性化エネルギーの低い経路を与える。反応の前後で再生し、反応物と生成物のエネルギー差を変えない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "平衡は正逆の反応が同じ速度で続く状態である。触媒を加えると粒子の交換は速くなるが、同温度で平衡定数が変わることはない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "濃度が一定という観察から分かるのは正反応速度と逆反応速度の差がゼロということだけである。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 12",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/12-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_slope",
+      "conceptId": "chem_energy_slope",
+      "question": [
+        "反応物 A の濃度を縦軸、時間を横軸にとる。曲線は右下がりで、時間がたつほど水平に近づいた。A の瞬間的な消費速度はどう変化するか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "正の値で、次第に小さくなる",
+      "choices": [
+        [
+          "正の値で、次第に大きくなる"
+        ],
+        [
+          "正の値で、次第に小さくなる"
+        ],
+        [
+          "濃度が下がり続けるので常に一定"
+        ],
+        [
+          "負の値で、次第にゼロから遠ざかる"
+        ]
+      ],
+      "explanation": [
+        "【濃度時間曲線】",
+        {
+          "type": "br"
+        },
+        "ある時刻の濃度変化率は、曲線のその点に引いた接線の傾きである。右下がりなら傾きは負であるが、消費速度は減少量を正にとる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "水平に近づくほど、同じ短時間に失われる A の量は小さくなる。グラフの高さが濃度、傾きの絶対値がその時点の消費速度に対応する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "A の消費速度＝−d[A]/dt。水平な接線なら、その瞬間の正味の消費速度はゼロである。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 12",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/12-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_powder",
+      "conceptId": "chem_energy_powder",
+      "question": [
+        "同質量の大理石の塊と粉末を別々に十分な希塩酸に入れた。温度と初めの酸の濃度は同じで、どちらも完全に反応する。粉末の特徴はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "初めの CO₂ 発生速度は大きく、総量は等しい",
+      "choices": [
+        [
+          "初めの CO₂ 発生速度は大きく、総量は等しい"
+        ],
+        [
+          "初めの発生速度も総量も大きい"
+        ],
+        [
+          "初めの発生速度も総量も小さい"
+        ],
+        [
+          "初めの発生速度は等しく、総量は大きい"
+        ]
+      ],
+      "explanation": [
+        "【反応速度と酸塩基反応】",
+        {
+          "type": "br"
+        },
+        "希塩酸は H⁺ を供給し、大理石の炭酸イオンが H⁺ を受け取る。粉砕すると酸に接する表面積が増え、同時に反応できる場所が増える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "炭素の酸化数は＋4のままである。塩酸は過剰なので、最終的に出る CO₂ の量は初めの CaCO₃ の量で決まる。粉砕しても炭素は増えない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "CaCO₃＋2H⁺ → Ca²⁺＋CO₂＋H₂O。発生量と時間のグラフなら初めの傾きが大きく、最後の高さは同じになる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · 12",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/12-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_fcc",
+      "conceptId": "chem_energy_fcc",
+      "question": [
+        "硬い球とみなした同じ原子が面心立方格子をつくる。単位格子の一つの面で、隣り合う球の中心を接触順に三つ結ぶ直線はどこか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "面の対角線",
+      "choices": [
+        [
+          "立方体の体対角線"
+        ],
+        [
+          "面の対角線"
+        ],
+        [
+          "向かい合う面の中心を結ぶ線"
+        ],
+        [
+          "立方体の一辺"
+        ]
+      ],
+      "explanation": [
+        "【金属結晶】",
+        {
+          "type": "br"
+        },
+        "面心立方格子には各頂点と各面の中心に原子がある。一つの面を見ると、対角線が頂点・面の中心・反対の頂点を順に通る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "体対角線の中央に原子があるのは体心立方格子である。面心立方格子の一辺では、両端の原子の間に別の球の中心がない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "面の対角線には両端の半径二つと中央の直径一つが並ぶ。対角線の長さは原子半径四つ分となる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Liquids and Solids",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_ionsize",
+      "conceptId": "chem_energy_ionsize",
+      "question": [
+        "O²⁻、F⁻、Na⁺、Mg²⁺ は電子数が等しい。イオン半径が最も小さいものを選べ。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "Mg²⁺",
+      "choices": [
+        [
+          "O²⁻"
+        ],
+        [
+          "F⁻"
+        ],
+        [
+          "Mg²⁺"
+        ],
+        [
+          "Na⁺"
+        ]
+      ],
+      "explanation": [
+        "【電子配置と周期性】",
+        {
+          "type": "br"
+        },
+        "四つのイオンはいずれも電子を10個もち、電子が入る殻の数も同じである。そこで、電子を引き付ける原子核の正電荷を比較する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "同じ電子配置なら、陽子数が多いほど電子雲が強く引き寄せられ、半径は小さくなる。陽子数は O、F、Na、Mg の順に増える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "Mg²⁺ は陽子12個で電子10個を引く。最も外側の殻が異なるイオン同士には、この比較をそのまま適用できない。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Liquids and Solids",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_dipole",
+      "conceptId": "chem_energy_dipole",
+      "question": [
+        "CO₂ と H₂O はどちらも極性のある結合をもつ。分子全体に極性があるのはどちらか。",
+        {
+          "type": "br"
+        },
+        "〔目標20秒・打切40秒〕"
+      ],
+      "answer": "H₂O だけ",
+      "choices": [
+        [
+          "CO₂ だけ"
+        ],
+        [
+          "両方"
+        ],
+        [
+          "どちらにもない"
+        ],
+        [
+          "H₂O だけ"
+        ]
+      ],
+      "explanation": [
+        "【分子の形と極性】",
+        {
+          "type": "br"
+        },
+        "O は C や H より電気陰性度が大きく、どちらの分子でも共有電子対は O 側へ偏る。分子全体では偏りの大きさと向きを合わせて考える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "CO₂ は直線形なので二つの偏りが反対向きで相殺する。H₂O は O に二組の非共有電子対があり折れ線形となるため、偏りが打ち消し切れない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "結合の極性を矢印で表すと、CO₂ はベクトル和がゼロ、H₂O はゼロ以外になる。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Liquids and Solids",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_conduct",
+      "conceptId": "chem_energy_conduct",
+      "question": [
+        "NaCl の固体は電気をほとんど通さないが、融解すると電気を通す。何が変わるためか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "イオンが電場に応じて移動できる",
+      "choices": [
+        [
+          "イオンが電場に応じて移動できる"
+        ],
+        [
+          "融解時に初めてイオンができる"
+        ],
+        [
+          "NaCl が金属 Na と Cl₂ に全て分解する"
+        ],
+        [
+          "金属と同じ自由電子だけが電気を運ぶ"
+        ]
+      ],
+      "explanation": [
+        "【イオン結晶と導電性】",
+        {
+          "type": "br"
+        },
+        "NaCl は固体の段階から Na⁺ と Cl⁻ で構成される。ただし結晶では各イオンが格子上の位置に束縛され、電荷を遠くまで運びにくい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "融解すると規則正しい配列が崩れ、正負のイオンが逆方向へ移動できるようになる。融解自体で Na の酸化数＋1や Cl の−1は変化しない。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "相変化だけなら NaCl(固) → NaCl(液)。金属 Na と Cl₂ の生成には別に電気分解などが必要となる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【金属イオンの表】",
+        {
+          "type": "br"
+        },
+        "Li K Ca Na Mg Al Mn Zn Fe Cd Ni Sn Pb (H) Cu Hg Ag Pt Au",
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"840\" height=\"294\" viewBox=\"0 0 840 294\"><rect x=\"0\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">　</text><rect x=\"60\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"90\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mg</text><rect x=\"120\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"150\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Al</text><rect x=\"180\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"210\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Mn</text><rect x=\"240\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"270\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Zn</text><rect x=\"300\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"330\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe²⁺</text><rect x=\"360\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"390\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Fe³⁺</text><rect x=\"420\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"450\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cd</text><rect x=\"480\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"510\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ni</text><rect x=\"540\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"570\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Sn</text><rect x=\"600\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"630\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Pb</text><rect x=\"660\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"690\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Cu</text><rect x=\"720\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"750\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Hg</text><rect x=\"780\" y=\"0\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"810\" y=\"28\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">Ag</text><rect x=\"0\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">aq</text><rect x=\"60\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡緑</text><rect x=\"360\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄褐</text><rect x=\"420\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"70\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青</text><rect x=\"720\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"42\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"330\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑白</text><rect x=\"360\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"390\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">赤褐</text><rect x=\"420\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">緑</text><rect x=\"540\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青白</text><rect x=\"720\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"750\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"780\" y=\"84\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"810\" y=\"112\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">褐</text><rect x=\"0\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"180\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"240\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"480\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"510\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">青紫</text><rect x=\"540\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"600\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"690\" y=\"154\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">深青</text><rect x=\"720\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"126\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">OH</text><rect x=\"60\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"150\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"180\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"540\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"570\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">3</text><rect x=\"600\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"630\" y=\"196\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"660\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"720\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"168\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"0\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">NH₃</text><rect x=\"60\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"120\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"180\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"240\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"270\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"300\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"360\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"420\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"480\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"510\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">6</text><rect x=\"540\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"600\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"660\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"690\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">4</text><rect x=\"720\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><rect x=\"780\" y=\"210\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#e0f4ed\"/><text x=\"810\" y=\"238\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">2</text><rect x=\"0\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#15334a\"/><text x=\"30\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#ffffff\">S</text><rect x=\"60\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"120\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"150\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"180\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"210\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">淡桃</text><rect x=\"240\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><text x=\"270\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">白</text><rect x=\"300\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"360\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"420\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"450\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黄</text><rect x=\"480\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"540\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><text x=\"570\" y=\"280\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#10283e\">黒褐</text><rect x=\"600\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"660\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/><rect x=\"720\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#ffffff\"/><rect x=\"780\" y=\"252\" width=\"60\" height=\"42\" stroke=\"#bbcbd7\" fill=\"#f1f5f9\"/></svg>",
+          "alt": "aq Mn淡桃、Fe²⁺淡緑、Fe³⁺黄褐、Ni緑、Cu青。OH Fe²⁺緑白、Fe³⁺赤褐、Ni緑、Cu青白、Hg黄、Ag褐。NH₃ Ni青紫、Cu深青。OH Al4、Zn4、Sn3、Pb4。NH₃ Zn4、Ni6、Cu4、Ag2。S Al白、Mn淡桃、Zn白、Cd黄、Sn黒褐"
+        },
+        {
+          "type": "br"
+        },
+        "上から水溶液の色、少量のNaOHによる沈澱色、過剰のアンモニア水での錯イオンの色。数字は過剰のOH⁻、NH₃がそれぞれ配位する数。Sは硫化物に関連する色で、Alの白は水中で生じるAl(OH)₃。空欄は省略を示す。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Liquids and Solids",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-introduction"
+      ]
+    },
+    {
+      "id": "chem_energy_ice",
+      "conceptId": "chem_energy_ice",
+      "question": [
+        "同じ質量の氷と液体の水を 0 ℃、大気圧で比べる。氷の体積が大きくなる主な理由はどれか。",
+        {
+          "type": "br"
+        },
+        "〔目標30秒・打切60秒〕"
+      ],
+      "answer": "水素結合により空隙の多い立体構造ができる",
+      "choices": [
+        [
+          "水素結合により空隙の多い立体構造ができる"
+        ],
+        [
+          "氷になると H₂O が H₂ と O₂ に分解する"
+        ],
+        [
+          "氷になると水分子の数が増える"
+        ],
+        [
+          "氷では全ての水素結合が切れる"
+        ]
+      ],
+      "explanation": [
+        "【水素結合と結晶構造】",
+        {
+          "type": "br"
+        },
+        "通常の氷では一つの水分子の周囲に水素結合で結ばれた水分子がほぼ正四面体状に並び、隙間の多い網目をつくる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "融解で規則的な網目の一部が崩れると、分子が隙間を占めやすくなる。水分子の総数は変わらず、液体にも水素結合は残る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "【式・観察で確かめる】",
+        {
+          "type": "br"
+        },
+        "密度は質量を体積で割った量なので、同質量で体積が大きい氷の方が密度が小さく水に浮く。"
+      ],
+      "source": [
+        "OpenStax · Chemistry 2e · Liquids and Solids",
+        {
+          "type": "br"
+        },
+        "https://openstax.org/books/chemistry-2e/pages/10-introduction"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chem_energy",
+      "label": "化学　反応熱・速度・物質の構造",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "svg",
+              "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"204\" viewBox=\"0 0 360 204\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"34\" fill=\"#15334a\"/><text x=\"10\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">反応</text><text x=\"176\" y=\"23\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#ffffff\">着目するもの</text><rect x=\"0\" y=\"34\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸塩基反応</text><text x=\"176\" y=\"57\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">H⁺の移動</text><rect x=\"0\" y=\"68\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">酸化還元反応</text><text x=\"176\" y=\"91\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">電子の移動</text><rect x=\"0\" y=\"102\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">沈澱生成反応</text><text x=\"176\" y=\"125\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">難溶性物質の生成</text><rect x=\"0\" y=\"136\" width=\"360\" height=\"34\" fill=\"#ffffff\"/><text x=\"10\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">錯イオン形成反応</text><text x=\"176\" y=\"159\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">配位子の結合</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"34\" fill=\"#eef5fa\"/><text x=\"10\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">熱分解反応</text><text x=\"176\" y=\"193\" font-family=\"sans-serif\" font-size=\"16\" fill=\"#10283e\">加熱による分解</text></svg>",
+              "alt": "酸塩基反応　H⁺の移動。酸化還元反応　電子の移動。沈澱生成反応　難溶性物質の生成。錯イオン形成反応　配位子の結合。熱分解反応　加熱による分解"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【分野の参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

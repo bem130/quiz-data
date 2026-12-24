@@ -1,13 +1,13 @@
 {
   "version": 3,
-  "title": "地理　雨温図・季節風と農業用水",
-  "description": "気象庁の5地点の平年値で半球・季節性・乾季を識別し、稲の作期と灌漑、綿作の成立条件を考える。",
+  "title": "地理　気候・植生　季節性と農業用水",
+  "description": "気候・植生　季節性と農業用水。複数の候補を比較し、解答後に判別の根拠を確認する。",
   "table": [
     {
-      "id": "clim-cape",
-      "conceptId": "clim-cape",
+      "id": "geo26-climate-1",
+      "conceptId": "geo26-climate-1",
       "question": [
-        "図はある都市の雨温図である。最も暖かい季節と雨の多い季節を照合し、該当する都市を選べ。",
+        "雨温図の都市で露地栽培をする。高温期の水不足に備える時期と、同じ降水の季節性をもつ北半球の都市を選べ。",
         {
           "type": "br"
         },
@@ -20,37 +20,30 @@
           "alt": "月平均気温・月降水量。1月 21.6℃・9.6mm、2月 21.7℃・10.6mm、3月 20.2℃・13.1mm、4月 17.7℃・41.4mm、5月 15.3℃・63.1mm、6月 13.1℃・89mm、7月 12.5℃・81.2mm、8月 12.9℃・73mm、9月 14.4℃・44.1mm、10月 16.8℃・29mm、11月 18.5℃・26.4mm、12月 20.6℃・12.1mm"
         }
       ],
-      "answer": "ケープタウン",
       "choices": [
         [
-          "シンガポール"
+          "12〜2月・マドリード"
         ],
         [
-          "バンコク"
+          "6〜8月・バンコク"
         ],
         [
-          "ケープタウン"
+          "12〜2月・バンコク"
         ],
         [
-          "マドリード"
+          "6〜8月・マドリード"
         ]
       ],
+      "answer": "12〜2月・マドリード",
       "explanation": [
-        "1〜2月が約22℃と高く、7月が約13℃と低いので南半球の中緯度を考える。気温が低い6〜8月に雨が多く、夏に乾くケープタウンである。",
+        "1月前後が高温で少雨なので南半球の夏乾燥型。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "地中海性気候は夏に乾燥し冬に雨が多いという季節関係で識別する。南半球のケープタウンでは夏が年末年始に当たるので、北半球とは雨の少ない月が半年ほどずれる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "マドリードも夏に乾くが高温なのは7月頃である。バンコクとシンガポールは最寒月でも月平均気温が25℃を上回る。降水量の棒だけを見て半球を決めない。"
+        "ケープタウンに当たる。マドリードも夏に乾燥するが、暦の上では半年ずれる。"
       ],
       "source": [
         "気象庁　月別平年値　ケープタウン",
@@ -89,14 +82,22 @@
         {
           "type": "br"
         },
-        "https://weather.metoffice.gov.uk/climate/climate-explained/climate-zones"
+        "https://weather.metoffice.gov.uk/climate/climate-explained/climate-zones",
+        {
+          "type": "br"
+        },
+        "FAO　Crop Water Needs（作物の成長段階と必要水量）",
+        {
+          "type": "br"
+        },
+        "https://www.fao.org/4/s2022e/s2022e02.htm"
       ]
     },
     {
-      "id": "clim-madrid",
-      "conceptId": "clim-madrid",
+      "id": "geo26-climate-2",
+      "conceptId": "geo26-climate-2",
       "question": [
-        "図の都市では夏の水不足が問題になる。気温と降水量の季節変化を正しく捉えた説明はどれか。",
+        "図の都市とケープタウンの両方で雨水を貯めて夏に利用する。図の都市で貯水を進めやすい半年と、その理由を選べ。",
         {
           "type": "br"
         },
@@ -109,37 +110,30 @@
           "alt": "月平均気温・月降水量。1月 6.5℃・31.5mm、2月 8℃・33.5mm、3月 11.3℃・33mm、4月 13.6℃・47.2mm、5月 17.5℃・49mm、6月 22.7℃・21.5mm、7月 26.1℃・10.5mm、8月 25.7℃・10.1mm、9月 21℃・23mm、10月 15.4℃・61.4mm、11月 9.9℃・54.3mm、12月 7℃・47.8mm"
         }
       ],
-      "answer": "北半球で、気温の高い季節に降水が少ない",
       "choices": [
         [
-          "北半球で、気温の高い季節に降水が少ない"
+          "4〜9月・最暖月が最も多雨"
         ],
         [
-          "南半球で、気温の高い季節に降水が少ない"
+          "10〜3月・南半球の夏に当たる"
         ],
         [
-          "南半球で、年中高温多雨である"
+          "10〜3月・低温で蒸発も抑えられる"
         ],
         [
-          "北半球で、冬に最も乾燥する"
+          "4〜9月・冬の偏西風が強まる"
         ]
       ],
+      "answer": "10〜3月・低温で蒸発も抑えられる",
       "explanation": [
-        "7月の気温は26.1℃、1月は6.5℃で北半球の季節変化である。7・8月の降水量は各月約10mmにすぎない。地点はスペインのマドリードである。",
+        "マドリードでは7月前後に暑さと少雨が重なる。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "地中海沿岸とその周辺にみられる夏の乾燥は、夏に亜熱帯高圧帯の影響が強まることと結び付く。高温期は蒸発散も大きく、水を多く使う栽培には貯水や灌漑が重要となる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "降水が多い月は秋や春にもある。最も寒い月が最多雨であることを条件にすると、夏に乾くという大きな特徴を見落とす。"
+        "秋から春には降水が回復し蒸発の需要も小さい。ケープタウンでは冬が6〜8月になる。"
       ],
       "source": [
         "気象庁　月別平年値　マドリード（レティーロ）",
@@ -166,83 +160,10 @@
       ]
     },
     {
-      "id": "clim-south",
-      "conceptId": "clim-south",
+      "id": "geo26-climate-3",
+      "conceptId": "geo26-climate-3",
       "question": [
-        "甲はマドリード、乙はケープタウンである。表から両地点の農業用水を考えるとき、共通する特徴として最も適切なものはどれか。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"121\" viewBox=\"0 0 360 121\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"121\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">気象庁の平年値　降水量はmm</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"32.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">地点</text><text x=\"93.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">1月気温</text><text x=\"167.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">7月気温</text><text x=\"241.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">1月雨量</text><text x=\"315.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">7月雨量</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"32.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"93.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">6.5℃</text><text x=\"167.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">26.1℃</text><text x=\"241.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">31.5</text><text x=\"315.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">10.5</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"32.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"93.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">21.6℃</text><text x=\"167.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">12.5℃</text><text x=\"241.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">9.6</text><text x=\"315.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">81.2</text></svg>",
-          "alt": "気象庁の平年値　降水量はmm。列順は地点、1月気温、7月気温、1月雨量、7月雨量。甲、6.5℃、26.1℃、31.5、10.5。乙、21.6℃、12.5℃、9.6、81.2。"
-        }
-      ],
-      "answer": "高温な季節に雨が少なく、夏の水の確保が課題になる",
-      "choices": [
-        [
-          "両地点で1月が冬に当たる"
-        ],
-        [
-          "両地点で7月に灌漑需要が最大になると断定できる"
-        ],
-        [
-          "高温な季節に雨が少なく、夏の水の確保が課題になる"
-        ],
-        [
-          "低温の月ほど降水量が少ない"
-        ]
-      ],
-      "explanation": [
-        "甲は7月、乙は1月に高温で、両方ともその月の降水量が約10mmである。月名に従って比べると逆に見えるが、夏と冬で対応させると同じ傾向が見える。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "降水の季節性から農業を考えるには、作物が水を必要とする時期と雨の時期を重ねる。乾燥する前に収穫する作期と、夏に水を補う栽培では灌漑への依存が違う。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "月別の気候だけでは実際の灌漑量は決められない。作物、土壌、貯水量の資料が必要になる。南北半球で7月の季節が逆になることにも注意する。"
-      ],
-      "source": [
-        "気象庁　月別平年値　マドリード（レティーロ）",
-        {
-          "type": "br"
-        },
-        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=08222",
-        {
-          "type": "br"
-        },
-        "気象庁　月別平年値　ケープタウン",
-        {
-          "type": "br"
-        },
-        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=68816",
-        {
-          "type": "br"
-        },
-        "FAO　Crop Water Needs（作物の成長段階と必要水量）",
-        {
-          "type": "br"
-        },
-        "https://www.fao.org/4/s2022e/s2022e02.htm"
-      ]
-    },
-    {
-      "id": "clim-rain",
-      "conceptId": "clim-rain",
-      "question": [
-        "雨温図の都市と、最少雨月の降水量の組合せはどれか。降水量は右軸で読む。",
+        "シンガポールとバンコクの雨温図を区別する。図の都市と、判定に有効な観察を組み合わせよ。",
         {
           "type": "br"
         },
@@ -255,37 +176,30 @@
           "alt": "月平均気温・月降水量。1月 26.8℃・221mm、2月 27.3℃・104.9mm、3月 27.9℃・151.1mm、4月 28.2℃・164mm、5月 28.6℃・164.3mm、6月 28.5℃・136.5mm、7月 28.2℃・144.9mm、8月 28.1℃・148.8mm、9月 28℃・133.4mm、10月 27.9℃・166.5mm、11月 27.2℃・254.2mm、12月 26.8℃・333.1mm"
         }
       ],
-      "answer": "シンガポール・約105mm",
       "choices": [
         [
-          "シンガポール・約14mm"
+          "シンガポール・冬の降水が月30 mm未満"
         ],
         [
-          "バンコク・約14mm"
+          "バンコク・最少雨月も100 mm以上"
         ],
         [
-          "シンガポール・約105mm"
+          "シンガポール・最少雨月も100 mm以上"
         ],
         [
-          "バンコク・約105mm"
+          "バンコク・冬の降水が月30 mm未満"
         ]
       ],
+      "answer": "シンガポール・最少雨月も100 mm以上",
       "explanation": [
-        "最少の2月でも約105mm、月平均気温も一年を通して約27〜29℃である。赤道近くのシンガポールが当てはまる。",
+        "両都市とも年中高温である。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "熱帯雨林気候（Af）は最寒月でも平均気温18℃以上、最少雨月でも降水量60mm以上となる。一年中湿潤でも雨量には季節差がある。見るべきなのは棒の高さが毎月同じかどうかより、最少雨月にどの程度の降水が残るかである。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "バンコクも年中高温だが、12月の雨量は約14mmに減る。熱帯の2地点は、気温の折れ線だけを追うよりも、最も低い降水量の棒を比べる方が見分けやすい。"
+        "シンガポールは2月でも約105 mm降る。バンコクでは冬に大陸側からの乾いた風が卓越し、明瞭な乾季ができる。"
       ],
       "source": [
         "気象庁　月別平年値　シンガポール",
@@ -328,10 +242,10 @@
       ]
     },
     {
-      "id": "clim-monsoon",
-      "conceptId": "clim-monsoon",
+      "id": "geo26-climate-4",
+      "conceptId": "geo26-climate-4",
       "question": [
-        "タイ中部の平野で稲作を考える。バンコクの雨温図を参考に、雨だけでは稲の生育期の用水を特に確保しにくい時期を選べ。",
+        "この都市の周辺で稲を年2回栽培する。作期を5〜9月と12〜3月に分けると、灌漑への依存が高い作期と主な理由はどれか。",
         {
           "type": "br"
         },
@@ -344,37 +258,30 @@
           "alt": "月平均気温・月降水量。1月 27.6℃・24.2mm、2月 28.7℃・19.4mm、3月 29.8℃・53.6mm、4月 30.8℃・92.7mm、5月 30.5℃・215.4mm、6月 29.8℃・209.9mm、7月 29.3℃・182.9mm、8月 29.1℃・212mm、9月 28.7℃・343.6mm、10月 28.5℃・304mm、11月 28.4℃・46.5mm、12月 27.4℃・13.5mm"
         }
       ],
-      "answer": "12〜2月",
       "choices": [
         [
-          "8〜10月"
+          "後者・月平均気温が氷点下"
         ],
         [
-          "12〜2月"
+          "前者・高温だが降水が少ない"
         ],
         [
-          "5〜7月"
+          "前者・月平均気温が氷点下"
         ],
         [
-          "7〜9月"
+          "後者・高温だが降水が少ない"
         ]
       ],
+      "answer": "後者・高温だが降水が少ない",
       "explanation": [
-        "12〜2月は3か月で約57mm。9月だけで約344mmの雨が降る時期と差が大きい。気温が高くても、乾季に稲を作るには用水の確保が課題になる。",
+        "バンコクでは冬でも高温で稲は生育できる。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "熱帯の季節風地域では、年中の高温と降水の季節性を分ける。雨季の水を貯めて乾季に利用できる地域では、雨に頼る地域よりも作期を増やしやすい。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "5〜10月は月降水量がいずれも180mmを超える。これは都市の平年値であり、流域各地の用水量や個々の年の洪水・渇水は別に調べる必要がある。"
+        "12〜2月は雨が少ないため、雨季の水を貯留して乾季に送ることが二期作に役立つ。"
       ],
       "source": [
         "気象庁　月別平年値　バンコク",
@@ -393,71 +300,10 @@
       ]
     },
     {
-      "id": "clim-double",
-      "conceptId": "clim-double",
+      "id": "geo26-climate-5",
+      "conceptId": "geo26-climate-5",
       "question": [
-        "各行は同じ区画を1年間追い、第1期・第2期の収穫物を記録したものである。稲の二期作を行った区画を選べ。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"177\" viewBox=\"0 0 360 177\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"177\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">区画ごとの作付例（仮想）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"43.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">区画</text><text x=\"146.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第1期</text><text x=\"283.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第2期</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"43.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"146.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text><text x=\"283.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">小麦</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"43.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"146.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text><text x=\"283.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"43.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"146.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text><text x=\"283.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">休耕</text><rect x=\"8\" y=\"143\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"43.0\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丁</text><text x=\"146.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">休耕</text><text x=\"283.5\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">稲</text></svg>",
-          "alt": "区画ごとの作付例（仮想）。列順は区画、第1期、第2期。甲、稲、小麦。乙、稲、稲。丙、稲、休耕。丁、休耕、稲。"
-        }
-      ],
-      "answer": "乙",
-      "choices": [
-        [
-          "乙"
-        ],
-        [
-          "丙"
-        ],
-        [
-          "甲"
-        ],
-        [
-          "丁"
-        ]
-      ],
-      "explanation": [
-        "乙は1年に同じ水田で稲を2回収穫する。甲の稲と小麦のように、同じ耕地で1年に異なる2作物を順に作るのが二毛作である。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "タイ中部のように気温の高い時期が長くても、乾季作には灌漑用水や作期を確保する必要がある。高温という条件だけで二期作が実現すると断定できない。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "丙と丁は稲の作期は違うが、どちらも年1回である。さらに、同じ1haで稲を2回収穫すれば、年間の延べ収穫面積は2haとなる。"
-      ],
-      "source": [
-        "農林水産省　タイの雨季作・乾季作と灌漑",
-        {
-          "type": "br"
-        },
-        "https://www.maff.go.jp/j/zyukyu/jki/j_rep/annual/2011/pdf/full_02.pdf#page=16",
-        {
-          "type": "br"
-        },
-        "図・数値は関係を確かめるための仮想例。"
-      ]
-    },
-    {
-      "id": "clim-inland",
-      "conceptId": "clim-inland",
-      "question": [
-        "図は中国北西部の都市の雨温図である。各月の値から読み取れる特徴と、周辺で綿作が成立する条件との組合せはどれか。",
+        "この地点の気温年較差と、夏季に綿花を栽培する際の水の確保方法を選べ。",
         {
           "type": "br"
         },
@@ -470,37 +316,30 @@
           "alt": "月平均気温・月降水量。1月 -12.1℃・10.4mm、2月 -8.9℃・13.5mm、3月 0.4℃・19mm、4月 11.5℃・40.1mm、5月 17.3℃・41.6mm、6月 22.4℃・27.8mm、7月 24.2℃・35.8mm、8月 23℃・29.4mm、9月 17.2℃・20.2mm、10月 8.8℃・22.4mm、11月 -0.9℃・24mm、12月 -9.2℃・20mm"
         }
       ],
-      "answer": "気温の年較差が大きい・生育期に灌漑で水を補う",
       "choices": [
         [
-          "気温の年較差が大きい・生育期に灌漑で水を補う"
+          "約36℃・夏の多雨のみを利用"
         ],
         [
-          "冬も高温・夏の多雨を利用して水田を広げる"
+          "約12℃・山地からの河川水を引く"
         ],
         [
-          "気温の年較差が小さい・年間を通じて降雨に頼る"
+          "約36℃・山地からの河川水を引く"
         ],
         [
-          "冬の雨が多い・夏は水を使わずに綿を育てる"
+          "約12℃・夏の多雨のみを利用"
         ]
       ],
+      "answer": "約36℃・山地からの河川水を引く",
       "explanation": [
-        "ウルムチの1月は−12.1℃、7月は24.2℃で、月平均気温の年較差は36.3℃となる。降水量は年間でも約304mmである。図の左軸には負の気温もある。",
+        "ウルムチでは最寒月が約−12℃、最暖月が約24℃。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "大陸内部では海の影響が小さく、夏と冬の気温差が大きくなりやすい。新疆では乾燥した環境でも、水を引ける場所で生育期の需要を補い、収穫期の乾燥を生かせる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "収穫時に乾燥が有利なことと、生育時に水が不要なことは別である。一つの市の観測値を新疆全域の農地にそのまま当てはめることもできない。"
+        "海から遠く年較差が大きい。乾燥した盆地では、周囲の高山の雪解け水などが灌漑を支える。"
       ],
       "source": [
         "気象庁　月別平年値　ウルムチ",
@@ -519,10 +358,88 @@
       ]
     },
     {
-      "id": "clim-water",
-      "conceptId": "clim-water",
+      "id": "geo26-climate-6",
+      "conceptId": "geo26-climate-6",
       "question": [
-        "表は同じ作物を同じ時期に育てる二つの地域である。作期の必要水量は両方とも400mmとする。作期外の雨は蓄えられず、作期中の雨は全量使えるとき、最低限さらに必要な水量はどれか。",
+        "北海道の倶知安と道東の太平洋沿岸を比べる。倶知安で冬の降水が多くなる仕組みを選べ。"
+      ],
+      "choices": [
+        [
+          "冬の太平洋高気圧が日本海上で卓越する"
+        ],
+        [
+          "北西季節風が日本海で水蒸気を得て上昇する"
+        ],
+        [
+          "南東季節風がオホーツク海から吹き込む"
+        ],
+        [
+          "北西季節風が山を越えて下降し雪雲が発達する"
+        ]
+      ],
+      "answer": "北西季節風が日本海で水蒸気を得て上昇する",
+      "explanation": [
+        "大陸からの寒気は日本海の海面から熱と水蒸気を得る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "雪雲が発達し、風上の山地で上昇すると降雪が強まる。山を越えた風下では乾燥しやすい。"
+      ],
+      "source": [
+        "気象庁・日本の天候",
+        {
+          "type": "br"
+        },
+        "https://www.jma.go.jp/jma/kishou/know/kisetsu_riyou/tenkou/gaisetu.html"
+      ]
+    },
+    {
+      "id": "geo26-climate-7",
+      "conceptId": "geo26-climate-7",
+      "question": [
+        "インド西岸からデカン高原へ移動すると、同緯度でも夏の降水量が減る。夏の風向と多雨側を選べ。"
+      ],
+      "choices": [
+        [
+          "南西風・西ガーツ山脈の東側"
+        ],
+        [
+          "南西風・西ガーツ山脈の西側"
+        ],
+        [
+          "北東風・西ガーツ山脈の西側"
+        ],
+        [
+          "北東風・西ガーツ山脈の東側"
+        ]
+      ],
+      "answer": "南西風・西ガーツ山脈の西側",
+      "explanation": [
+        "アラビア海からの湿った南西季節風が西斜面を上昇し、冷却・凝結して雨を降らせる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "東側の高原は風下の雨陰になる。"
+      ],
+      "source": [
+        "日本大百科全書ほか・インド",
+        {
+          "type": "br"
+        },
+        "https://kotobank.jp/word/いんど-2101590"
+      ]
+    },
+    {
+      "id": "geo26-climate-8",
+      "conceptId": "geo26-climate-8",
+      "question": [
+        "年降水量が同じ2地点で、土壌への繰越水を無視し、作期に400 mmの水を要する。補給量が多い地点と両地点の差を選べ。",
         {
           "type": "br"
         },
@@ -535,37 +452,30 @@
           "alt": "降水の配分（仮想、単位mm）。列順は地域、年間、うち作期中。甲、800、100。乙、800、350。"
         }
       ],
-      "answer": "甲300mm・乙50mm",
       "choices": [
         [
-          "甲400mm・乙400mm"
+          "甲・250 mm"
         ],
         [
-          "甲300mm・乙50mm"
+          "乙・300 mm"
         ],
         [
-          "甲0mm・乙0mm"
+          "乙・250 mm"
         ],
         [
-          "甲50mm・乙300mm"
+          "甲・300 mm"
         ]
       ],
+      "answer": "甲・250 mm",
       "explanation": [
-        "甲は400 − 100 ＝ 300mm、乙は400 − 350 ＝ 50mmとなる。年間の雨量が同じでも、必要な時期に降る量が違う。",
+        "甲の不足は300 mm、乙は50 mm。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "乾季と雨季のある地域で、貯水池や用水路は水の得られる時期・場所と栽培地のずれを補う。タイの乾季作はそのような水管理の実例である。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "年降水量だけで差し引くと両方0mmと誤る。実際には蒸発、地表流出、土壌の貯水なども加わるので、ここでの値は問題の仮定に基づく。"
+        "300 mmは甲自体の不足であり、差は250 mmとなる。年降水量が多くても作期外に集中すれば貯水が要る。"
       ],
       "source": [
         "FAO　Crop Water Needs（作物の成長段階と必要水量）",
@@ -586,12 +496,144 @@
         },
         "図・数値は関係を確かめるための仮想例。"
       ]
+    },
+    {
+      "id": "geo26-climate-9",
+      "conceptId": "geo26-climate-9",
+      "question": [
+        "年降水量が同じ熱帯の2地点を比較する。自然植生として常緑広葉樹の密林が成立しやすい地点と、他方で樹木の生育を制約する要因を選べ。土壌と気温は同程度とする。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"136\" viewBox=\"0 0 360 136\"><rect width=\"360\" height=\"136\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">熱帯の仮想例・各月の平均気温25℃以上</text><rect x=\"5\" y=\"34\" width=\"350\" height=\"31\" fill=\"#123e55\"/><text x=\"36\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">地点</text><text x=\"119\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">年降水量</text><text x=\"263\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">月雨量30 mm未満</text><rect x=\"5\" y=\"66\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"36\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">甲</text><text x=\"119\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">1800 mm</text><text x=\"263\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">0か月</text><rect x=\"5\" y=\"98\" width=\"350\" height=\"31\" fill=\"#ebf5f6\"/><text x=\"36\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">乙</text><text x=\"119\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">1800 mm</text><text x=\"263\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">5か月</text></svg>",
+          "alt": "熱帯の仮想例・各月の平均気温25℃以上。地点、年降水量、月雨量30 mm未満。甲、1800 mm、0か月。乙、1800 mm、5か月"
+        }
+      ],
+      "choices": [
+        [
+          "甲・乾季の長さ"
+        ],
+        [
+          "乙・乾季の長さ"
+        ],
+        [
+          "甲・冬の凍結"
+        ],
+        [
+          "乙・冬の凍結"
+        ]
+      ],
+      "answer": "甲・乾季の長さ",
+      "explanation": [
+        "甲は一年を通じて降水がある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "乙では雨季に多く降っても長い乾季には土壌水分が不足しやすく、落葉する樹木や草本が有利になる。"
+      ],
+      "source": [
+        "気象庁　月別平年値　シンガポール",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=48698",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　バンコク",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=48455",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　マドリード（レティーロ）",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=08222",
+        {
+          "type": "br"
+        },
+        "気象庁　月別平年値　ケープタウン",
+        {
+          "type": "br"
+        },
+        "https://www.data.jma.go.jp/cpd/monitor/nrmlist/NrmMonth.php?stn=68816",
+        {
+          "type": "br"
+        },
+        "英国気象庁　Climate zones",
+        {
+          "type": "br"
+        },
+        "https://weather.metoffice.gov.uk/climate/climate-explained/climate-zones"
+      ]
+    },
+    {
+      "id": "geo26-climate-10",
+      "conceptId": "geo26-climate-10",
+      "question": [
+        "乾燥地域の灌漑農業を想定した甲と、工業用取水の多い乙を比較する。農業用水の比率が大きい地域と農業用取水量が多い地域を順に選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"136\" viewBox=\"0 0 360 136\"><rect width=\"360\" height=\"136\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">仮想の年間取水・総量は億m³</text><rect x=\"5\" y=\"34\" width=\"350\" height=\"31\" fill=\"#123e55\"/><text x=\"42\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">地域</text><text x=\"118\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">総量</text><text x=\"205\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">農業用</text><text x=\"305\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">工業用</text><rect x=\"5\" y=\"66\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"42\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">甲</text><text x=\"118\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">10</text><text x=\"205\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">80％</text><text x=\"305\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">5％</text><rect x=\"5\" y=\"98\" width=\"350\" height=\"31\" fill=\"#ebf5f6\"/><text x=\"42\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">乙</text><text x=\"118\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">100</text><text x=\"205\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">10％</text><text x=\"305\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">70％</text></svg>",
+          "alt": "仮想の年間取水・総量は億m³。地域、総量、農業用、工業用。甲、10、80％、5％。乙、100、10％、70％"
+        }
+      ],
+      "choices": [
+        [
+          "乙・乙"
+        ],
+        [
+          "甲・乙"
+        ],
+        [
+          "乙・甲"
+        ],
+        [
+          "甲・甲"
+        ]
+      ],
+      "answer": "甲・乙",
+      "explanation": [
+        "甲では限られた水の多くを農業に振り向ける。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "それでも農業用の量は8億m³で、乙の10億m³より小さい。アルジェリアのような乾燥国を考える際にも用途別構成と総量を分ける。"
+      ],
+      "source": [
+        "FAO・アルジェリアの水資源",
+        {
+          "type": "br"
+        },
+        "https://www.fao.org/in-action/water-scarcity-initiative-nena/countries/dza/en"
+      ]
     }
   ],
   "patterns": [
     {
       "id": "climate",
-      "label": "地理　雨温図・季節風と農業用水",
+      "label": "地理　気候・植生　季節性と農業用水",
       "tokens": [
         {
           "type": "key",
@@ -639,7 +681,7 @@
             {
               "type": "br"
             },
-            "【資料】",
+            "【参考資料】",
             {
               "type": "br"
             },

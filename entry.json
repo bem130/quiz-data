@@ -22,6 +22,8 @@
     "./geography-energy-v3.json",
     "./geography-climate-v3.json",
     "./geography-population-v3.json",
+    "./geography-regions-v3.json",
+    "./geography-terrain-v3.json",
     "./chemistry-acid-gases-v3.json",
     "./chemistry-redox-steps-v3.json",
     "./chemistry-metal-reactions-v3.json",

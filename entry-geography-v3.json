@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "label": "地理　分野別演習100問",
+  "files": [
+    "./geography-agriculture-v3.json",
+    "./geography-industry-v3.json",
+    "./geography-trade-v3.json",
+    "./geography-cities-v3.json",
+    "./geography-tourism-v3.json",
+    "./geography-energy-v3.json",
+    "./geography-climate-v3.json",
+    "./geography-population-v3.json",
+    "./geography-regions-v3.json",
+    "./geography-terrain-v3.json"
+  ]
+}

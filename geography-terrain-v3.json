@@ -1,0 +1,561 @@
+{
+  "version": 3,
+  "title": "地理　地形・地域調査　防災と土地利用",
+  "description": "地形・地域調査　防災と土地利用。複数の候補を比較し、解答後に判別の根拠を確認する。",
+  "table": [
+    {
+      "id": "geo26-terrain-1",
+      "conceptId": "geo26-terrain-1",
+      "question": [
+        "沈水前の谷の横断面を示す。甲と乙に対応する海岸を順に選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"167\" viewBox=\"0 0 360 167\"><rect width=\"360\" height=\"167\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"21\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">沈水前の横断面（模式図）</text><path d=\"M10 47 L86 131 164 47 M196 47 Q207 132 241 132 H302 Q337 132 350 47\" fill=\"none\" stroke=\"#007869\" stroke-width=\"4\"/><text x=\"86\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">甲</text><text x=\"270\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">乙</text></svg>",
+          "alt": "甲は斜面が谷底の一点に集まり、乙は急な斜面の間に広い谷底がある。"
+        }
+      ],
+      "choices": [
+        [
+          "ノルウェー西岸・チリ南部"
+        ],
+        [
+          "ノルウェー西岸・三陸南部"
+        ],
+        [
+          "三陸南部・ノルウェー西岸"
+        ],
+        [
+          "三陸南部・志摩半島"
+        ]
+      ],
+      "answer": "三陸南部・ノルウェー西岸",
+      "explanation": [
+        "甲は河川の下刻によるV字谷。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "沈水するとリアス海岸になる。乙は氷河が谷底と側面を削ったU字谷で、沈水するとフィヨルドになる。海岸線の複雑さは両方に共通する。"
+      ],
+      "source": [
+        "USGS・フィヨルド",
+        {
+          "type": "br"
+        },
+        "https://apps.usgs.gov/thesaurus/term-simple.php?code=133&thcode=61",
+        {
+          "type": "br"
+        },
+        "しゃかい100・リアス海岸",
+        {
+          "type": "br"
+        },
+        "https://www.shakai100.com/geography/geo013/"
+      ]
+    },
+    {
+      "id": "geo26-terrain-2",
+      "conceptId": "geo26-terrain-2",
+      "question": [
+        "南アジアの3地域を同じ縦縮尺で模式化した。北から南へ順に並べよ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"197\" viewBox=\"0 0 360 197\"><rect width=\"360\" height=\"197\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">標高（m）・各地域の模式断面</text><text x=\"26\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#12344a\">0</text><path d=\"M48 165 H355\" stroke=\"#bed1db\"/><text x=\"26\" y=\"150\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#12344a\">1000</text><path d=\"M48 145 H355\" stroke=\"#bed1db\"/><text x=\"26\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#12344a\">5000</text><path d=\"M48 65 H355\" stroke=\"#bed1db\"/><path d=\"M50 165 L50 163 83 162 140 164 V165 M151 165 V143 L163 151 187 150 217 155 240 148 V165 M251 165 V94 L263 43 281 85 300 57 317 92 330 62 354 111 V165\" fill=\"#13776c\"/><text x=\"95\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">甲</text><text x=\"195\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">乙</text><text x=\"302\" y=\"186\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">丙</text></svg>",
+          "alt": "甲は標高100 m前後の平地、乙は約500〜1100 m、丙は約2700〜6100 mの山地。"
+        }
+      ],
+      "choices": [
+        [
+          "丙・乙・甲"
+        ],
+        [
+          "丙・甲・乙"
+        ],
+        [
+          "甲・丙・乙"
+        ],
+        [
+          "乙・甲・丙"
+        ]
+      ],
+      "answer": "丙・甲・乙",
+      "explanation": [
+        "丙は数千m級のヒマラヤ山地、甲はガンジス川流域の沖積平野、乙は半島部のデカン高原。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "乙には起伏もあるが、標高の桁が丙と違う。"
+      ],
+      "source": [
+        "日本大百科全書ほか・インド",
+        {
+          "type": "br"
+        },
+        "https://kotobank.jp/word/いんど-2101590"
+      ]
+    },
+    {
+      "id": "geo26-terrain-3",
+      "conceptId": "geo26-terrain-3",
+      "question": [
+        "旧版図で蛇行していた川が新版図で直線化された。旧流路と重なる住宅地で、周囲より砂が緩く地下水位が高い。地形と地震時の現象を選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"191\" viewBox=\"0 0 360 191\"><rect width=\"360\" height=\"191\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">同一地域の河道と住宅地（模式図）</text><path d=\"M6 62 C130 62 60 136 174 137 S230 62 354 62\" stroke=\"#a05122\" stroke-dasharray=\"6 4\" stroke-width=\"5\" fill=\"none\"/><path d=\"M6 62 H354\" stroke=\"#2679ae\" stroke-width=\"9\"/><rect x=\"144\" y=\"116\" width=\"62\" height=\"37\" stroke=\"#273840\" fill=\"none\"/><text x=\"180\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">住宅地</text><text x=\"180\" y=\"179\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#12344a\">破線は旧版図、実線は新版図の河道</text></svg>",
+          "alt": "旧河道の曲流部に住宅地が重なる。現在の流路は直線。"
+        }
+      ],
+      "choices": [
+        [
+          "河岸段丘・液状化"
+        ],
+        [
+          "旧河道・液状化"
+        ],
+        [
+          "旧河道・岩盤崩落"
+        ],
+        [
+          "自然堤防・崖崩れ"
+        ]
+      ],
+      "answer": "旧河道・液状化",
+      "explanation": [
+        "旧流路を埋めた低地では水を含む緩い砂層が残り得る。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "揺れで間隙水圧が上がると粒子間の力が弱まる。新しい地図だけでは以前の流路が見えにくい。"
+      ],
+      "source": [
+        "国土地理院・治水地形分類図",
+        {
+          "type": "br"
+        },
+        "https://service.gsi.go.jp/geolib/app/item/?id=39",
+        {
+          "type": "br"
+        },
+        "国土地理院・地形判読",
+        {
+          "type": "br"
+        },
+        "https://www.gsi.go.jp/bousaichiri/Photo_reading_00015.html"
+      ]
+    },
+    {
+      "id": "geo26-terrain-4",
+      "conceptId": "geo26-terrain-4",
+      "question": [
+        "川沿いの帯状の微高地に古い集落があり、その背後に水田が広がる。集落と水田の地形を順に選べ。"
+      ],
+      "choices": [
+        [
+          "自然堤防・後背湿地"
+        ],
+        [
+          "後背湿地・自然堤防"
+        ],
+        [
+          "三角州・河岸段丘"
+        ],
+        [
+          "河岸段丘・扇頂"
+        ]
+      ],
+      "answer": "自然堤防・後背湿地",
+      "explanation": [
+        "洪水時に流速が落ちると粗い砂が川の近くに堆積する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "背後の低い土地には細粒物質がたまり排水が悪くなる。わずかな高低差が土地利用に表れる。"
+      ],
+      "source": [
+        "国土地理院・治水地形分類図",
+        {
+          "type": "br"
+        },
+        "https://service.gsi.go.jp/geolib/app/item/?id=39",
+        {
+          "type": "br"
+        },
+        "国土地理院・地形判読",
+        {
+          "type": "br"
+        },
+        "https://www.gsi.go.jp/bousaichiri/Photo_reading_00015.html"
+      ]
+    },
+    {
+      "id": "geo26-terrain-5",
+      "conceptId": "geo26-terrain-5",
+      "question": [
+        "山地を出た河川が砂礫を広げ、下流の弧状の帯に湧水が並ぶ。果樹園と湧水集落が成立しやすい場所を順に選べ。"
+      ],
+      "choices": [
+        [
+          "扇央・扇端"
+        ],
+        [
+          "扇端・扇央"
+        ],
+        [
+          "扇央・自然堤防"
+        ],
+        [
+          "後背湿地・扇頂"
+        ]
+      ],
+      "answer": "扇央・扇端",
+      "explanation": [
+        "扇央では砂礫層に水が浸透して地表が乾きやすい。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "扇端では地下水面と地表が近づき、湧水を生活や水田に利用できる。"
+      ],
+      "source": [
+        "国土地理院・治水地形分類図",
+        {
+          "type": "br"
+        },
+        "https://service.gsi.go.jp/geolib/app/item/?id=39",
+        {
+          "type": "br"
+        },
+        "国土地理院・地形判読",
+        {
+          "type": "br"
+        },
+        "https://www.gsi.go.jp/bousaichiri/Photo_reading_00015.html"
+      ]
+    },
+    {
+      "id": "geo26-terrain-6",
+      "conceptId": "geo26-terrain-6",
+      "question": [
+        "豪雨で本川の水位だけが急上昇し、支川下流の水位も上昇した。支川の上流では雨が弱い。最も直接的な原因を選べ。"
+      ],
+      "choices": [
+        [
+          "合流点の水位上昇で支川の水面勾配が小さくなった"
+        ],
+        [
+          "本川が高くなると支川の流下が速くなった"
+        ],
+        [
+          "上流の降水がすべて地下に浸透した"
+        ],
+        [
+          "支川の河床勾配が直ちに逆転した"
+        ]
+      ],
+      "answer": "合流点の水位上昇で支川の水面勾配が小さくなった",
+      "explanation": [
+        "合流点が高くなると支川から本川へ排水しにくくなる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "これが背水の影響である。流速が低下して水位が上がる段階でも起こり、逆流は必須条件ではない。"
+      ],
+      "source": [
+        "国土交通省・背水現象",
+        {
+          "type": "br"
+        },
+        "https://www.thr.mlit.go.jp/fukushima/abupro/yusui/04information_session/pdf/r0702_yusui_setumeikaisiryou.pdf#page=20"
+      ]
+    },
+    {
+      "id": "geo26-terrain-7",
+      "conceptId": "geo26-terrain-7",
+      "question": [
+        "ラムサール条約の湿地の定義に含まれ得るものを選べ。甲は人工の水田、乙は干潮時に水深4 mの浅海である。"
+      ],
+      "choices": [
+        [
+          "乙のみ"
+        ],
+        [
+          "甲のみ"
+        ],
+        [
+          "どちらも含まない"
+        ],
+        [
+          "甲・乙ともに含む"
+        ]
+      ],
+      "answer": "甲・乙ともに含む",
+      "explanation": [
+        "定義は人工の湿地や一時的な水域にも及び、干潮時の水深が6 mを超えない海域も含む。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "定義に該当することと、国際的に重要な湿地として登録されることは別である。"
+      ],
+      "source": [
+        "環境省・ラムサール条約湿地",
+        {
+          "type": "br"
+        },
+        "https://www.env.go.jp/nature/ramsar/conv/About_RamsarSite.html"
+      ]
+    },
+    {
+      "id": "geo26-terrain-8",
+      "conceptId": "geo26-terrain-8",
+      "question": [
+        "1万分の1の旧版図と2万5000分の1の新版図で、同じ道路区間がそれぞれ5 cmと2 cmだった。実距離と、両図から導ける判断はどれか。"
+      ],
+      "choices": [
+        [
+          "1250 m・6割短縮"
+        ],
+        [
+          "500 m・長さは同じ"
+        ],
+        [
+          "500 m・6割短縮"
+        ],
+        [
+          "1250 m・長さは同じ"
+        ]
+      ],
+      "answer": "500 m・長さは同じ",
+      "explanation": [
+        "旧版は1 cmが100 m、新版は1 cmが250 mに対応し、両方とも500 mである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "道路の長さが同じでも経路の一致までは分からない。"
+      ],
+      "source": [
+        "国土地理院・治水地形分類図",
+        {
+          "type": "br"
+        },
+        "https://service.gsi.go.jp/geolib/app/item/?id=39",
+        {
+          "type": "br"
+        },
+        "国土地理院・地形判読",
+        {
+          "type": "br"
+        },
+        "https://www.gsi.go.jp/bousaichiri/Photo_reading_00015.html"
+      ]
+    },
+    {
+      "id": "geo26-terrain-9",
+      "conceptId": "geo26-terrain-9",
+      "question": [
+        "1990年の地形図では等高線が上流へ食い込み、現在は一面の平坦な住宅団地である。両側の尾根を削った土で谷を埋めた。厚い盛土が予想される地点を選べ。"
+      ],
+      "choices": [
+        [
+          "両側の旧尾根頂部"
+        ],
+        [
+          "切土で露出した岩盤"
+        ],
+        [
+          "造成区域外の尾根"
+        ],
+        [
+          "旧谷底の中央"
+        ]
+      ],
+      "answer": "旧谷底の中央",
+      "explanation": [
+        "等高線が標高の高い側へ食い込む部分は谷である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "完成後の高さが同じなら、元の標高が低い場所ほど厚く土を盛る。古い地形図で谷の位置を復元する。"
+      ],
+      "source": [
+        "国土地理院・治水地形分類図",
+        {
+          "type": "br"
+        },
+        "https://service.gsi.go.jp/geolib/app/item/?id=39",
+        {
+          "type": "br"
+        },
+        "国土地理院・地形判読",
+        {
+          "type": "br"
+        },
+        "https://www.gsi.go.jp/bousaichiri/Photo_reading_00015.html"
+      ]
+    },
+    {
+      "id": "geo26-terrain-10",
+      "conceptId": "geo26-terrain-10",
+      "question": [
+        "同面積のメッシュを比較する。外国人住民が増えた人数が最も多い地区と、現在の住民に占める外国人の割合が最大の地区を順に選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"168\" viewBox=\"0 0 360 168\"><rect width=\"360\" height=\"168\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">観光地の仮想例・単位は人</text><rect x=\"5\" y=\"34\" width=\"350\" height=\"31\" fill=\"#123e55\"/><text x=\"29\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">地区</text><text x=\"108\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">以前の外国人</text><text x=\"220\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">現在の外国人</text><text x=\"315\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">現総人口</text><rect x=\"5\" y=\"66\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"29\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">甲</text><text x=\"108\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">20</text><text x=\"220\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">100</text><text x=\"315\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">1000</text><rect x=\"5\" y=\"98\" width=\"350\" height=\"31\" fill=\"#ebf5f6\"/><text x=\"29\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">乙</text><text x=\"108\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">10</text><text x=\"220\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">40</text><text x=\"315\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">100</text><rect x=\"5\" y=\"130\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"29\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">丙</text><text x=\"108\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">80</text><text x=\"220\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">100</text><text x=\"315\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">500</text></svg>",
+          "alt": "観光地の仮想例・単位は人。地区、以前の外国人、現在の外国人、現総人口。甲、20、100、1000。乙、10、40、100。丙、80、100、500"
+        }
+      ],
+      "choices": [
+        [
+          "甲・甲"
+        ],
+        [
+          "甲・乙"
+        ],
+        [
+          "乙・甲"
+        ],
+        [
+          "丙・乙"
+        ]
+      ],
+      "answer": "甲・乙",
+      "explanation": [
+        "増加数は甲80人、乙30人、丙20人。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "現在の割合は甲10％、乙40％、丙20％。住宅開発に伴う増加を調べるなら、現在の比率だけでなく以前との差を見る。"
+      ],
+      "source": [
+        "国土地理院・治水地形分類図",
+        {
+          "type": "br"
+        },
+        "https://service.gsi.go.jp/geolib/app/item/?id=39",
+        {
+          "type": "br"
+        },
+        "国土地理院・地形判読",
+        {
+          "type": "br"
+        },
+        "https://www.gsi.go.jp/bousaichiri/Photo_reading_00015.html"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "terrain",
+      "label": "地理　地形・地域調査　防災と土地利用",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

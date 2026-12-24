@@ -1,13 +1,13 @@
 {
   "version": 3,
-  "title": "地理　人口転換・年齢構成・人口移動",
-  "description": "出生と死亡、世代と年齢階級、転入と転出を切り分ける。各国の年齢構成、日本の都市圏、国際送金を比較する。",
+  "title": "地理　人口転換と人口移動",
+  "description": "人口転換と人口移動。複数の候補を比較し、解答後に判別の根拠を確認する。",
   "table": [
     {
-      "id": "pop-transition",
-      "conceptId": "pop-transition",
+      "id": "geo26-population-1",
+      "conceptId": "geo26-population-1",
       "question": [
-        "架空の同じ国の人口転換を時代順に示した。人口千人当たりの自然増加が最も大きい時期はどれか。",
+        "死亡率が先に低下した時期と、出生率低下によって自然増加が鈍化した直後の時期を順に選べ。甲から丁へ時間が進む。",
         {
           "type": "br"
         },
@@ -20,37 +20,30 @@
           "alt": "各時期の年間の率（仮想、単位‰）。列順は時期、出生率、死亡率。甲、38、35。乙、35、12。丙、20、8。丁、8、11。"
         }
       ],
-      "answer": "乙",
       "choices": [
         [
-          "丁"
+          "丙・丁"
         ],
         [
-          "甲"
+          "甲・乙"
         ],
         [
-          "乙"
+          "乙・丁"
         ],
         [
-          "丙"
+          "乙・丙"
         ]
       ],
+      "answer": "乙・丙",
       "explanation": [
-        "自然増加率は出生率から死亡率を引いて求める。甲は3‰、乙は23‰、丙は12‰、丁は−3‰である。出生率だけなら甲が最大だが、死亡率も高い。",
+        "乙では死亡率が35から12へ急落し、出生率は依然高い。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "多産多死から少産少死へ向かう途中で、衛生や栄養の改善などによって死亡率が先に下がり、出生率がまだ高ければ両者の差が広がる。乙がこの段階に当たる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "その後、出生率も下がると差が縮まる。時期や速さは国ごとに異なり、国際移動もあるので、自然増加率と総人口の増加率は必ずしも一致しない。"
+        "丙では出生率が20まで下がり、自然増加率は23‰から12‰へ縮小する。丁では自然減に転じる。"
       ],
       "source": [
         "国連　World Population Prospects 2024, Summary of Results（人口転換）",
@@ -65,10 +58,10 @@
       ]
     },
     {
-      "id": "pop-ages",
-      "conceptId": "pop-ages",
+      "id": "geo26-population-2",
+      "conceptId": "geo26-population-2",
       "question": [
-        "表の3か国のうち、日本、インド、パキスタンに対応する順を選べ。南アジアの2か国ではパキスタンの方が中位年齢が低い。",
+        "甲・丙はともに年少人口が老年人口を上回る。パキスタンとインドを順に選べ。",
         {
           "type": "br"
         },
@@ -81,48 +74,30 @@
           "alt": "2020年　人口構成比と中位年齢。列順は国、15歳未満、65歳以上、中位年齢。甲、37.9％、4.0％、19.8歳。乙、12.1％、28.7％、48.6歳。丙、26.3％、6.4％、27.0歳。"
         }
       ],
-      "answer": "乙・丙・甲",
       "choices": [
         [
-          "甲・丙・乙"
+          "乙・丙"
         ],
         [
-          "乙・甲・丙"
+          "甲・丙"
         ],
         [
-          "丙・乙・甲"
+          "甲・乙"
         ],
         [
-          "乙・丙・甲"
+          "丙・甲"
         ]
       ],
+      "answer": "甲・丙",
       "explanation": [
-        "65歳以上が15歳未満を上回る乙が日本。中位年齢が19.8歳の甲はパキスタン、27.0歳の丙がインドである。",
+        "2020年のパキスタンは15歳未満が4割近く、中位年齢が20歳未満。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"180\" viewBox=\"0 0 360 180\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"180\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"22\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">15歳未満の人口　2020年・概数</text><text x=\"158.5\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#456078\">割合（％）</text><text x=\"287.5\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#456078\">人数（百万人）</text><text x=\"10\" y=\"74\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">日本</text><rect x=\"96\" y=\"60\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"96\" y=\"60\" width=\"26.179\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"216\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">12.1</text><rect x=\"225\" y=\"60\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"225\" y=\"60\" width=\"3.333\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"345\" y=\"74\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">15</text><text x=\"10\" y=\"104\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">インド</text><rect x=\"96\" y=\"90\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"96\" y=\"90\" width=\"56.902\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"216\" y=\"104\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">26.3</text><rect x=\"225\" y=\"90\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"225\" y=\"90\" width=\"82.0\" height=\"16\" rx=\"1\" fill=\"#007568\"/><text x=\"345\" y=\"104\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#007568\">369</text><text x=\"10\" y=\"134\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#102f4e\">パキスタン</text><rect x=\"96\" y=\"120\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"96\" y=\"120\" width=\"82.0\" height=\"16\" rx=\"1\" fill=\"#007568\"/><text x=\"216\" y=\"134\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#007568\">37.9</text><rect x=\"225\" y=\"120\" width=\"82\" height=\"16\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"225\" y=\"120\" width=\"19.778\" height=\"16\" rx=\"1\" fill=\"#1460a0\"/><text x=\"345\" y=\"134\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#102f4e\">89</text><text x=\"180\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"400\" fill=\"#456078\">各列で最大値を基準にした棒の長さ</text></svg>",
-          "alt": "15歳未満の人口　2020年・概数。割合（％）、人数（百万人）の順。日本　12.1、15。インド　26.3、369。パキスタン　37.9、89"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "中位年齢は年齢順に並べた人口を二等分する位置の年齢である。年少人口の割合が高い甲は若い世代が厚く、乙は高齢の世代が厚い。南アジアという地域区分だけで年齢構成を一様には扱えない。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "比率の高い国で人数も多いとは限らない。2020年の総人口はインドが約14億人、パキスタンが約2.35億人なので、15歳未満の人数はインドの方が多い。"
+        "インドでは年少人口が約4分の1まで低下している。乙は老年人口の比率が高い日本である。"
       ],
       "source": [
         "総務省統計局『世界の統計2026』表2-2（2020年値）",
@@ -133,10 +108,60 @@
       ]
     },
     {
-      "id": "pop-depend",
-      "conceptId": "pop-depend",
+      "id": "geo26-population-3",
+      "conceptId": "geo26-population-3",
       "question": [
-        "表の2地域について、15〜64歳人口100人当たりの「15歳未満と65歳以上の合計人数」を比べるとどうなるか。",
+        "人口が減少したにもかかわらず転入超過だった地域と、自然増にもかかわらず人口が減少した地域を順に選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"168\" viewBox=\"0 0 360 168\"><rect width=\"360\" height=\"168\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">仮想の年間人口増減・千人</text><rect x=\"5\" y=\"34\" width=\"350\" height=\"31\" fill=\"#123e55\"/><text x=\"45\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">地区</text><text x=\"153\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">自然増減</text><text x=\"288\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">社会増減</text><rect x=\"5\" y=\"66\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"45\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">甲</text><text x=\"153\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">−8</text><text x=\"288\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">＋3</text><rect x=\"5\" y=\"98\" width=\"350\" height=\"31\" fill=\"#ebf5f6\"/><text x=\"45\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">乙</text><text x=\"153\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">＋2</text><text x=\"288\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">−5</text><rect x=\"5\" y=\"130\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"45\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">丙</text><text x=\"153\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">−2</text><text x=\"288\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">＋5</text></svg>",
+          "alt": "仮想の年間人口増減・千人。地区、自然増減、社会増減。甲、−8、＋3。乙、＋2、−5。丙、−2、＋5"
+        }
+      ],
+      "choices": [
+        [
+          "乙・甲"
+        ],
+        [
+          "甲・乙"
+        ],
+        [
+          "甲・丙"
+        ],
+        [
+          "丙・乙"
+        ]
+      ],
+      "answer": "甲・乙",
+      "explanation": [
+        "甲は社会増が自然減を補い切れず、乙は自然増を転出超過が上回った。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "丙は自然減でも総人口が増える。人口の増減だけで移動方向を決めるとこの3類型を混同する。"
+      ],
+      "source": [
+        "総務省統計局「人口推計」2024年10月1日現在",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/jinsui/2024np/pdf/2024gaiyou.pdf"
+      ]
+    },
+    {
+      "id": "geo26-population-4",
+      "conceptId": "geo26-population-4",
+      "question": [
+        "生産年齢人口100人当たりの従属人口と、老年人口100人当たりの生産年齢人口を比較せよ。",
         {
           "type": "br"
         },
@@ -149,37 +174,30 @@
           "alt": "年齢別人口構成比（仮想、単位％）。列順は地域、0〜14歳、15〜64歳、65歳以上。甲、30、60、10。乙、10、60、30。"
         }
       ],
-      "answer": "ともに約67人",
       "choices": [
         [
-          "甲が約17人、乙が約50人"
+          "前者は甲が大、後者は同じ"
         ],
         [
-          "ともに約67人"
+          "前者は乙が大、後者は同じ"
         ],
         [
-          "ともに40人"
+          "前者は同じ、後者は乙が大"
         ],
         [
-          "甲が約50人、乙が約17人"
+          "前者は同じ、後者は甲が大"
         ]
       ],
+      "answer": "前者は同じ、後者は甲が大",
       "explanation": [
-        "どちらも15歳未満と65歳以上の合計は40％である。分母は15〜64歳の60なので、40 ÷ 60 × 100 ≒ 67人となる。",
+        "両地域とも年少人口と老年人口の合計は40％。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "この値を従属人口指数という。子どもが多い甲と高齢者が多い乙で指数が同じでも、保育・教育と医療・介護では整備すべき施設の構成が異なる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "約17人と約50人の組は子どもか高齢者だけを分子にした値、40人は総人口100人当たりの値である。年齢による区分なので、実際に働く人や扶養される人を一人ずつ数えた統計ではない。"
+        "一方、老年人口1人に対する生産年齢人口は甲が6人、乙が2人。同じ従属人口指数でも教育と高齢者福祉への需要は異なる。"
       ],
       "source": [
         "総務省統計局『世界の統計2026』表2-2（2020年値）",
@@ -194,10 +212,10 @@
       ]
     },
     {
-      "id": "pop-cohort",
-      "conceptId": "pop-cohort",
+      "id": "geo26-population-5",
+      "conceptId": "geo26-population-5",
       "question": [
-        "図の基準年に最も人口が多い年齢階級と同じ出生世代は、10年後にはどの階級に入るか。",
+        "10年前に20〜24歳だった集団がそのまま加齢したと考えたとき、現在のどの年齢層と比較すべきか。比較すると何が分かるか。",
         {
           "type": "br"
         },
@@ -210,37 +228,30 @@
           "alt": "5〜9歳から30〜34歳まで5歳ごとに、万人単位で基準年は6、6、6、10、6、5。10年後は5、5、6、6、6、10。"
         }
       ],
-      "answer": "30〜34歳",
       "choices": [
         [
-          "25〜29歳"
+          "30〜34歳で人数は同じ"
         ],
         [
-          "20〜24歳"
+          "20〜24歳で人数が減少"
         ],
         [
-          "30〜34歳"
+          "25〜29歳で人数は同じ"
         ],
         [
-          "10〜14歳"
+          "30〜34歳で人数が増加"
         ]
       ],
+      "answer": "30〜34歳で人数は同じ",
       "explanation": [
-        "最も長い棒は20〜24歳の10万人。基準年の20歳は10年後に30歳、24歳は34歳となる。したがって同じ出生時期の集団を追うには30〜34歳を見る。5歳階級なら2段分に当たる。",
+        "出生時期が同じ集団を追うと、10年で5歳階級を二つ移動する。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "同じ時期に生まれた人々のまとまりを出生コーホートという。日本の人口ピラミッドでも、1947〜49年の出生の多い世代がつくる膨らみは、年を追うと高年齢側へ動く。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "20〜24歳同士の比較は、異なる世代を同じ年齢で比べる操作である。また、人数が同じでも転入と転出が相殺され得るため、全員が残ったことまでは分からない。"
+        "両時点とも10万人。人数が等しくても転入と転出が相殺されている可能性は残る。"
       ],
       "source": [
         "総務省統計局「人口推計」2024年10月1日現在",
@@ -255,42 +266,35 @@
       ]
     },
     {
-      "id": "pop-momentum",
-      "conceptId": "pop-momentum",
+      "id": "geo26-population-6",
+      "conceptId": "geo26-population-6",
       "question": [
-        "若年人口の多い国で、女性1人当たりの出生数が低下した後もしばらく出生数が死亡数を上回った。人口の年齢構成に着目した説明はどれか。"
+        "女性1人当たりの出生数が低下した後も、年間出生数が一時的に増えた。各年齢の出生率がすべて低下したとき、両立する変化はどれか。"
       ],
-      "answer": "出産年齢に達する世代の人数が多かった",
       "choices": [
         [
-          "若い世代が多いほど直ちに死亡数が出生数を上回る"
+          "出産の多い年齢層の女性が増えた"
         ],
         [
-          "国外からの転入者を出生数に加えた"
+          "全ての年齢で女性人口が減った"
         ],
         [
-          "女性1人当たりの出生数と年間出生数は常に同じ比率で変わる"
+          "女性の各年齢人口が一定だった"
         ],
         [
-          "出産年齢に達する世代の人数が多かった"
+          "高齢男性だけが増えた"
         ]
       ],
+      "answer": "出産の多い年齢層の女性が増えた",
       "explanation": [
-        "出産する年齢の女性が多ければ、1人当たりの出生の頻度が下がっても年間の出生数は多くなり得る。過去の人口増加が年齢構成を通じてその後の増加を支える現象を人口モメンタムという。",
+        "出生数は年齢別の女性人口と出生率の積の総和である。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "簡単な例で、同じ年齢層の女性が1万人から2万人になり、その層の年間出生率が千人当たり100から70に下がれば、出生数は1,000人から1,400人になる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "実際の年間出生数は年齢別にこの計算を行って合計する。合計特殊出生率を全女性の人数にそのまま掛ける計算とは区別する。転入は社会増加の項目である。"
+        "過去に生まれた大きな世代が出産期に達すると、率の低下を人数の増加が上回り得る。"
       ],
       "source": [
         "国連　Global Population Growth and Sustainable Development（人口モメンタム）",
@@ -305,67 +309,10 @@
       ]
     },
     {
-      "id": "pop-japan",
-      "conceptId": "pop-japan",
+      "id": "geo26-population-7",
+      "conceptId": "geo26-population-7",
       "question": [
-        "2023年10月から2024年9月までの日本の総人口は55万人減少し、自然増減は−89万人だった。社会増減の符号と大きさはどれか。"
-      ],
-      "answer": "＋34万人",
-      "choices": [
-        [
-          "−144万人"
-        ],
-        [
-          "−34万人"
-        ],
-        [
-          "＋144万人"
-        ],
-        [
-          "＋34万人"
-        ]
-      ],
-      "explanation": [
-        "総人口の増減 ＝ 自然増減 ＋ 社会増減である。−55 ＝ −89 ＋ 社会増減なので、社会増減は＋34万人となる。自然減少の一部を社会増加が補った。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">日本の総人口の変化　単位は万人</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"103.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">区分</text><text x=\"275.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">変化</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"103.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">自然増減</text><text x=\"275.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">−89</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"103.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">社会増減</text><text x=\"275.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">＋34</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"103.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">差し引き</text><text x=\"275.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">−55</text></svg>",
-          "alt": "日本の総人口の変化　単位は万人。列順は区分、変化。自然増減、−89。社会増減、＋34。差し引き、−55。"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "自然増減は出生と死亡の差、社会増減は移動による差である。日本全体を考える場合、国内の都道府県をまたぐ移動は転出と転入が相殺される。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "人口全体が減っても転入超過は起こり得る。−34万人なら減少がさらに大きくなる。144万人は二つの減少幅の絶対値を足してしまった値である。"
-      ],
-      "source": [
-        "総務省統計局「人口推計」2024年10月1日現在",
-        {
-          "type": "br"
-        },
-        "https://www.stat.go.jp/data/jinsui/2024np/pdf/2024gaiyou.pdf"
-      ]
-    },
-    {
-      "id": "pop-metro",
-      "conceptId": "pop-metro",
-      "question": [
-        "2024年、国内移動による転入超過数を3大都市圏について合計するとどうなるか。表のマイナスは転出超過を表す。",
+        "2024年の国内移動で東京圏と大阪圏はともに転入超過だった。この表から導ける記述を選べ。",
         {
           "type": "br"
         },
@@ -378,37 +325,30 @@
           "alt": "国内移動　2024年・外国人を含む。列順は都市圏、転入超過数（人）。東京圏、＋135,843。名古屋圏、−18,856。大阪圏、＋2,679。"
         }
       ],
-      "answer": "119,666人の転入超過",
       "choices": [
         [
-          "119,666人の転入超過"
+          "名古屋圏の総人口は必ず減少"
         ],
         [
-          "119,666人の転出超過"
+          "3圏合計では圏外からの転入超過"
         ],
         [
-          "157,378人の転入超過"
+          "大阪圏から東京圏へ純流出"
         ],
         [
-          "全国合計がゼロなので3圏でもゼロ"
+          "3圏すべてで自然増"
         ]
       ],
+      "answer": "3圏合計では圏外からの転入超過",
       "explanation": [
-        "135,843 − 18,856 ＋ 2,679 ＝ 119,666人で転入超過となる。名古屋圏の転出超過を加算すると157,378人という誤答になる。",
+        "3圏の間での移動は合計すると相殺する。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "3圏の間で移動した人は、一方で転出、もう一方で転入として計上される。3圏をまとめると内部の移動は打ち消し合い、3圏の外との純移動だけが残る。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "国内移動の全国合計はゼロだが、3圏の外では同じ人数の転出超過となる。出生と死亡や国際移動を含まないので、これだけでは総人口の増減を決められない。"
+        "合計が正なので3圏外からの純流入がある。個々の発着地の組合せや出生・死亡はこの集計では分からない。"
       ],
       "source": [
         "総務省統計局「住民基本台帳人口移動報告」2024年結果、国内の転入超過",
@@ -419,42 +359,46 @@
       ]
     },
     {
-      "id": "pop-remit",
-      "conceptId": "pop-remit",
+      "id": "geo26-population-8",
+      "conceptId": "geo26-population-8",
       "question": [
-        "世界銀行の2023年推計では、低・中所得国の中で海外送金の受取総額はインドが首位、対GDP比はトンガが首位だった。両者の違いを説明するものはどれか。"
+        "移民送金受取額が大きい国と、受取額の対GDP比が大きい国を順に選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"136\" viewBox=\"0 0 360 136\"><rect width=\"360\" height=\"136\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">仮想の年間統計・億ドル</text><rect x=\"5\" y=\"34\" width=\"350\" height=\"31\" fill=\"#123e55\"/><text x=\"40\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">国</text><text x=\"145\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">受取額</text><text x=\"285\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">GDP</text><rect x=\"5\" y=\"66\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"40\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">甲</text><text x=\"145\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">800</text><text x=\"285\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">40000</text><rect x=\"5\" y=\"98\" width=\"350\" height=\"31\" fill=\"#ebf5f6\"/><text x=\"40\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">乙</text><text x=\"145\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">100</text><text x=\"285\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">500</text></svg>",
+          "alt": "仮想の年間統計・億ドル。国、受取額、GDP。甲、800、40000。乙、100、500"
+        }
       ],
-      "answer": "受取総額が小さくても経済規模が小さければ比率は高くなり得る",
       "choices": [
         [
-          "受取総額を人口で割った値が対GDP比である"
+          "甲・甲"
         ],
         [
-          "受取総額が首位なら1人当たり受取額も首位になる"
+          "乙・甲"
         ],
         [
-          "受取総額が小さくても経済規模が小さければ比率は高くなり得る"
+          "乙・乙"
         ],
         [
-          "対GDP比の首位は必ず海外移住者数も首位になる"
+          "甲・乙"
         ]
       ],
+      "answer": "甲・乙",
       "explanation": [
-        "インドは受取総額が約1,200億米ドル、トンガは対GDP比で約41％を占めた。前者は送金の絶対額、後者は受取国の経済規模に対する大きさを示す。",
+        "甲はGDPの2％、乙は20％に相当する。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        "移住者などが出身地の世帯へ送る資金は、国境を越える人の移動と反対向きに流れることがある。小さな島国では海外とのつながりが比率に強く表れ得る。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "GDPは人口でも海外移住者数でもない。送金額をGDPで割った比率は規模の比較であり、海外からの送金そのものが国内生産の41％を構成するという意味でもない。"
+        "出稼ぎ先から同額の送金が途絶えた場合でも、受取国の経済規模によって相対的な影響は変わる。"
       ],
       "source": [
         "世界銀行　Migration and Development Brief 40、図1.2（低・中所得国、2023年推計）",
@@ -463,12 +407,105 @@
         },
         "https://documents1.worldbank.org/curated/en/099714008132436612/pdf/IDU1a9cf73b51fcad1425a1a0dd1cc8f2f3331ce.pdf#page=12"
       ]
+    },
+    {
+      "id": "geo26-population-9",
+      "conceptId": "geo26-population-9",
+      "question": [
+        "EU全体の人口は2023年初の4億4760万人から翌年初の4億4920万人へ増えた。死亡数は出生数より多かった。この変化に整合する説明はどれか。"
+      ],
+      "choices": [
+        [
+          "域内の国境を越える移動だけで増えた"
+        ],
+        [
+          "域外からの純流入等が自然減を上回った"
+        ],
+        [
+          "自然増が純流出を上回った"
+        ],
+        [
+          "純流入等は160万人を下回った"
+        ]
+      ],
+      "answer": "域外からの純流入等が自然減を上回った",
+      "explanation": [
+        "増加は160万人。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "移動による純増と統計上の調整の合計は自然減を補った上で160万人に達する必要がある。加盟国同士の移動はEU全体では相殺される。"
+      ],
+      "source": [
+        "Eurostat・2023年のEU人口動態",
+        {
+          "type": "br"
+        },
+        "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20240711-1"
+      ]
+    },
+    {
+      "id": "geo26-population-10",
+      "conceptId": "geo26-population-10",
+      "question": [
+        "図は移動の少ない2地域の年齢構成を模式化した。長く少産少死の段階にあり、近年出生数が減っている地域と、その根拠を選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"210\" viewBox=\"0 0 360 210\"><rect width=\"360\" height=\"210\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">各年齢層の人口比・模式図</text><text x=\"90\" y=\"46\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">甲</text><text x=\"270\" y=\"46\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">乙</text><rect x=\"76.8\" y=\"54\" width=\"26.400000000000002\" height=\"22\" fill=\"#166779\"/><rect x=\"243.6\" y=\"54\" width=\"52.800000000000004\" height=\"22\" fill=\"#166779\"/><text x=\"180\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#12344a\">75歳〜</text><rect x=\"68.0\" y=\"79\" width=\"44.0\" height=\"22\" fill=\"#166779\"/><rect x=\"228.2\" y=\"79\" width=\"83.60000000000001\" height=\"22\" fill=\"#166779\"/><text x=\"180\" y=\"95\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#12344a\">60〜74</text><rect x=\"59.199999999999996\" y=\"104\" width=\"61.60000000000001\" height=\"22\" fill=\"#166779\"/><rect x=\"221.6\" y=\"104\" width=\"96.80000000000001\" height=\"22\" fill=\"#166779\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#12344a\">45〜59</text><rect x=\"50.4\" y=\"129\" width=\"79.2\" height=\"22\" fill=\"#166779\"/><rect x=\"226.0\" y=\"129\" width=\"88.0\" height=\"22\" fill=\"#166779\"/><text x=\"180\" y=\"145\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#12344a\">30〜44</text><rect x=\"39.4\" y=\"154\" width=\"101.2\" height=\"22\" fill=\"#166779\"/><rect x=\"234.8\" y=\"154\" width=\"70.4\" height=\"22\" fill=\"#166779\"/><text x=\"180\" y=\"170\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#12344a\">15〜29</text><rect x=\"26.199999999999996\" y=\"179\" width=\"127.60000000000001\" height=\"22\" fill=\"#166779\"/><rect x=\"245.8\" y=\"179\" width=\"48.400000000000006\" height=\"22\" fill=\"#166779\"/><text x=\"180\" y=\"195\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#12344a\">0〜14</text></svg>",
+          "alt": "上から75歳以上、以下15歳刻みで最下段は0〜14歳。甲は順に6、10、14、18、23、29％。乙は12、19、22、20、16、11％。"
+        }
+      ],
+      "choices": [
+        [
+          "乙・最上段の幅が最も狭い"
+        ],
+        [
+          "甲・生産年齢層が最も厚い"
+        ],
+        [
+          "乙・下の年齢層ほど幅が狭い"
+        ],
+        [
+          "甲・下の年齢層ほど幅が広い"
+        ]
+      ],
+      "answer": "乙・下の年齢層ほど幅が狭い",
+      "explanation": [
+        "出生数が減り続けると、新しく加わる下の世代ほど小さくなる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "最上段は加齢に伴う死亡でも狭くなるので、底辺とその少し上を比較する。"
+      ],
+      "source": [
+        "国連　World Population Prospects 2024, Summary of Results（人口転換）",
+        {
+          "type": "br"
+        },
+        "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf",
+        {
+          "type": "br"
+        },
+        "図・数値は関係を確かめるための仮想例。"
+      ]
     }
   ],
   "patterns": [
     {
       "id": "population",
-      "label": "地理　人口転換・年齢構成・人口移動",
+      "label": "地理　人口転換と人口移動",
       "tokens": [
         {
           "type": "key",
@@ -516,7 +553,7 @@
             {
               "type": "br"
             },
-            "【資料】",
+            "【参考資料】",
             {
               "type": "br"
             },

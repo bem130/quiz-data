@@ -1,612 +1,38 @@
 {
   "version": 3,
-  "title": "地理　鉱工業の世界首位と立地・生産工程",
-  "description": "鉱床の分布、採掘・製錬・組立の立地、貿易の違いから国と指標を識別する。各問に統計年を明記。",
+  "title": "地理　鉱工業　採掘・加工・海外生産",
+  "description": "鉱工業　採掘・加工・海外生産。複数の候補を比較し、解答後に判別の根拠を確認する。",
   "table": [
     {
-      "id": "ind-copper",
-      "conceptId": "ind-copper",
+      "id": "geo26-industry-1",
+      "conceptId": "geo26-industry-1",
       "question": [
-        "2025年推計の銅の鉱山生産量で首位の国はどこか。鉱石を輸入して精製する国と区別する。"
+        "2024年に鉄鉱石の生産量が世界最大で、2023年の輸出額上位に瀝青炭とLNGも並ぶ国はどれか。"
       ],
-      "reverse": [
-        "各選択肢の統計年で比べる。鉱山生産量の上位は順にチリ、コンゴ民主共和国、ペルーである。鉱石に含まれる金属量で数え、電線にも使う資源はどれか。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"112\" viewBox=\"0 0 360 112\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"112\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">鉱山と工場の間を移動するもの</text><rect x=\"8.0\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"59.33\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">鉱山</text><text x=\"59.33\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">採掘</text><rect x=\"128.67\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#d6f1ee\"/><text x=\"180.0\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">選鉱</text><text x=\"180.0\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">精鉱を輸送</text><line x1=\"112.66999999999999\" y1=\"68\" x2=\"125.66999999999999\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><rect x=\"249.33\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"300.66\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">製錬・精製</text><text x=\"300.66\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">金属を得る</text><line x1=\"233.33\" y1=\"68\" x2=\"246.33\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/></svg>",
-          "alt": "鉱山と工場の間を移動するもの。鉱山（採掘） → 選鉱（精鉱を輸送） → 製錬・精製（金属を得る）。"
-        }
-      ],
-      "country": "チリ",
-      "product": "銅の鉱山生産量（2025年推計）",
-      "countryChoices": [
+      "choices": [
         [
-          "中国"
-        ],
-        [
-          "チリ"
-        ],
-        [
-          "ペルー"
-        ],
-        [
-          "コンゴ民主共和国"
-        ]
-      ],
-      "productChoices": [
-        [
-          "リチウムの鉱山生産量（2025年推計）"
-        ],
-        [
-          "コバルトの鉱山生産量（2025年推計）"
-        ],
-        [
-          "ニッケルの鉱山生産量（2025年推計）"
-        ],
-        [
-          "銅の鉱山生産量（2025年推計）"
-        ]
-      ],
-      "explanation": [
-        "鉱石の採掘は鉱床の場所に制約されるが、加工は運搬費・エネルギーや需要地への近さによって別の国に立地し得る。同一の金属でも資料が指す工程を先に特定する。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">銅　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">チリ</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">5,300</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">コンゴ民主共和国</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"80.91\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3,200</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ペルー</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"68.26\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2,700</text></svg>",
-          "alt": "銅　2025年推計（千t）。チリ 5,300、コンゴ民主共和国 3,200、ペルー 2,700"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "南米の太平洋岸を南北に延びるアンデス山脈に沿って、チリ北部からペルーにかけて大規模な銅鉱床が分布する。チリのチュキカマタはその代表例である。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "統計では鉱石全体の重量と、鉱石に含まれる銅の重量を区別する。この図は銅の重量を使う。"
-      ],
-      "source": [
-        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
-        {
-          "type": "br"
-        },
-        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
-      ],
-      "countryReason": [
-        "南米西岸のチリが首位である。コンゴ民主共和国が第2位、ペルーが第3位。中国は輸入した原料も処理する精製段階で首位になる。"
-      ],
-      "productReason": [
-        "銅である。コンゴ民主共和国はコバルトでは第1位、チリはリチウムでも上位だが、ペルーと並ぶアンデスの銅産地という条件が効く。ニッケルの首位はインドネシアである。"
-      ]
-    },
-    {
-      "id": "ind-bauxite",
-      "conceptId": "ind-bauxite",
-      "question": [
-        "図に示すアルミニウムの生産工程で、2025年推計の甲の鉱山生産量が首位の国はどこか。西アフリカの大西洋岸にある。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"112\" viewBox=\"0 0 360 112\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"112\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">アルミニウムの生産工程</text><rect x=\"8.0\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"59.33\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"59.33\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">ボーキサイト</text><rect x=\"128.67\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#d6f1ee\"/><text x=\"180.0\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"180.0\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">アルミナ</text><line x1=\"112.66999999999999\" y1=\"68\" x2=\"125.66999999999999\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><rect x=\"249.33\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"300.66\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"300.66\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">金属アルミ</text><line x1=\"233.33\" y1=\"68\" x2=\"246.33\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/></svg>",
-          "alt": "アルミニウムの生産工程。甲（ボーキサイト） → 乙（アルミナ） → 丙（金属アルミ）。"
-        }
-      ],
-      "reverse": [
-        "ギニアで採掘し、アルミナの製造に使う原料を選べ。2025年推計ではオーストラリアが第2位、中国が第3位である。"
-      ],
-      "country": "ギニア",
-      "product": "ボーキサイトの鉱山生産量（2025年推計）",
-      "countryChoices": [
-        [
-          "オーストラリア"
-        ],
-        [
-          "インド"
-        ],
-        [
-          "ギニア"
-        ],
-        [
-          "中国"
-        ]
-      ],
-      "productChoices": [
-        [
-          "銅の鉱山生産量（2025年推計）"
-        ],
-        [
-          "ボーキサイトの鉱山生産量（2025年推計）"
-        ],
-        [
-          "カリ塩の鉱山生産量（2025年推計）"
-        ],
-        [
-          "ニッケルの鉱山生産量（2025年推計）"
-        ]
-      ],
-      "explanation": [
-        "鉱山立地を説明する地質条件と、製錬所の立地を左右する安価で安定した電力供給を区別する。水力発電の豊富な地域が輸入原料で製錬することも可能である。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">ボーキサイト　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ギニア</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">150,000</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">オーストラリア</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"86.65\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">97,000</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"77.72\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">87,000</text></svg>",
-          "alt": "ボーキサイト　2025年推計（千t）。ギニア 150,000、オーストラリア 97,000、中国 87,000"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "ギニアは西アフリカの大西洋岸に位置する。高温多雨の下で岩石の化学的風化が長く続くと、溶けて流出しやすい成分が失われ、アルミニウムを多く含む鉱石が残り得る。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "酸化アルミニウムを主成分とするアルミナをつくり、電気分解で金属を得る。ギニアで採掘した原料を別の国で加工しても、採掘の統計はギニアに計上される。"
-      ],
-      "source": [
-        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
-        {
-          "type": "br"
-        },
-        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
-      ],
-      "countryReason": [
-        "ギニアである。オーストラリアも有力な採掘国だが、この年はギニアが約1億5千万t、オーストラリアが約9,700万tである。中国のアルミナ生産とは段階が違う。"
-      ],
-      "productReason": [
-        "アルミニウムの原料はボーキサイト。高温多湿な環境での風化はニッケル鉱床にも関わるが、得る金属が異なる。カリ塩は主に肥料に、銅は電線などに使う。"
-      ]
-    },
-    {
-      "id": "ind-lithium",
-      "conceptId": "ind-lithium",
-      "question": [
-        "塩湖のかん水を利用する南米の産地と、硬い岩石から採掘する産地を合わせて比べる。2025年推計のリチウム鉱山生産で首位の甲はどこか。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">リチウム純分　2025年推計</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"37.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">順位</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"285.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">量（t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">甲</text><text x=\"285.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">92,000</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"37.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"285.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">62,000</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">チリ</text><text x=\"285.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">56,000</text></svg>",
-          "alt": "リチウム純分　2025年推計。列順は順位、国、量（t）。1、甲、92,000。2、中国、62,000。3、チリ、56,000。"
-        }
-      ],
-      "reverse": [
-        "鉱石やかん水から得た量を同じ元素の重量に換算し、国別に比べる。2025年推計でオーストラリアが首位のこの資源はどれか。"
-      ],
-      "country": "オーストラリア",
-      "product": "リチウムの鉱山生産量（2025年推計）",
-      "countryChoices": [
-        [
-          "中国"
-        ],
-        [
-          "チリ"
+          "南アフリカ共和国"
         ],
         [
           "オーストラリア"
-        ],
-        [
-          "アルゼンチン"
-        ]
-      ],
-      "productChoices": [
-        [
-          "リチウムの鉱山生産量（2025年推計）"
-        ],
-        [
-          "ボーキサイトの鉱山生産量（2025年推計）"
-        ],
-        [
-          "鉄鉱石の生産量（実重量）（2024年）"
-        ],
-        [
-          "コバルトの鉱山生産量（2025年推計）"
-        ]
-      ],
-      "explanation": [
-        "採取する原料の姿が異なっても、同じ元素の含有量に換算すれば合計できる。一方、どの国にどれだけ残るかという問いには別の統計が必要になる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">リチウム　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">オーストラリア</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">92,000</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"90.3\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">62,000</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">チリ</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"81.57\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">56,000</text></svg>",
-          "alt": "リチウム　2025年推計（t）。オーストラリア 92,000、中国 62,000、チリ 56,000"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "西オーストラリア州では、リチウムを含む鉱物のスポジュメンを硬い岩石から採掘する。南米のアンデス高地では塩湖の地下のかん水から回収する方式も重要である。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "チリやアルゼンチンが塩湖で知られていても、鉱石からの生産を含めると順位は変わる。地中の埋蔵量は蓄積量、鉱山生産量は1年間の産出量である。数値はリチウム純分で、世界計は米国を除く。"
-      ],
-      "source": [
-        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
-        {
-          "type": "br"
-        },
-        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "worldsteel, World Steel in Figures 2026",
-        {
-          "type": "br"
-        },
-        "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf"
-      ],
-      "countryReason": [
-        "西部の鉱山から生産するオーストラリアである。塩湖の写真を見てチリやアルゼンチンを連想しても、それは片方の回収方法を示すにすぎない。中国は図の第2位に入る。"
-      ],
-      "productReason": [
-        "オーストラリアが首位という点は鉄鉱石と共通する。塩湖の地下水も供給源となる点がリチウムを選ぶ決め手である。コバルトとボーキサイトの首位はいずれもアフリカにある。"
-      ]
-    },
-    {
-      "id": "ind-cobalt",
-      "conceptId": "ind-cobalt",
-      "question": [
-        "銅鉱地帯をザンビアと分け合い、2025年推計でコバルトの鉱山生産の約4分の3を占めるのはどこか。"
-      ],
-      "reverse": [
-        "コンゴ民主共和国で銅鉱石から、インドネシアでニッケル鉱石からも回収される。図のように第1位への集中が大きいのはどの資源か。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">2025年推計　鉱山生産量</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"112.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">地域</text><text x=\"284.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">生産量（t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"112.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">コンゴ民主共和国</text><text x=\"284.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">230,000</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"112.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">インドネシア</text><text x=\"284.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">44,000</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"112.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">世界計</text><text x=\"284.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">310,000</text></svg>",
-          "alt": "2025年推計　鉱山生産量。列順は地域、生産量（t）。コンゴ民主共和国、230,000。インドネシア、44,000。世界計、310,000。"
-        }
-      ],
-      "country": "コンゴ民主共和国",
-      "product": "コバルトの鉱山生産量（2025年推計）",
-      "countryChoices": [
-        [
-          "インドネシア"
-        ],
-        [
-          "ロシア"
-        ],
-        [
-          "ザンビア"
-        ],
-        [
-          "コンゴ民主共和国"
-        ]
-      ],
-      "productChoices": [
-        [
-          "銅の鉱山生産量（2025年推計）"
-        ],
-        [
-          "コバルトの鉱山生産量（2025年推計）"
-        ],
-        [
-          "リチウムの鉱山生産量（2025年推計）"
-        ],
-        [
-          "ニッケルの鉱山生産量（2025年推計）"
-        ]
-      ],
-      "explanation": [
-        "副産物の供給では、主に採掘している金属の需要と採算も影響する。世界計31万tのうち23万t、約74％が一国に集中するため、その地域で供給が滞ると影響が大きい。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">コバルト　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">コンゴ民主共和国</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">230,000</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インドネシア</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"25.63\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">44,000</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ロシア</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"4.49\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">7,700</text></svg>",
-          "alt": "コバルト　2025年推計（t）。コンゴ民主共和国 230,000、インドネシア 44,000、ロシア 7,700"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "アフリカ中南部では銅を含む鉱石、インドネシアではニッケルを含む鉱石と結び付く。採掘される主な金属が異なっても、同じ副産物が得られる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "同じ名を含む二つの国を見分けるときは、南東にザンビアと接する国がコンゴ民主共和国であることを手掛かりにする。"
-      ],
-      "source": [
-        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
-        {
-          "type": "br"
-        },
-        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
-      ],
-      "countryReason": [
-        "コンゴ民主共和国である。南東部とザンビア北部が銅鉱地帯を構成するが、コバルトの生産規模には大きな差がある。インドネシアとロシアは第2位、第3位である。"
-      ],
-      "productReason": [
-        "銅やニッケルの採掘・処理と結び付いて得られるコバルトである。銅そのものの首位はチリ、ニッケルはインドネシア、リチウムはオーストラリアである。"
-      ]
-    },
-    {
-      "id": "ind-nickel",
-      "conceptId": "ind-nickel",
-      "question": [
-        "スラウェシ島やハルマヘラ島などのラテライト鉱床を開発し、2025年推計でニッケルの鉱山生産が世界第1位となった国はどこか。"
-      ],
-      "reverse": [
-        "各選択肢の統計年で比べる。インドネシアとフィリピンが上位2か国である。ステンレス鋼に添加され、鉱石からコバルトを副産物として回収する場合もある金属はどれか。"
-      ],
-      "country": "インドネシア",
-      "product": "ニッケルの鉱山生産量（2025年推計）",
-      "countryChoices": [
-        [
-          "カナダ"
-        ],
-        [
-          "インドネシア"
-        ],
-        [
-          "ロシア"
-        ],
-        [
-          "フィリピン"
-        ]
-      ],
-      "productChoices": [
-        [
-          "コバルトの鉱山生産量（2025年推計）"
-        ],
-        [
-          "ニッケルの鉱山生産量（2025年推計）"
-        ],
-        [
-          "銅の鉱山生産量（2025年推計）"
-        ],
-        [
-          "ボーキサイトの鉱山生産量（2025年推計）"
-        ]
-      ],
-      "explanation": [
-        "同じ鉱物資源でも複数の成因がある。熱帯の風化に由来する鉱床が有力だからといって、寒冷な国で採れないとは推論できない。ロシアやカナダが対照例となる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">ニッケル　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インドネシア</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2,600</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">フィリピン</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"13.92\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">270</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ロシア</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"10.31\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">200</text></svg>",
-          "alt": "ニッケル　2025年推計（千t）。インドネシア 2,600、フィリピン 270、ロシア 200"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "インドネシアではスラウェシ島やハルマヘラ島などに産地がある。ニッケルを含む岩石が高温多湿な環境で風化してできたラテライト鉱床が重要である。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "すぐ北のフィリピンも上位に入る。ロシアやカナダにも鉱山があるが、この年はインドネシア1国が世界の約3分の2を占める。用途はステンレス鋼や一部の蓄電池の正極材料など。"
-      ],
-      "source": [
-        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
-        {
-          "type": "br"
-        },
-        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
-      ],
-      "countryReason": [
-        "両島ともインドネシアに属する。近くのフィリピンにも似た鉱床があるため、「熱帯の島国」だけでは候補が残る。インドネシアの生産量はフィリピンの約9.6倍である。"
-      ],
-      "productReason": [
-        "ニッケルである。インドネシアではコバルトも産出するが、そちらの首位はコンゴ民主共和国。ボーキサイトはアルミニウムの原料で、銅の首位はチリである。"
-      ]
-    },
-    {
-      "id": "ind-potash",
-      "conceptId": "ind-potash",
-      "question": [
-        "図に示すような過去の海の蒸発に由来する鉱床が、プレーリーの地下にある。2025年推計のカリ塩鉱山生産量で首位の国はどこか。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"112\" viewBox=\"0 0 360 112\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"112\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"23\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">蒸発岩のでき方（模式図）</text><rect x=\"8.0\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"59.33\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">浅い海</text><text x=\"59.33\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">海水が流入</text><rect x=\"128.67\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#d6f1ee\"/><text x=\"180.0\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">蒸発</text><text x=\"180.0\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">塩類が析出</text><line x1=\"112.66999999999999\" y1=\"68\" x2=\"125.66999999999999\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"125.66999999999999\" y1=\"68\" x2=\"118.6\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/><rect x=\"249.33\" y=\"36\" width=\"102.67\" height=\"66\" rx=\"4\" fill=\"#eff6fa\"/><text x=\"300.66\" y=\"61\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">堆積・埋没</text><text x=\"300.66\" y=\"86\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#007568\">地層になる</text><line x1=\"233.33\" y1=\"68\" x2=\"246.33\" y2=\"68\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"71.7\" stroke=\"#102f4e\" stroke-width=\"2\"/><line x1=\"246.33\" y1=\"68\" x2=\"239.2\" y2=\"64.3\" stroke=\"#102f4e\" stroke-width=\"2\"/></svg>",
-          "alt": "蒸発岩のでき方（模式図）。浅い海（海水が流入） → 蒸発（塩類が析出） → 堆積・埋没（地層になる）。"
-        }
-      ],
-      "reverse": [
-        "各選択肢の統計年で比べる。カナダが首位で、ロシア、ベラルーシにも産地があり、肥料の三要素の一つを供給する資源はどれか。"
-      ],
-      "country": "カナダ",
-      "product": "カリ塩の鉱山生産量（2025年推計）",
-      "countryChoices": [
-        [
-          "ロシア"
-        ],
-        [
-          "カナダ"
-        ],
-        [
-          "ベラルーシ"
-        ],
-        [
-          "中国"
-        ]
-      ],
-      "productChoices": [
-        [
-          "銅の鉱山生産量（2025年推計）"
-        ],
-        [
-          "ボーキサイトの鉱山生産量（2025年推計）"
-        ],
-        [
-          "カリ塩の鉱山生産量（2025年推計）"
-        ],
-        [
-          "ニッケルの鉱山生産量（2025年推計）"
-        ]
-      ],
-      "explanation": [
-        "地下資源の分布を考えるときは地質時代の環境に遡る。現在の内陸の地下にも、過去に海水が濃縮してできた蒸発岩が分布し得る。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">カリ塩　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">カナダ</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">15,000</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ロシア</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"89.33\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">10,000</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"56.28\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">6,300</text></svg>",
-          "alt": "カリ塩　2025年推計（千t）。カナダ 15,000、ロシア 10,000、中国 6,300"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "カナダのサスカチュワン州にある地下の塩類の層から、カリウム肥料の原料が得られる。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "ロシアとベラルーシも有力な供給国である。肥料を使う農業大国が、その原料を産出するとは限らない。異なるカリ塩を比較するため、含まれるカリウムを酸化カリウム（K₂O）相当量に換算する。"
-      ],
-      "source": [
-        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
-        {
-          "type": "br"
-        },
-        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
-      ],
-      "countryReason": [
-        "プレーリーのサスカチュワン州を含むカナダである。ロシアやベラルーシも産地だが、現在の農業地域名と鉱床ができた時代の環境を重ねて判断する。"
-      ],
-      "productReason": [
-        "窒素・リン・カリウムのうちカリウムを供給するカリ塩である。ニッケルと銅は金属資源、ボーキサイトはアルミニウムの原料である。"
-      ]
-    },
-    {
-      "id": "ind-ore",
-      "conceptId": "ind-ore",
-      "question": [
-        "2024年の鉄鉱石の生産量で首位の甲はどこか。鉄道で西部の鉱山からインド洋側の港へ運び、東アジアへ送り出す。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">鉄鉱石の生産量　2024年</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"37.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">順位</text><text x=\"142.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">国</text><text x=\"285.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">量（百万t）</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">1</text><text x=\"142.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">甲</text><text x=\"285.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">953.9</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"37.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2</text><text x=\"142.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ブラジル</text><text x=\"285.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">449.2</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"37.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3</text><text x=\"142.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"285.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">300.1</text></svg>",
-          "alt": "鉄鉱石の生産量　2024年。列順は順位、国、量（百万t）。1、甲、953.9。2、ブラジル、449.2。3、中国、300.1。"
-        }
-      ],
-      "reverse": [
-        "各選択肢の統計年で比べる。オーストラリアが生産量で第1位、ブラジルが第2位である。海上輸送された後、大規模な臨海製鉄所で主原料となる品目の指標はどれか。"
-      ],
-      "country": "オーストラリア",
-      "product": "鉄鉱石の生産量（実重量）（2024年）",
-      "countryChoices": [
-        [
-          "オーストラリア"
-        ],
-        [
-          "インド"
-        ],
-        [
-          "中国"
         ],
         [
           "ブラジル"
+        ],
+        [
+          "中国"
         ]
       ],
-      "productChoices": [
-        [
-          "粗鋼の生産量（2025年）"
-        ],
-        [
-          "鉄鋼の総輸出量（2025年）"
-        ],
-        [
-          "リチウムの鉱山生産量（2025年推計）"
-        ],
-        [
-          "鉄鉱石の生産量（実重量）（2024年）"
-        ]
-      ],
+      "answer": "オーストラリア",
       "explanation": [
-        "同じ工業を支える地域でも、鉱山と製鉄所は海を隔てて立地できる。図はworldsteelの実重量表に従い、中国の生産量には鉄分を世界平均に近づける調整がある。",
+        "鉄鉱石と石炭をともに東アジアへ供給する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ブラジルも鉄鉱石が多いが、輸出額上位には大豆と原油が並ぶ。中国は製鉄の規模が大きく鉱石を大量に輸入する。",
         {
           "type": "br"
         },
@@ -624,14 +50,11 @@
         {
           "type": "br"
         },
-        "西オーストラリア州のピルバラでは露天掘りの鉱山とインド洋側の積出港が専用鉄道で結ばれている。ブラジルでは北部のカラジャスなどが主要な産地である。",
         {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "鉄鉱石は高炉で銑鉄をつくる原料である。表では鉱石の重さを基準にし、中に含まれる鉄だけの重さとは区別している。"
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">オーストラリアの上位3品目</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">億米ドル・概数</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">鉄鉱石・精鉱</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">899</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">瀝青炭</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"100.76\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">676</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">液化天然ガス</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"73.78\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">495</text></svg>",
+          "alt": "オーストラリアの上位3品目（億米ドル・概数）。鉄鉱石・精鉱 899、瀝青炭 676、液化天然ガス 495"
+        }
       ],
       "source": [
         "worldsteel, World Steel in Figures 2026",
@@ -642,30 +65,47 @@
         {
           "type": "br"
         },
-        {
-          "type": "br"
-        },
         "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
         {
           "type": "br"
         },
-        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
+        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf",
+        {
+          "type": "br"
+        },
+        "世界銀行 WITS・UN Comtrade　オーストラリアの対世界輸出、2023年（HS 6桁）",
+        {
+          "type": "br"
+        },
+        "https://wits.worldbank.org/CountryProfile/en/Country/AUS/Year/2023/Summarytext"
       ],
-      "countryReason": [
-        "ピルバラからインド洋へ出荷するオーストラリアである。ブラジルも大鉱山と専用鉄道を持つが、積出港は大西洋側に位置する。"
+      "questionB": [
+        "2024年の鉄鉱石の採掘でオーストラリア・ブラジルに次ぐ国が、2025年の粗鋼生産では両国を大きく上回る。該当する国はどれか。"
       ],
-      "productReason": [
-        "鉄鉱石である。オーストラリアはリチウムでも首位だが主な用途と次位の国が違う。粗鋼や鉄鋼の輸出は、原料を加工した後の別の指標である。"
-      ]
-    },
-    {
-      "id": "ind-steel",
-      "conceptId": "ind-steel",
-      "question": [
-        "鉄鉱石の大輸入国であり、国内に大きな建設・機械工業の需要をもつ。2025年の粗鋼生産量で、インドを大きく上回って第1位だった国はどこか。"
+      "choicesB": [
+        [
+          "日本"
+        ],
+        [
+          "米国"
+        ],
+        [
+          "中国"
+        ],
+        [
+          "インド"
+        ]
       ],
-      "reverse": [
-        "図の甲に当たる指標はどれか。3指標とも首位は同じなので、第2位と第3位を照合する。",
+      "answerB": "中国",
+      "explanationB": [
+        "高炉には輸入鉱石も投入できる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "中国は国内の鉱山に加えて海上輸送で鉱石を調達し、大規模な製造業や建設向けに鋼を供給する。",
         {
           "type": "br"
         },
@@ -674,42 +114,9 @@
         },
         {
           "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">中国が首位の3指標（年は選択肢参照）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"32.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">資料</text><text x=\"104.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第1位</text><text x=\"199.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第2位</text><text x=\"300.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第3位</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"32.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"104.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"199.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インド</text><text x=\"300.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米国</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"32.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"104.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"199.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">日本</text><text x=\"300.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">韓国</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"32.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"104.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"199.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米国</text><text x=\"300.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">日本</text></svg>",
-          "alt": "中国が首位の3指標（年は選択肢参照）。列順は資料、第1位、第2位、第3位。甲、中国、インド、米国。乙、中国、日本、韓国。丙、中国、米国、日本。"
-        }
-      ],
-      "country": "中国",
-      "product": "粗鋼の生産量（2025年）",
-      "countryChoices": [
-        [
-          "中国"
-        ],
-        [
-          "インド"
-        ],
-        [
-          "アメリカ合衆国"
-        ],
-        [
-          "日本"
-        ]
-      ],
-      "productChoices": [
-        [
-          "粗鋼の生産量（2025年）"
-        ],
-        [
-          "鉄鋼の総輸出量（2025年）"
-        ],
-        [
-          "自動車の生産台数（乗用車と商用車の合計）（2024年）"
-        ],
-        [
-          "鉄鉱石の生産量（実重量）（2024年）"
-        ]
-      ],
-      "explanation": [
-        "中間財を大量に生産する国では、国内の別産業が大きな需要先になり得る。生産量と輸出量は計測する段階も対象製品の範囲も異なるため、単純な差を国内消費とみなせない。",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">鉄鉱石　2024年</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">百万t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">オーストラリア</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">953.9</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ブラジル</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"63.1\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">449.2</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"42.16\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">300.1</text></svg>",
+          "alt": "鉄鉱石　2024年（百万t）。オーストラリア 953.9、ブラジル 449.2、中国 300.1"
+        },
         {
           "type": "br"
         },
@@ -720,23 +127,9 @@
           "type": "svg",
           "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">粗鋼　2025年</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">百万t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">960.8</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インド</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"23.0\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">164.9</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">アメリカ合衆国</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"11.42\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">81.9</text></svg>",
           "alt": "粗鋼　2025年（百万t）。中国 960.8、インド 164.9、アメリカ合衆国 81.9"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "中国には沿海部の港湾を利用する大規模な製鉄所がある。鉄鉱石を海外から大量に受け入れ、建設や機械、自動車などの広い需要に対応する。粗鋼は圧延して鋼板などにする前の段階で数える。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "米国と日本はそれぞれ8,190万t、8,070万tと近い。上位2か国の大きな差と、第3・4位の小さな差を分けて捉える。"
+        }
       ],
-      "source": [
+      "sourceB": [
         "worldsteel, World Steel in Figures 2026",
         {
           "type": "br"
@@ -745,30 +138,51 @@
         {
           "type": "br"
         },
-        {
-          "type": "br"
-        },
         "OICA, World Motor Vehicle Production by Country/Region and Type, 2024",
         {
           "type": "br"
         },
-        "https://www.oica.net/wp-content/uploads/By-country-region-2024.pdf"
-      ],
-      "countryReason": [
-        "中国である。2025年には中国だけで粗鋼生産の世界計の約52％、インドと合わせて約61％を占めた。原料の生産首位と結び付けて考えると、輸入によって支えられる工業の規模が分かる。"
-      ],
-      "productReason": [
-        "粗鋼生産量はインドが第2位の甲である。乙は日本・韓国が続く鉄鋼総輸出量、丙は米国・日本が続く自動車生産台数である。鉄鉱石の生産では中国は首位に来ない。"
+        "https://www.oica.net/wp-content/uploads/By-country-region-2024.pdf",
+        {
+          "type": "br"
+        },
+        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
+        {
+          "type": "br"
+        },
+        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
       ]
     },
     {
-      "id": "ind-exports",
-      "conceptId": "ind-exports",
+      "id": "geo26-industry-3",
+      "conceptId": "geo26-industry-3",
       "question": [
-        "鉄鋼の輸出量から輸入量を引く前の総輸出量で比べる。2025年、日本、韓国を上回り約1億3,360万tで首位だった国はどこか。"
+        "チリに次ぐ2025年の銅鉱山生産国で、コバルトの鉱山生産でも最大の国はどれか。"
       ],
-      "reverse": [
-        "図の乙に当たる指標はどれか。上位3か国の地理的なまとまりに注目する。",
+      "choices": [
+        [
+          "ペルー"
+        ],
+        [
+          "コンゴ共和国"
+        ],
+        [
+          "インドネシア"
+        ],
+        [
+          "コンゴ民主共和国"
+        ]
+      ],
+      "answer": "コンゴ民主共和国",
+      "explanation": [
+        "アフリカの銅鉱帯はザンビアからコンゴ民主共和国南部に延び、銅とともにコバルトを産出する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ペルーはチリと同じアンデスの銅産国である。",
         {
           "type": "br"
         },
@@ -777,42 +191,324 @@
         },
         {
           "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">中国が首位の3指標（年は選択肢参照）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"32.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">資料</text><text x=\"104.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第1位</text><text x=\"199.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第2位</text><text x=\"300.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第3位</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"32.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"104.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"199.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インド</text><text x=\"300.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米国</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"32.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"104.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"199.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">日本</text><text x=\"300.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">韓国</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"32.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"104.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"199.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米国</text><text x=\"300.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">日本</text></svg>",
-          "alt": "中国が首位の3指標（年は選択肢参照）。列順は資料、第1位、第2位、第3位。甲、中国、インド、米国。乙、中国、日本、韓国。丙、中国、米国、日本。"
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">銅　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">チリ</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">5,300</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">コンゴ民主共和国</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"80.91\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">3,200</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ペルー</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"68.26\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2,700</text></svg>",
+          "alt": "銅　2025年推計（千t）。チリ 5,300、コンゴ民主共和国 3,200、ペルー 2,700"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">コバルト　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">コンゴ民主共和国</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">230,000</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インドネシア</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"25.63\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">44,000</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ロシア</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"4.49\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">7,700</text></svg>",
+          "alt": "コバルト　2025年推計（t）。コンゴ民主共和国 230,000、インドネシア 44,000、ロシア 7,700"
         }
       ],
-      "country": "中国",
-      "product": "鉄鋼の総輸出量（2025年）",
-      "countryChoices": [
+      "source": [
+        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
+        {
+          "type": "br"
+        },
+        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
+      ],
+      "questionB": [
+        "リチウムを塩湖のかん水から回収する南米の国と、主に硬岩の鉱山で採掘するオセアニアの国を順に選べ。"
+      ],
+      "choicesB": [
+        [
+          "チリ・オーストラリア"
+        ],
+        [
+          "ペルー・ニュージーランド"
+        ],
+        [
+          "チリ・ニュージーランド"
+        ],
+        [
+          "ペルー・オーストラリア"
+        ]
+      ],
+      "answerB": "チリ・オーストラリア",
+      "explanationB": [
+        "チリ北部では乾燥気候を利用してかん水を濃縮する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "西オーストラリアではリチウムを含む鉱石を採掘する。チリとペルーの双方に多い銅とは産地の組合せが異なる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">リチウム　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">オーストラリア</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">92,000</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"90.3\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">62,000</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">チリ</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"81.57\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">56,000</text></svg>",
+          "alt": "リチウム　2025年推計（t）。オーストラリア 92,000、中国 62,000、チリ 56,000"
+        }
+      ],
+      "sourceB": [
+        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
+        {
+          "type": "br"
+        },
+        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf",
+        {
+          "type": "br"
+        },
+        "worldsteel, World Steel in Figures 2026",
+        {
+          "type": "br"
+        },
+        "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf"
+      ]
+    },
+    {
+      "id": "geo26-industry-5",
+      "conceptId": "geo26-industry-5",
+      "question": [
+        "2024年の自動車生産統計で、米国と日本の合計を上回る国はどれか。外国企業の現地工場も生産地で数える。"
+      ],
+      "choices": [
+        [
+          "ドイツ"
+        ],
+        [
+          "インド"
+        ],
         [
           "中国"
         ],
         [
           "韓国"
-        ],
-        [
-          "ドイツ"
-        ],
-        [
-          "日本"
         ]
       ],
-      "productChoices": [
-        [
-          "粗鋼の生産量（2025年）"
-        ],
-        [
-          "鉄鋼の総輸出量（2025年）"
-        ],
-        [
-          "自動車の生産台数（乗用車と商用車の合計）（2024年）"
-        ],
-        [
-          "鉄鉱石の生産量（実重量）（2024年）"
-        ]
-      ],
+      "answer": "中国",
       "explanation": [
-        "生産地を示す統計と、国境を越えた量を示す統計を区別する。貿易では同じ品目を輸入も輸出もする国があり、売った総量と差し引きの供給量は一致しない。",
+        "中国は約3128万台、米国と日本の合計は約1880万台。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "例えば日系メーカーが中国で組み立てた車も中国の生産に含む。企業の本拠地と工場の所在地を区別する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">自動車（生産台数）　2024年</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">台</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">31,281,592</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">アメリカ合衆国</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"45.24\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">10,562,188</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">日本</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"35.27\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">8,234,681</text></svg>",
+          "alt": "自動車（生産台数）　2024年（台）。中国 31,281,592、アメリカ合衆国 10,562,188、日本 8,234,681"
+        }
+      ],
+      "source": [
+        "OICA, World Motor Vehicle Production by Country/Region and Type, 2024",
+        {
+          "type": "br"
+        },
+        "https://www.oica.net/wp-content/uploads/By-country-region-2024.pdf",
+        {
+          "type": "br"
+        },
+        "worldsteel, World Steel in Figures 2026",
+        {
+          "type": "br"
+        },
+        "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf"
+      ],
+      "questionB": [
+        "ギニアから輸入した鉱石を精製して白色の酸化物を得た。これを別の国で電解する。電解工場が受け取るものはどれか。"
+      ],
+      "choicesB": [
+        [
+          "ボーキサイト"
+        ],
+        [
+          "アルミナ"
+        ],
+        [
+          "金属アルミニウム"
+        ],
+        [
+          "銅精鉱"
+        ]
+      ],
+      "answerB": "アルミナ",
+      "explanationB": [
+        "ボーキサイトから不純物を除いて得る酸化アルミニウムがアルミナである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "電解に多量の電力を要するため、鉱山から離れた安価な電力の得られる地域でも製錬が成立する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">ボーキサイト　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ギニア</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">150,000</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">オーストラリア</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"86.65\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">97,000</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"77.72\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">87,000</text></svg>",
+          "alt": "ボーキサイト　2025年推計（千t）。ギニア 150,000、オーストラリア 97,000、中国 87,000"
+        }
+      ],
+      "sourceB": [
+        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
+        {
+          "type": "br"
+        },
+        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
+      ]
+    },
+    {
+      "id": "geo26-industry-7",
+      "conceptId": "geo26-industry-7",
+      "question": [
+        "2025年推計でインドネシアが突出し、フィリピンが続く。ステンレス鋼にも用いる金属の鉱山生産統計はどれか。"
+      ],
+      "choices": [
+        [
+          "リチウム"
+        ],
+        [
+          "コバルト"
+        ],
+        [
+          "ニッケル"
+        ],
+        [
+          "銅"
+        ]
+      ],
+      "answer": "ニッケル",
+      "explanation": [
+        "熱帯の強い風化でニッケルが濃集した鉱床が両国に分布する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "インドネシアはコバルトでも上位だが、その首位はコンゴ民主共和国である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">ニッケル　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インドネシア</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">2,600</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">フィリピン</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"13.92\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">270</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ロシア</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"10.31\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">200</text></svg>",
+          "alt": "ニッケル　2025年推計（千t）。インドネシア 2,600、フィリピン 270、ロシア 200"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">コバルト　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">コンゴ民主共和国</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">230,000</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インドネシア</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"25.63\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">44,000</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ロシア</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"4.49\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">7,700</text></svg>",
+          "alt": "コバルト　2025年推計（t）。コンゴ民主共和国 230,000、インドネシア 44,000、ロシア 7,700"
+        }
+      ],
+      "source": [
+        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
+        {
+          "type": "br"
+        },
+        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
+      ],
+      "questionB": [
+        "カナダの内陸で、かつての浅海が蒸発してできた地層を採掘する。肥料の三要素の一つを供給する資源はどれか。"
+      ],
+      "choicesB": [
+        [
+          "リン鉱石"
+        ],
+        [
+          "ボーキサイト"
+        ],
+        [
+          "石灰石"
+        ],
+        [
+          "カリ塩"
+        ]
+      ],
+      "answerB": "カリ塩",
+      "explanationB": [
+        "水だけが蒸発すると溶けていた塩類が濃縮される。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "海水の濃縮が進むとカリウムを含む塩も析出する。リン鉱石も肥料原料だが供給する元素はリンである。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">カリ塩　2025年推計</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">千t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">カナダ</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">15,000</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">ロシア</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"89.33\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">10,000</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"56.28\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">6,300</text></svg>",
+          "alt": "カリ塩　2025年推計（千t）。カナダ 15,000、ロシア 10,000、中国 6,300"
+        }
+      ],
+      "sourceB": [
+        "USGS, Mineral Commodity Summaries 2026, Table 7 および品目別統計（2025年推計）",
+        {
+          "type": "br"
+        },
+        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf"
+      ]
+    },
+    {
+      "id": "geo26-industry-9",
+      "conceptId": "geo26-industry-9",
+      "question": [
+        "2025年に中国・日本・韓国が上位3か国を占める統計はどれか。3か国の製鉄所には海外から大量の原料が届く。"
+      ],
+      "choices": [
+        [
+          "鉄鋼の総輸出量"
+        ],
+        [
+          "鉄鉱石の採掘量"
+        ],
+        [
+          "ボーキサイトの採掘量"
+        ],
+        [
+          "粗鋼生産量"
+        ]
+      ],
+      "answer": "鉄鋼の総輸出量",
+      "explanation": [
+        "輸入原料を鋼材に加工し、国外へ出荷できる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "粗鋼生産ではインドと米国も上位に入り、国内向けの需要が大きい国では生産と輸出の順位が異なる。",
         {
           "type": "br"
         },
@@ -830,14 +526,11 @@
         {
           "type": "br"
         },
-        "東アジアの中国・日本・韓国が上位を占める。臨海製鉄所は鉄鉱石の受け入れにも、鋼材の船積みにも港を利用できる。輸出量は国外へ出た重量を合計する。",
         {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "輸入量を差し引いた値が純輸出量であり、日本の総輸出2980万tに対して純輸出は2410万tである。さらに、自動車や機械に組み込まれた鋼の間接輸出はこの指標と区別する。"
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">粗鋼　2025年</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">百万t</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">960.8</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インド</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"23.0\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">164.9</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">アメリカ合衆国</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"11.42\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">81.9</text></svg>",
+          "alt": "粗鋼　2025年（百万t）。中国 960.8、インド 164.9、アメリカ合衆国 81.9"
+        }
       ],
       "source": [
         "worldsteel, World Steel in Figures 2026",
@@ -848,30 +541,61 @@
         {
           "type": "br"
         },
-        {
-          "type": "br"
-        },
         "OICA, World Motor Vehicle Production by Country/Region and Type, 2024",
         {
           "type": "br"
         },
         "https://www.oica.net/wp-content/uploads/By-country-region-2024.pdf"
       ],
-      "countryReason": [
-        "中国である。次位の日本は2,980万tで、首位はその約4.5倍になる。ドイツも有力だが、上位3か国は東アジアである。"
+      "questionB": [
+        "日本企業がタイで組み立てた車をすべてオーストラリアで販売した。この車が加算される統計の組合せはどれか。"
       ],
-      "productReason": [
-        "鉄鋼の総輸出量である。粗鋼生産量の甲ではインドが、自動車生産台数の丙では米国が第2位。鉄鉱石の生産量は採掘段階を数える。"
+      "choicesB": [
+        [
+          "タイの生産・タイの輸出"
+        ],
+        [
+          "日本の生産・タイの輸出"
+        ],
+        [
+          "豪州の生産・日本の輸出"
+        ],
+        [
+          "タイの生産・日本の輸出"
+        ]
+      ],
+      "answerB": "タイの生産・タイの輸出",
+      "explanationB": [
+        "完成車はタイで生産され、タイから豪州へ国境を越える。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "日本企業の海外現地法人売上には計上され得るが、日本から完成車を輸出する取引は生じていない。"
+      ],
+      "sourceB": [
+        "OICA, World Motor Vehicle Production by Country/Region and Type, 2024",
+        {
+          "type": "br"
+        },
+        "https://www.oica.net/wp-content/uploads/By-country-region-2024.pdf",
+        {
+          "type": "br"
+        },
+        "worldsteel, World Steel in Figures 2026",
+        {
+          "type": "br"
+        },
+        "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf"
       ]
     },
     {
-      "id": "ind-car",
-      "conceptId": "ind-car",
+      "id": "geo26-industry-11",
+      "conceptId": "geo26-industry-11",
       "question": [
-        "2024年の自動車生産台数で、乗用車と商用車の合計が3,100万台を超えた国はどこか。完成車の組立工場がある国で集計する。"
-      ],
-      "reverse": [
-        "図の丙に当たる指標はどれか。各国が海外に工場を設ける場合も、生産地で集計する。",
+        "中国・インド・日本の自動車生産を比べる。2019年から2024年の増加台数が最大の国と、増加率が最大の国を順に選べ。",
         {
           "type": "br"
         },
@@ -880,67 +604,34 @@
         },
         {
           "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"149\" viewBox=\"0 0 360 149\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"149\" rx=\"8\" fill=\"#ffffff\"/><text x=\"11\" y=\"21\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">中国が首位の3指標（年は選択肢参照）</text><rect x=\"8\" y=\"31\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#102f4e\"/><text x=\"32.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">資料</text><text x=\"104.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第1位</text><text x=\"199.5\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第2位</text><text x=\"300.0\" y=\"50\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#ffffff\">第3位</text><rect x=\"8\" y=\"59\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"32.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">甲</text><text x=\"104.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"199.5\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">インド</text><text x=\"300.0\" y=\"78\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米国</text><rect x=\"8\" y=\"87\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#f7f9fb\"/><text x=\"32.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">乙</text><text x=\"104.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"199.5\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">日本</text><text x=\"300.0\" y=\"106\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">韓国</text><rect x=\"8\" y=\"115\" width=\"344\" height=\"27\" rx=\"2\" fill=\"#eff6fa\"/><text x=\"32.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">丙</text><text x=\"104.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><text x=\"199.5\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">米国</text><text x=\"300.0\" y=\"134\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">日本</text></svg>",
-          "alt": "中国が首位の3指標（年は選択肢参照）。列順は資料、第1位、第2位、第3位。甲、中国、インド、米国。乙、中国、日本、韓国。丙、中国、米国、日本。"
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"168\" viewBox=\"0 0 360 168\"><rect width=\"360\" height=\"168\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">自動車生産台数・万台、概数</text><rect x=\"5\" y=\"34\" width=\"350\" height=\"31\" fill=\"#123e55\"/><text x=\"60\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">国</text><text x=\"175\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">2019年</text><text x=\"295\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">2024年</text><rect x=\"5\" y=\"66\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"60\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">中国</text><text x=\"175\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">2575</text><text x=\"295\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">3128</text><rect x=\"5\" y=\"98\" width=\"350\" height=\"31\" fill=\"#ebf5f6\"/><text x=\"60\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">インド</text><text x=\"175\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">452</text><text x=\"295\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">601</text><rect x=\"5\" y=\"130\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"60\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">日本</text><text x=\"175\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">968</text><text x=\"295\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">823</text></svg>",
+          "alt": "自動車生産台数・万台、概数。国、2019年、2024年。中国、2575、3128。インド、452、601。日本、968、823"
         }
       ],
-      "country": "中国",
-      "product": "自動車の生産台数（乗用車と商用車の合計）（2024年）",
-      "countryChoices": [
+      "choices": [
         [
-          "インド"
+          "インド・中国"
         ],
         [
-          "日本"
+          "中国・インド"
         ],
         [
-          "アメリカ合衆国"
+          "中国・中国"
         ],
         [
-          "中国"
+          "インド・インド"
         ]
       ],
-      "productChoices": [
-        [
-          "自動車の生産台数（乗用車と商用車の合計）（2024年）"
-        ],
-        [
-          "鉄鋼の総輸出量（2025年）"
-        ],
-        [
-          "鉄鉱石の生産量（実重量）（2024年）"
-        ],
-        [
-          "粗鋼の生産量（2025年）"
-        ]
-      ],
+      "answer": "中国・インド",
       "explanation": [
-        "国境を越えて生産工程を分担する工業では、本社・部品工場・組立工場・販売市場が別の国にあってもよい。ブランドの国籍から生産場所を推測すると海外生産を見落とす。",
+        "中国の増加は約553万台でインドの約149万台を上回る。",
         {
           "type": "br"
         },
         {
           "type": "br"
         },
-        {
-          "type": "svg",
-          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"139\" viewBox=\"0 0 360 139\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"139\" rx=\"8\" fill=\"#ffffff\"/><text x=\"12\" y=\"24\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#102f4e\">自動車（生産台数）　2024年</text><text x=\"348\" y=\"24\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"400\" fill=\"#456078\">台</text><text x=\"11\" y=\"52\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">中国</text><rect x=\"130\" y=\"38\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"38\" width=\"134.0\" height=\"17\" rx=\"2\" fill=\"#007568\"/><text x=\"348\" y=\"52\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">31,281,592</text><text x=\"11\" y=\"84\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">アメリカ合衆国</text><rect x=\"130\" y=\"70\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"70\" width=\"45.24\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"84\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">10,562,188</text><text x=\"11\" y=\"116\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"400\" fill=\"#102f4e\">日本</text><rect x=\"130\" y=\"102\" width=\"134\" height=\"17\" rx=\"2\" fill=\"#eff6fa\"/><rect x=\"130\" y=\"102\" width=\"35.27\" height=\"17\" rx=\"2\" fill=\"#1460a0\"/><text x=\"348\" y=\"116\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#102f4e\">8,234,681</text></svg>",
-          "alt": "自動車（生産台数）　2024年（台）。中国 31,281,592、アメリカ合衆国 10,562,188、日本 8,234,681"
-        },
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "中国では長江下流域などに完成車工場と部品メーカーが集積している。大きな国内市場に加え、多くの部品を調達して組み立てるため、関連企業が近いことに利点がある。",
-        {
-          "type": "br"
-        },
-        {
-          "type": "br"
-        },
-        "米国は商用車の比重が大きい。乗用車に限る集計と、トラックなどを含む自動車全体の集計では順位が変わる。"
+        "基準年に対する増加率は中国約22％、インド約33％。出発点の規模が異なる。"
       ],
       "source": [
         "OICA, World Motor Vehicle Production by Country/Region and Type, 2024",
@@ -951,6 +642,57 @@
         {
           "type": "br"
         },
+        "worldsteel, World Steel in Figures 2026",
+        {
+          "type": "br"
+        },
+        "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf"
+      ],
+      "questionB": [
+        "表は中国・日本・インドの自動車生産指数である。2019年からの増加率はインドが中国を上回る。2024年に生産台数が最も多かった国の行と、日本の行を順に選べ。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"168\" viewBox=\"0 0 360 168\"><rect width=\"360\" height=\"168\" fill=\"#ffffff\" rx=\"9\"/><text x=\"180\" y=\"23\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#12344a\">OICA 自動車生産指数・2019年＝100</text><rect x=\"5\" y=\"34\" width=\"350\" height=\"31\" fill=\"#123e55\"/><text x=\"37\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">国</text><text x=\"141\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">2019年</text><text x=\"284\" y=\"55\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"white\">2024年</text><rect x=\"5\" y=\"66\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"37\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">甲</text><text x=\"141\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">100</text><text x=\"284\" y=\"87\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">133</text><rect x=\"5\" y=\"98\" width=\"350\" height=\"31\" fill=\"#ebf5f6\"/><text x=\"37\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">乙</text><text x=\"141\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">100</text><text x=\"284\" y=\"119\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">121</text><rect x=\"5\" y=\"130\" width=\"350\" height=\"31\" fill=\"#f6f9fb\"/><text x=\"37\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">丙</text><text x=\"141\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">100</text><text x=\"284\" y=\"151\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#153a45\">85</text></svg>",
+          "alt": "OICA 自動車生産指数・2019年＝100。国、2019年、2024年。甲、100、133。乙、100、121。丙、100、85"
+        }
+      ],
+      "choicesB": [
+        [
+          "乙・甲"
+        ],
+        [
+          "甲・乙"
+        ],
+        [
+          "乙・丙"
+        ],
+        [
+          "甲・丙"
+        ]
+      ],
+      "answerB": "乙・丙",
+      "explanationB": [
+        "生産台数の最大国は中国。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "日本は2019年を下回る丙、インドが最も伸びた甲である。指数だけでは規模を復元できないので、中国の増加率がインドより低いことを併用する。"
+      ],
+      "sourceB": [
+        "OICA, World Motor Vehicle Production by Country/Region and Type, 2024",
+        {
+          "type": "br"
+        },
+        "https://www.oica.net/wp-content/uploads/By-country-region-2024.pdf",
         {
           "type": "br"
         },
@@ -959,19 +701,13 @@
           "type": "br"
         },
         "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf"
-      ],
-      "countryReason": [
-        "中国である。米国は約1,056万台、日本は約823万台で続く。インドも生産が盛んだが、この年の上位3か国には入らない。"
-      ],
-      "productReason": [
-        "自動車生産台数が丙である。米国・日本の順で続くことと、最終組立地で台数を数えることが対応する。粗鋼の甲と鉄鋼輸出の乙はいずれも重量で数える。"
       ]
     }
   ],
   "patterns": [
     {
       "id": "ind_country",
-      "label": "鉱業・工業　品目から国",
+      "label": "地理　鉱工業　採掘・加工・海外生産 A",
       "tokens": [
         {
           "type": "key",
@@ -984,12 +720,12 @@
           "value": [
             {
               "type": "key",
-              "field": "country"
+              "field": "answer"
             }
           ],
           "answer": {
             "mode": "choice_from_field",
-            "field": "countryChoices"
+            "field": "choices"
           }
         }
       ],
@@ -1001,17 +737,7 @@
             "正答　",
             {
               "type": "key",
-              "field": "country"
-            },
-            {
-              "type": "br"
-            },
-            {
-              "type": "br"
-            },
-            {
-              "type": "key",
-              "field": "countryReason"
+              "field": "answer"
             },
             {
               "type": "br"
@@ -1029,7 +755,7 @@
             {
               "type": "br"
             },
-            "【資料】",
+            "【参考資料】",
             {
               "type": "br"
             },
@@ -1043,11 +769,11 @@
     },
     {
       "id": "ind_product",
-      "label": "鉱業・工業　国から品目",
+      "label": "地理　鉱工業　採掘・加工・海外生産 B",
       "tokens": [
         {
           "type": "key",
-          "field": "reverse"
+          "field": "questionB"
         },
         {
           "type": "hide",
@@ -1056,12 +782,12 @@
           "value": [
             {
               "type": "key",
-              "field": "product"
+              "field": "answerB"
             }
           ],
           "answer": {
             "mode": "choice_from_field",
-            "field": "productChoices"
+            "field": "choicesB"
           }
         }
       ],
@@ -1073,7 +799,7 @@
             "正答　",
             {
               "type": "key",
-              "field": "product"
+              "field": "answerB"
             },
             {
               "type": "br"
@@ -1083,7 +809,7 @@
             },
             {
               "type": "key",
-              "field": "productReason"
+              "field": "explanationB"
             },
             {
               "type": "br"
@@ -1091,23 +817,13 @@
             {
               "type": "br"
             },
-            {
-              "type": "key",
-              "field": "explanation"
-            },
-            {
-              "type": "br"
-            },
-            {
-              "type": "br"
-            },
-            "【資料】",
+            "【参考資料】",
             {
               "type": "br"
             },
             {
               "type": "key",
-              "field": "source"
+              "field": "sourceB"
             }
           ]
         }

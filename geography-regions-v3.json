@@ -1,0 +1,579 @@
+{
+  "version": 3,
+  "title": "地理　地誌　歴史・民族・国際関係",
+  "description": "地誌　歴史・民族・国際関係。複数の候補を比較し、解答後に判別の根拠を確認する。",
+  "table": [
+    {
+      "id": "geo26-regions-1",
+      "conceptId": "geo26-regions-1",
+      "question": [
+        "米粉の麺と、バゲットに具を挟むバインミーが普及した国を考える。旧宗主国と、同じ植民地連邦に含まれた隣国を選べ。"
+      ],
+      "choices": [
+        [
+          "フランス・ラオス"
+        ],
+        [
+          "フランス・タイ"
+        ],
+        [
+          "英国・タイ"
+        ],
+        [
+          "英国・ラオス"
+        ]
+      ],
+      "answer": "フランス・ラオス",
+      "explanation": [
+        "ベトナムはラオス、カンボジアとともにフランス領インドシナを構成した。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "米食は周辺国にも広がる。タイは英領ビルマと仏領インドシナの間で独立を維持した。"
+      ],
+      "source": [
+        "外務省・ベトナム",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/area/vietnam/data.html",
+        {
+          "type": "br"
+        },
+        "外務省・東南アジア",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/gaiko/bluebook/2026/html/chapter2_02_04.html"
+      ]
+    },
+    {
+      "id": "geo26-regions-2",
+      "conceptId": "geo26-regions-2",
+      "question": [
+        "ミャンマーからタイを経てカンボジアに至る。19世紀末の三地域の政治的地位を西から順に選べ。"
+      ],
+      "choices": [
+        [
+          "独立国・英領・仏領"
+        ],
+        [
+          "英領・仏領・独立国"
+        ],
+        [
+          "仏領・独立国・英領"
+        ],
+        [
+          "英領・独立国・仏領"
+        ]
+      ],
+      "answer": "英領・独立国・仏領",
+      "explanation": [
+        "西のビルマは英領、東のカンボジアは仏領インドシナに組み込まれた。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "間のシャムが現在のタイである。メコン川流域のすべてが同じ支配下にあったわけではない。"
+      ],
+      "source": [
+        "外務省・ベトナム",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/area/vietnam/data.html",
+        {
+          "type": "br"
+        },
+        "外務省・東南アジア",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/gaiko/bluebook/2026/html/chapter2_02_04.html"
+      ]
+    },
+    {
+      "id": "geo26-regions-3",
+      "conceptId": "geo26-regions-3",
+      "question": [
+        "スリランカ北部とインド南部の間で、州名にも現れる言語を共有する民族と、その民族に多い宗教を選べ。"
+      ],
+      "choices": [
+        [
+          "シンハラ人・仏教"
+        ],
+        [
+          "タミル人・ヒンドゥー教"
+        ],
+        [
+          "タミル人・仏教"
+        ],
+        [
+          "シンハラ人・ヒンドゥー教"
+        ]
+      ],
+      "answer": "タミル人・ヒンドゥー教",
+      "explanation": [
+        "インド南部のタミル・ナードゥ州が手掛かりになる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "スリランカ全体では仏教徒の多いシンハラ人が多数派だが、北部や東部にはタミル人が多い。民族と宗教の対応には例外もある。"
+      ],
+      "source": [
+        "外務省・スリランカ",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/area/srilanka/data.html"
+      ]
+    },
+    {
+      "id": "geo26-regions-4",
+      "conceptId": "geo26-regions-4",
+      "question": [
+        "スリランカの民族別人口と宗教別人口を別々の表で見た。最多の民族と最多の宗教の組合せ、およびその表から可能な判断を選べ。"
+      ],
+      "choices": [
+        [
+          "シンハラ人・仏教、全員が仏教徒"
+        ],
+        [
+          "タミル人・ヒンドゥー教、個人の対応は不明"
+        ],
+        [
+          "シンハラ人・仏教、個人の対応は不明"
+        ],
+        [
+          "タミル人・仏教、全員が仏教徒"
+        ]
+      ],
+      "answer": "シンハラ人・仏教、個人の対応は不明",
+      "explanation": [
+        "シンハラ人と仏教がそれぞれ最大である。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "二つの集計表では個人ごとの組合せが失われる。民族別の宗教構成を知るには両者のクロス集計が必要である。"
+      ],
+      "source": [
+        "外務省・スリランカ",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/area/srilanka/data.html"
+      ]
+    },
+    {
+      "id": "geo26-regions-5",
+      "conceptId": "geo26-regions-5",
+      "question": [
+        "英領インドの分離独立に伴い帰属をめぐる対立が生じた地域と、そこで対立した両国の組合せはどれか。"
+      ],
+      "choices": [
+        [
+          "カシミール・インドとパキスタン"
+        ],
+        [
+          "カシミール・インドとスリランカ"
+        ],
+        [
+          "ジャフナ半島・インドとスリランカ"
+        ],
+        [
+          "ジャフナ半島・インドとパキスタン"
+        ]
+      ],
+      "answer": "カシミール・インドとパキスタン",
+      "explanation": [
+        "カシミールはインド亜大陸北西部の山岳地域で、1947年の分離独立時に旧藩王国の帰属が問題となった。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ジャフナ半島はスリランカ北部にある。"
+      ],
+      "source": [
+        "外務省・外交青書1990年",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1990/h02-2-1.htm"
+      ]
+    },
+    {
+      "id": "geo26-regions-6",
+      "conceptId": "geo26-regions-6",
+      "question": [
+        "国連加盟国数が大きく増えた二つの時期を比べる。1960年と1992年に加盟した国の組合せをこの順に選べ。"
+      ],
+      "choices": [
+        [
+          "カザフスタン・ナイジェリア"
+        ],
+        [
+          "インド・カザフスタン"
+        ],
+        [
+          "ナイジェリア・カザフスタン"
+        ],
+        [
+          "ナイジェリア・インド"
+        ]
+      ],
+      "answer": "ナイジェリア・カザフスタン",
+      "explanation": [
+        "ナイジェリアはアフリカ諸国の独立が集中した1960年に加盟した。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "カザフスタンはソ連解体後の1992年に加盟した。インドは1945年の原加盟国である。"
+      ],
+      "source": [
+        "国連・加盟国の推移",
+        {
+          "type": "br"
+        },
+        "https://www.un.org/en/about-us/growth-in-un-membership"
+      ]
+    },
+    {
+      "id": "geo26-regions-7",
+      "conceptId": "geo26-regions-7",
+      "question": [
+        "独立年と国連加盟年が一致しない例を選べ。加盟国名簿の年をそのまま独立年とみなすと誤るのはどれか。"
+      ],
+      "choices": [
+        [
+          "ナイジェリア・1960年加盟"
+        ],
+        [
+          "南スーダン・2011年加盟"
+        ],
+        [
+          "ガーナ・1957年加盟"
+        ],
+        [
+          "インド・1945年加盟"
+        ]
+      ],
+      "answer": "インド・1945年加盟",
+      "explanation": [
+        "インドは1945年に国連へ原加盟し、英領からの独立は1947年。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ガーナとナイジェリアは独立した年に加盟した。南スーダンも独立直後に加盟している。"
+      ],
+      "source": [
+        "国連・加盟国の推移",
+        {
+          "type": "br"
+        },
+        "https://www.un.org/en/about-us/growth-in-un-membership"
+      ]
+    },
+    {
+      "id": "geo26-regions-8",
+      "conceptId": "geo26-regions-8",
+      "question": [
+        "脱植民地化を重視したOAUを継承した組織と、南米で対外共通関税を採用した組織を順に選べ。"
+      ],
+      "choices": [
+        [
+          "AU・ASEAN"
+        ],
+        [
+          "MERCOSUR・AU"
+        ],
+        [
+          "AU・MERCOSUR"
+        ],
+        [
+          "ASEAN・MERCOSUR"
+        ]
+      ],
+      "answer": "AU・MERCOSUR",
+      "explanation": [
+        "アフリカ統一機構を継承して2002年に発足したアフリカ連合は、平和・安全保障にも関わる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "MERCOSURは南米南部共同市場、ASEANは東南アジア諸国連合である。"
+      ],
+      "source": [
+        "外務省・アフリカ連合",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/area/oau/oau.html",
+        {
+          "type": "br"
+        },
+        "外務省・南米南部共同市場",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/area/latinamerica/keizai/mercosur/"
+      ]
+    },
+    {
+      "id": "geo26-regions-9",
+      "conceptId": "geo26-regions-9",
+      "question": [
+        "ブラジル・アルゼンチン・ウルグアイとともに1991年に南米南部共同市場を設立した内陸国はどれか。"
+      ],
+      "choices": [
+        [
+          "チリ"
+        ],
+        [
+          "ペルー"
+        ],
+        [
+          "パラグアイ"
+        ],
+        [
+          "ボリビア"
+        ]
+      ],
+      "answer": "パラグアイ",
+      "explanation": [
+        "チリとペルーには太平洋岸がある。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "内陸国のうち創設時から参加したのがパラグアイで、ボリビアは後に加盟した。現在の加盟国と原加盟国は区別する。"
+      ],
+      "source": [
+        "外務省・南米南部共同市場",
+        {
+          "type": "br"
+        },
+        "https://www.mofa.go.jp/mofaj/area/latinamerica/keizai/mercosur/"
+      ]
+    },
+    {
+      "id": "geo26-regions-10",
+      "conceptId": "geo26-regions-10",
+      "question": [
+        "2015年ごろのシリアからの難民移動を考える。陸路で直接国境を越えて到達できた国だけからなる組合せはどれか。"
+      ],
+      "choices": [
+        [
+          "ヨルダン・ドイツ"
+        ],
+        [
+          "トルコ・ギリシャ"
+        ],
+        [
+          "レバノン・エジプト"
+        ],
+        [
+          "トルコ・レバノン"
+        ]
+      ],
+      "answer": "トルコ・レバノン",
+      "explanation": [
+        "シリアの北にトルコ、西にレバノン、南にヨルダンが接する。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ギリシャやドイツも移動先になったが、最初に越える国境と最終的な移動先は異なる。"
+      ],
+      "source": [
+        "UNHCR・中東と北アフリカの地域報告",
+        {
+          "type": "br"
+        },
+        "https://www.unhcr.org/uk/sites/uk/files/legacy-pdf/560505e09.pdf"
+      ]
+    },
+    {
+      "id": "geo26-regions-11",
+      "conceptId": "geo26-regions-11",
+      "question": [
+        "米国とメキシコの国境のうち、メキシコ湾に達する区間と、米国ワシントン州とカナダの陸上国境に使われた基準を順に選べ。"
+      ],
+      "choices": [
+        [
+          "コロラド川・経線"
+        ],
+        [
+          "リオグランデ川・緯線"
+        ],
+        [
+          "コロラド川・緯線"
+        ],
+        [
+          "リオグランデ川・経線"
+        ]
+      ],
+      "answer": "リオグランデ川・緯線",
+      "explanation": [
+        "メキシコ湾に注ぐのはリオグランデ川。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "コロラド川はカリフォルニア湾へ向かう。北緯49度に沿って東西に延びる米加国境は緯線を利用する。"
+      ],
+      "source": [
+        "米墨国際境界水委員会",
+        {
+          "type": "br"
+        },
+        "https://www.ibwc.gov/about-us/",
+        {
+          "type": "br"
+        },
+        "米加国際境界委員会",
+        {
+          "type": "br"
+        },
+        "https://www.internationalboundarycommission.org/uploads/maps/21-49th_parallel_prairies/49th%20parallel%20ab_sk_mb-mt_nd%20%28english%29.pdf"
+      ]
+    },
+    {
+      "id": "geo26-regions-12",
+      "conceptId": "geo26-regions-12",
+      "question": [
+        "インド西部の乾燥地域とバングラデシュのデルタで、それぞれ代表的な繊維作物と立地条件を組み合わせよ。"
+      ],
+      "choices": [
+        [
+          "綿花と灌漑・ジュートと湿潤な低地"
+        ],
+        [
+          "綿花と多雪・ジュートと冬の乾燥"
+        ],
+        [
+          "ジュートと多雪・綿花と冬の乾燥"
+        ],
+        [
+          "ジュートと灌漑・綿花と湿潤な低地"
+        ]
+      ],
+      "answer": "綿花と灌漑・ジュートと湿潤な低地",
+      "explanation": [
+        "降水量の少ない地域でも用水を確保すれば綿花を栽培できる。",
+        {
+          "type": "br"
+        },
+        {
+          "type": "br"
+        },
+        "ジュートは高温多湿な沖積低地に向き、繊維を分離する際にも水を利用する。"
+      ],
+      "source": [
+        "日本大百科全書ほか・インド",
+        {
+          "type": "br"
+        },
+        "https://kotobank.jp/word/いんど-2101590",
+        {
+          "type": "br"
+        },
+        "総務省統計局『世界の統計2026』表4-3（2023年）",
+        {
+          "type": "br"
+        },
+        "https://www.stat.go.jp/data/sekai/pdf/2026half1.pdf#page=89"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "regions",
+      "label": "地理　地誌　歴史・民族・国際関係",
+      "tokens": [
+        {
+          "type": "key",
+          "field": "question"
+        },
+        {
+          "type": "hide",
+          "id": "answer",
+          "display": "none",
+          "value": [
+            {
+              "type": "key",
+              "field": "answer"
+            }
+          ],
+          "answer": {
+            "mode": "choice_from_field",
+            "field": "choices"
+          }
+        }
+      ],
+      "tips": [
+        {
+          "id": "solution",
+          "when": "after_answer",
+          "tokens": [
+            "正答　",
+            {
+              "type": "key",
+              "field": "answer"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "explanation"
+            },
+            {
+              "type": "br"
+            },
+            {
+              "type": "br"
+            },
+            "【参考資料】",
+            {
+              "type": "br"
+            },
+            {
+              "type": "key",
+              "field": "source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
